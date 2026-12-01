@@ -1,0 +1,33 @@
+# Paths are relative to this folder, except raw.
+paths:
+  # Folder that contains the two public datasets (read only):
+  #   mendeley/Dataset_Drones_Bluetooth_Wifi/{images,labels}   (Aloui et al., 2026)
+  #   rfuav/<model>/...                                        (Shi et al., 2025)
+  raw: path/to/raw
+  data: data
+  runs: runs
+
+d1:
+  dir: mendeley/Dataset_Drones_Bluetooth_Wifi
+  classes: {0: drone, 1: wifi, 2: bluetooth}
+
+d2:
+  dir: rfuav
+  # 5.8 GHz models are excluded because all No-Drone images are at 2.4 GHz
+  exclude_models: [DJI AVATA2, DJI FPV COMBO, DJI MAVIC3 PRO, DAUTEL EVO nano]
+  windows_per_image: 2          # 19.6 ms windows per 0.1 s RFUAV image
+
+split:
+  seed: 42
+  d1_chunk: 200                 # contiguous blocks in recording order
+  d1_purge: 20                  # frames removed on each side of a block boundary
+  d1_frac: {train: 0.70, val: 0.15, test: 0.15}
+  rfuav_models: {train: 25, val: 3, test: 5}
+
+train:
+  epochs: 15
+  batch_size: 32
+  lr: 0.0003
+  weight_decay: 0.0001
+  num_workers: 0
+  pretrained: true

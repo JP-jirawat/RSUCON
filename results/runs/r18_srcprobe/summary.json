@@ -1,0 +1,15 @@
+{
+ "exp": "r18_srcprobe",
+ "arch": "resnet18",
+ "target": "source",
+ "train_sources": [
+  "d1",
+  "rfuav"
+ ],
+ "seed": 1,
+ "best_val_f1": 1.0,
+ "span": "wb",
+ "repr": "harm",
+ "input": "zscore",
+ "test_acc": 1.0
+}

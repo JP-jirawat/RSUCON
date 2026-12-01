@@ -1,0 +1,17 @@
+{
+ "exp": "mnv3_mix2probe",
+ "arch": "mobilenet_v3_small",
+ "target": "source",
+ "train_sources": [
+  "d1",
+  "mix2"
+ ],
+ "seed": 1,
+ "best_val_f1": 1.0,
+ "span": "wb",
+ "repr": "harm",
+ "input": "zscore",
+ "norm_stats": null,
+ "mask_dc": false,
+ "test_acc": 1.0
+}

@@ -1,0 +1,2100 @@
+id,source,label,subtype,group,split,num,y_true,p_pos
+d1_626,d1,0,wifi+bluetooth,d1_626,val,626.0,0,0.0071676592
+d1_627,d1,0,wifi+bluetooth,d1_627,val,627.0,0,7.404885e-05
+d1_628,d1,0,wifi,d1_628,val,628.0,0,0.0075012106
+d1_629,d1,0,wifi+bluetooth,d1_629,val,629.0,0,0.0003326994
+d1_630,d1,0,wifi,d1_630,val,630.0,0,0.0002090624
+d1_631,d1,0,wifi,d1_631,val,631.0,0,0.0046520797
+d1_632,d1,0,wifi,d1_632,val,632.0,0,0.0017066477
+d1_633,d1,0,wifi,d1_633,val,633.0,0,0.011852016
+d1_634,d1,0,wifi,d1_634,val,634.0,0,0.00020404978
+d1_635,d1,0,wifi,d1_635,val,635.0,0,0.00018949342
+d1_636,d1,0,wifi,d1_636,val,636.0,0,0.0048653344
+d1_637,d1,0,wifi,d1_637,val,637.0,0,0.00064194575
+d1_638,d1,0,wifi,d1_638,val,638.0,0,0.00015352403
+d1_639,d1,0,wifi,d1_639,val,639.0,0,0.011097061
+d1_640,d1,0,wifi,d1_640,val,640.0,0,0.014202851
+d1_641,d1,0,wifi,d1_641,val,641.0,0,0.0015715852
+d1_642,d1,0,wifi,d1_642,val,642.0,0,0.041586317
+d1_643,d1,0,wifi,d1_643,val,643.0,0,0.00036926122
+d1_644,d1,0,wifi,d1_644,val,644.0,0,0.034305017
+d1_645,d1,0,wifi,d1_645,val,645.0,0,0.005937156
+d1_646,d1,0,wifi,d1_646,val,646.0,0,0.00013014818
+d1_647,d1,0,wifi,d1_647,val,647.0,0,0.0004996201
+d1_648,d1,0,wifi,d1_648,val,648.0,0,0.00097174966
+d1_649,d1,0,wifi,d1_649,val,649.0,0,0.002964263
+d1_650,d1,0,wifi,d1_650,val,650.0,0,0.0071213813
+d1_651,d1,0,wifi,d1_651,val,651.0,0,0.0041922173
+d1_652,d1,0,wifi,d1_652,val,652.0,0,0.009596066
+d1_653,d1,0,wifi,d1_653,val,653.0,0,0.0001793892
+d1_654,d1,0,wifi,d1_654,val,654.0,0,0.0007331609
+d1_655,d1,0,wifi,d1_655,val,655.0,0,9.4340015e-05
+d1_656,d1,0,wifi,d1_656,val,656.0,0,0.0029919597
+d1_657,d1,0,wifi,d1_657,val,657.0,0,0.007021333
+d1_658,d1,0,wifi,d1_658,val,658.0,0,0.0063663484
+d1_659,d1,0,wifi,d1_659,val,659.0,0,0.0048684548
+d1_660,d1,0,wifi,d1_660,val,660.0,0,0.00056712783
+d1_661,d1,0,wifi,d1_661,val,661.0,0,0.000811526
+d1_662,d1,0,wifi,d1_662,val,662.0,0,0.0033618098
+d1_663,d1,0,wifi,d1_663,val,663.0,0,0.00039316254
+d1_664,d1,0,wifi,d1_664,val,664.0,0,0.00038063893
+d1_665,d1,0,wifi,d1_665,val,665.0,0,0.008056265
+d1_666,d1,0,wifi,d1_666,val,666.0,0,0.033159662
+d1_667,d1,0,wifi,d1_667,val,667.0,0,0.0023560792
+d1_668,d1,0,wifi,d1_668,val,668.0,0,0.008108632
+d1_669,d1,0,wifi,d1_669,val,669.0,0,0.02616448
+d1_670,d1,0,wifi,d1_670,val,670.0,0,0.00038738604
+d1_671,d1,0,wifi,d1_671,val,671.0,0,0.0060788705
+d1_672,d1,0,wifi,d1_672,val,672.0,0,0.0031646865
+d1_673,d1,0,wifi,d1_673,val,673.0,0,0.0020591307
+d1_674,d1,0,wifi,d1_674,val,674.0,0,0.00049706706
+d1_675,d1,0,wifi,d1_675,val,675.0,0,0.007996947
+d1_676,d1,0,wifi,d1_676,val,676.0,0,0.00082272344
+d1_677,d1,0,wifi,d1_677,val,677.0,0,0.0047095055
+d1_678,d1,0,wifi,d1_678,val,678.0,0,0.0072772116
+d1_679,d1,0,wifi,d1_679,val,679.0,0,0.0025870092
+d1_680,d1,0,wifi,d1_680,val,680.0,0,0.00016732456
+d1_681,d1,0,wifi,d1_681,val,681.0,0,0.0047087055
+d1_682,d1,0,wifi,d1_682,val,682.0,0,0.018764894
+d1_683,d1,0,wifi,d1_683,val,683.0,0,0.011947597
+d1_684,d1,0,wifi,d1_684,val,684.0,0,0.0021427392
+d1_685,d1,0,wifi,d1_685,val,685.0,0,0.000251046
+d1_686,d1,0,wifi,d1_686,val,686.0,0,0.0010901603
+d1_687,d1,0,wifi,d1_687,val,687.0,0,0.0011558502
+d1_688,d1,0,wifi,d1_688,val,688.0,0,0.003757853
+d1_689,d1,0,wifi,d1_689,val,689.0,0,0.0038459839
+d1_690,d1,0,wifi,d1_690,val,690.0,0,3.202545e-05
+d1_691,d1,0,wifi+bluetooth,d1_691,val,691.0,0,0.009366472
+d1_692,d1,0,wifi,d1_692,val,692.0,0,0.00028746654
+d1_693,d1,0,wifi,d1_693,val,693.0,0,0.00086351484
+d1_694,d1,0,wifi,d1_694,val,694.0,0,4.206024e-05
+d1_695,d1,0,wifi,d1_695,val,695.0,0,0.05005546
+d1_696,d1,0,wifi,d1_696,val,696.0,0,0.00017075859
+d1_697,d1,0,wifi+bluetooth,d1_697,val,697.0,0,0.00033899365
+d1_698,d1,0,wifi,d1_698,val,698.0,0,0.001927928
+d1_699,d1,0,wifi,d1_699,val,699.0,0,0.011913889
+d1_700,d1,0,wifi,d1_700,val,700.0,0,0.002196115
+d1_701,d1,0,wifi,d1_701,val,701.0,0,0.002243974
+d1_702,d1,0,wifi,d1_702,val,702.0,0,0.0010543992
+d1_703,d1,0,wifi+bluetooth,d1_703,val,703.0,0,6.7135385e-05
+d1_705,d1,0,wifi+bluetooth,d1_705,val,705.0,0,2.143951e-05
+d1_707,d1,0,wifi+bluetooth,d1_707,val,707.0,0,0.00022304645
+d1_708,d1,0,wifi,d1_708,val,708.0,0,3.3187287e-05
+d1_709,d1,0,wifi,d1_709,val,709.0,0,0.004535568
+d1_710,d1,0,wifi,d1_710,val,710.0,0,0.0061743706
+d1_711,d1,0,wifi,d1_711,val,711.0,0,6.1102175e-05
+d1_712,d1,0,wifi,d1_712,val,712.0,0,4.401386e-05
+d1_713,d1,0,wifi,d1_713,val,713.0,0,0.00010020474
+d1_714,d1,0,wifi,d1_714,val,714.0,0,0.0027329207
+d1_715,d1,0,wifi,d1_715,val,715.0,0,0.0045011053
+d1_716,d1,0,wifi,d1_716,val,716.0,0,5.201959e-05
+d1_717,d1,0,wifi,d1_717,val,717.0,0,0.00089718984
+d1_718,d1,0,wifi,d1_718,val,718.0,0,6.5695787e-07
+d1_719,d1,0,wifi,d1_719,val,719.0,0,0.00048150562
+d1_720,d1,0,wifi+bluetooth,d1_720,val,720.0,0,1.1222387e-05
+d1_721,d1,0,wifi,d1_721,val,721.0,0,0.0059419814
+d1_722,d1,0,wifi,d1_722,val,722.0,0,0.0005347604
+d1_723,d1,0,wifi,d1_723,val,723.0,0,0.0029353397
+d1_724,d1,0,wifi,d1_724,val,724.0,0,0.0016610776
+d1_725,d1,0,wifi,d1_725,val,725.0,0,0.00058194407
+d1_726,d1,0,wifi,d1_726,val,726.0,0,0.00028418368
+d1_727,d1,0,wifi,d1_727,val,727.0,0,0.004773079
+d1_728,d1,0,wifi,d1_728,val,728.0,0,5.589217e-05
+d1_729,d1,0,wifi,d1_729,val,729.0,0,0.0002671166
+d1_730,d1,0,wifi,d1_730,val,730.0,0,0.002978225
+d1_731,d1,0,wifi,d1_731,val,731.0,0,0.0014887998
+d1_732,d1,0,wifi,d1_732,val,732.0,0,0.002848938
+d1_733,d1,0,wifi,d1_733,val,733.0,0,0.0008146659
+d1_734,d1,0,wifi,d1_734,val,734.0,0,0.0003426875
+d1_735,d1,0,wifi,d1_735,val,735.0,0,0.00070875796
+d1_736,d1,0,wifi,d1_736,val,736.0,0,0.13302073
+d1_737,d1,0,wifi,d1_737,val,737.0,0,0.2616519
+d1_738,d1,0,wifi,d1_738,val,738.0,0,2.1994332e-05
+d1_739,d1,0,wifi,d1_739,val,739.0,0,4.7218924e-05
+d1_740,d1,0,wifi,d1_740,val,740.0,0,0.00015395474
+d1_741,d1,0,wifi,d1_741,val,741.0,0,7.793188e-06
+d1_742,d1,0,wifi,d1_742,val,742.0,0,0.00012781829
+d1_743,d1,0,wifi,d1_743,val,743.0,0,5.8822538e-05
+d1_744,d1,0,wifi,d1_744,val,744.0,0,0.002411676
+d1_745,d1,0,wifi,d1_745,val,745.0,0,0.0010836336
+d1_746,d1,0,wifi,d1_746,val,746.0,0,0.001987044
+d1_747,d1,0,wifi,d1_747,val,747.0,0,2.2867522e-05
+d1_748,d1,0,wifi,d1_748,val,748.0,0,0.0018314361
+d1_749,d1,0,wifi,d1_749,val,749.0,0,0.00045985068
+d1_750,d1,0,wifi,d1_750,val,750.0,0,0.0025169633
+d1_751,d1,0,wifi,d1_751,val,751.0,0,0.00048630225
+d1_752,d1,0,wifi,d1_752,val,752.0,0,0.00044989298
+d1_753,d1,0,wifi,d1_753,val,753.0,0,0.006251744
+d1_754,d1,0,wifi,d1_754,val,754.0,0,0.00017555314
+d1_755,d1,0,wifi,d1_755,val,755.0,0,0.0026447878
+d1_756,d1,0,wifi,d1_756,val,756.0,0,0.001641776
+d1_757,d1,0,wifi,d1_757,val,757.0,0,0.034274187
+d1_758,d1,0,wifi,d1_758,val,758.0,0,0.0059434883
+d1_759,d1,0,wifi,d1_759,val,759.0,0,0.00017320525
+d1_760,d1,0,wifi,d1_760,val,760.0,0,0.0031664893
+d1_761,d1,0,wifi,d1_761,val,761.0,0,0.00011722411
+d1_762,d1,0,bluetooth,d1_762,val,762.0,0,7.404885e-05
+d1_763,d1,0,wifi,d1_763,val,763.0,0,0.0038031754
+d1_764,d1,0,wifi,d1_764,val,764.0,0,0.029946476
+d1_765,d1,0,wifi,d1_765,val,765.0,0,2.9974733e-05
+d1_766,d1,0,wifi,d1_766,val,766.0,0,0.00054097216
+d1_767,d1,0,wifi,d1_767,val,767.0,0,4.5270506e-05
+d1_768,d1,0,wifi,d1_768,val,768.0,0,0.0058240467
+d1_769,d1,0,wifi,d1_769,val,769.0,0,0.0012320887
+d1_770,d1,0,wifi,d1_770,val,770.0,0,0.017381608
+d1_771,d1,0,wifi,d1_771,val,771.0,0,0.0012573807
+d1_772,d1,0,wifi,d1_772,val,772.0,0,0.002568055
+d1_773,d1,0,wifi,d1_773,val,773.0,0,0.0022072878
+d1_774,d1,0,wifi,d1_774,val,774.0,0,4.7214107e-05
+d1_775,d1,0,wifi,d1_775,val,775.0,0,0.005784139
+d1_776,d1,0,wifi,d1_776,val,776.0,0,0.0003640309
+d1_777,d1,0,wifi,d1_777,val,777.0,0,0.006757863
+d1_778,d1,0,wifi,d1_778,val,778.0,0,0.023955299
+d1_779,d1,0,wifi,d1_779,val,779.0,0,0.0072212927
+d1_780,d1,0,wifi,d1_780,val,780.0,0,0.019014977
+d1_781,d1,0,wifi,d1_781,val,781.0,0,0.005256238
+d1_782,d1,0,wifi,d1_782,val,782.0,0,0.00058772386
+d1_783,d1,0,wifi,d1_783,val,783.0,0,0.007322837
+d1_784,d1,0,wifi,d1_784,val,784.0,0,0.0078503825
+d1_785,d1,0,wifi,d1_785,val,785.0,0,0.0006811477
+d1_786,d1,0,wifi,d1_786,val,786.0,0,0.00030021966
+d1_787,d1,0,wifi,d1_787,val,787.0,0,0.0023067708
+d1_1831,d1,0,bluetooth,d1_1831,val,1831.0,0,3.135628e-06
+d1_1832,d1,0,bluetooth,d1_1832,val,1832.0,0,0.000106568914
+d1_1833,d1,0,bluetooth,d1_1833,val,1833.0,0,8.2140075e-05
+d1_1834,d1,0,bluetooth,d1_1834,val,1834.0,0,3.1326657e-05
+d1_1835,d1,0,wifi+bluetooth,d1_1835,val,1835.0,0,4.1082953e-06
+d1_1836,d1,0,bluetooth,d1_1836,val,1836.0,0,4.2986616e-05
+d1_1837,d1,0,bluetooth,d1_1837,val,1837.0,0,1.5998232e-05
+d1_1838,d1,0,bluetooth,d1_1838,val,1838.0,0,1.89081e-05
+d1_1839,d1,0,wifi+bluetooth,d1_1839,val,1839.0,0,2.5625463e-05
+d1_1840,d1,0,bluetooth,d1_1840,val,1840.0,0,7.3249926e-06
+d1_1841,d1,0,bluetooth,d1_1841,val,1841.0,0,3.1073093e-06
+d1_1842,d1,0,bluetooth,d1_1842,val,1842.0,0,0.0001723328
+d1_1843,d1,0,bluetooth,d1_1843,val,1843.0,0,3.7893227e-05
+d1_1844,d1,0,bluetooth,d1_1844,val,1844.0,0,7.371826e-06
+d1_1845,d1,0,wifi+bluetooth,d1_1845,val,1845.0,0,2.3288756e-05
+d1_1846,d1,0,bluetooth,d1_1846,val,1846.0,0,0.000204403
+d1_1847,d1,0,bluetooth,d1_1847,val,1847.0,0,7.408729e-06
+d1_1848,d1,0,wifi+bluetooth,d1_1848,val,1848.0,0,0.0001398218
+d1_1849,d1,0,bluetooth,d1_1849,val,1849.0,0,1.4463754e-05
+d1_1850,d1,0,bluetooth,d1_1850,val,1850.0,0,1.6918268e-05
+d1_1851,d1,0,bluetooth,d1_1851,val,1851.0,0,3.6418747e-05
+d1_1852,d1,0,wifi+bluetooth,d1_1852,val,1852.0,0,0.0001228038
+d1_1853,d1,0,bluetooth,d1_1853,val,1853.0,0,5.022786e-06
+d1_1854,d1,0,wifi+bluetooth,d1_1854,val,1854.0,0,0.12026728
+d1_1855,d1,0,bluetooth,d1_1855,val,1855.0,0,0.061110906
+d1_1856,d1,0,bluetooth,d1_1856,val,1856.0,0,9.471689e-06
+d1_1857,d1,0,wifi+bluetooth,d1_1857,val,1857.0,0,0.00015597507
+d1_1858,d1,0,wifi+bluetooth,d1_1858,val,1858.0,0,2.5392392e-05
+d1_1859,d1,0,bluetooth,d1_1859,val,1859.0,0,0.0002497854
+d1_1860,d1,0,bluetooth,d1_1860,val,1860.0,0,0.0007066945
+d1_1861,d1,0,bluetooth,d1_1861,val,1861.0,0,4.511355e-05
+d1_1862,d1,0,bluetooth,d1_1862,val,1862.0,0,9.305576e-06
+d1_1863,d1,0,wifi,d1_1863,val,1863.0,0,0.028023608
+d1_1864,d1,0,bluetooth,d1_1864,val,1864.0,0,1.3253527e-05
+d1_1865,d1,0,bluetooth,d1_1865,val,1865.0,0,2.6563399e-05
+d1_1866,d1,0,bluetooth,d1_1866,val,1866.0,0,3.3593686e-05
+d1_1867,d1,0,bluetooth,d1_1867,val,1867.0,0,6.609915e-05
+d1_1868,d1,0,bluetooth,d1_1868,val,1868.0,0,0.0001892262
+d1_1869,d1,0,bluetooth,d1_1869,val,1869.0,0,3.7438207e-05
+d1_1870,d1,0,bluetooth,d1_1870,val,1870.0,0,0.00014261395
+d1_1871,d1,0,bluetooth,d1_1871,val,1871.0,0,0.00063149014
+d1_1872,d1,0,bluetooth,d1_1872,val,1872.0,0,9.313824e-06
+d1_1873,d1,0,wifi+bluetooth,d1_1873,val,1873.0,0,6.4071173e-06
+d1_1874,d1,0,bluetooth,d1_1874,val,1874.0,0,4.247485e-05
+d1_1875,d1,0,bluetooth,d1_1875,val,1875.0,0,0.99778265
+d1_1876,d1,0,bluetooth,d1_1876,val,1876.0,0,8.9805405e-07
+d1_1877,d1,0,bluetooth,d1_1877,val,1877.0,0,0.00021476709
+d1_1879,d1,0,bluetooth,d1_1879,val,1879.0,0,1.154647e-06
+d1_1880,d1,0,bluetooth,d1_1880,val,1880.0,0,0.0015090564
+d1_1881,d1,0,bluetooth,d1_1881,val,1881.0,0,3.8546723e-06
+d1_1882,d1,0,bluetooth,d1_1882,val,1882.0,0,0.00044699808
+d1_1883,d1,0,bluetooth,d1_1883,val,1883.0,0,0.00010961598
+d1_1884,d1,0,wifi+bluetooth,d1_1884,val,1884.0,0,9.5463565e-06
+d1_1885,d1,0,bluetooth,d1_1885,val,1885.0,0,0.00024623566
+d1_1886,d1,0,bluetooth,d1_1886,val,1886.0,0,2.8634526e-05
+d1_1887,d1,0,bluetooth,d1_1887,val,1887.0,0,1.1051858e-05
+d1_1888,d1,0,bluetooth,d1_1888,val,1888.0,0,9.184339e-05
+d1_1889,d1,0,wifi+bluetooth,d1_1889,val,1889.0,0,0.0004433915
+d1_1890,d1,0,bluetooth,d1_1890,val,1890.0,0,0.00035179258
+d1_1891,d1,0,wifi+bluetooth,d1_1891,val,1891.0,0,9.66527e-06
+d1_1892,d1,0,wifi+bluetooth,d1_1892,val,1892.0,0,3.8427075e-05
+d1_1893,d1,0,wifi+bluetooth,d1_1893,val,1893.0,0,0.00012911677
+d1_1894,d1,0,bluetooth,d1_1894,val,1894.0,0,1.4209158e-05
+d1_1895,d1,0,wifi+bluetooth,d1_1895,val,1895.0,0,0.00031713577
+d1_1896,d1,0,wifi,d1_1896,val,1896.0,0,2.5371414e-06
+d1_1897,d1,0,bluetooth,d1_1897,val,1897.0,0,8.8867964e-05
+d1_1898,d1,0,bluetooth,d1_1898,val,1898.0,0,0.0006204631
+d1_1899,d1,0,wifi+bluetooth,d1_1899,val,1899.0,0,2.8048953e-06
+d1_1900,d1,0,wifi+bluetooth,d1_1900,val,1900.0,0,0.00012137107
+d1_1901,d1,0,bluetooth,d1_1901,val,1901.0,0,1.6158057e-07
+d1_1902,d1,0,wifi+bluetooth,d1_1902,val,1902.0,0,0.00023072881
+d1_1903,d1,0,bluetooth,d1_1903,val,1903.0,0,4.876839e-07
+d1_1904,d1,0,bluetooth,d1_1904,val,1904.0,0,0.0014203044
+d1_1905,d1,0,wifi+bluetooth,d1_1905,val,1905.0,0,0.00016425655
+d1_1906,d1,0,bluetooth,d1_1906,val,1906.0,0,0.00013372442
+d1_1907,d1,0,bluetooth,d1_1907,val,1907.0,0,5.005714e-06
+d1_1908,d1,0,bluetooth,d1_1908,val,1908.0,0,1.627086e-06
+d1_1909,d1,0,bluetooth,d1_1909,val,1909.0,0,3.9262006e-05
+d1_1910,d1,0,bluetooth,d1_1910,val,1910.0,0,1.3805236e-05
+d1_1911,d1,0,wifi+bluetooth,d1_1911,val,1911.0,0,9.810015e-05
+d1_1912,d1,0,bluetooth,d1_1912,val,1912.0,0,0.000375954
+d1_1913,d1,0,bluetooth,d1_1913,val,1913.0,0,2.1017544e-05
+d1_1914,d1,0,bluetooth,d1_1914,val,1914.0,0,2.9754312e-06
+d1_1915,d1,0,bluetooth,d1_1915,val,1915.0,0,3.458544e-05
+d1_1916,d1,0,wifi+bluetooth,d1_1916,val,1916.0,0,1.8201204e-06
+d1_1917,d1,0,wifi+bluetooth,d1_1917,val,1917.0,0,0.00016215631
+d1_1918,d1,0,bluetooth,d1_1918,val,1918.0,0,3.481556e-05
+d1_1919,d1,0,wifi+bluetooth,d1_1919,val,1919.0,0,1.1145084e-05
+d1_1920,d1,0,wifi+bluetooth,d1_1920,val,1920.0,0,5.3313383e-06
+d1_1921,d1,0,bluetooth,d1_1921,val,1921.0,0,1.1342032e-06
+d1_1922,d1,0,wifi+bluetooth,d1_1922,val,1922.0,0,6.1311516e-06
+d1_1923,d1,0,wifi+bluetooth,d1_1923,val,1923.0,0,2.2356222e-05
+d1_1924,d1,0,wifi+bluetooth,d1_1924,val,1924.0,0,0.00028578402
+d1_1925,d1,0,wifi+bluetooth,d1_1925,val,1925.0,0,1.8113135e-06
+d1_1926,d1,0,bluetooth,d1_1926,val,1926.0,0,5.64551e-06
+d1_1927,d1,0,wifi+bluetooth,d1_1927,val,1927.0,0,2.9257584e-05
+d1_1928,d1,0,bluetooth,d1_1928,val,1928.0,0,1.0319498e-06
+d1_1929,d1,0,wifi+bluetooth,d1_1929,val,1929.0,0,9.4126e-06
+d1_1930,d1,0,bluetooth,d1_1930,val,1930.0,0,1.5999116e-05
+d1_1931,d1,0,wifi+bluetooth,d1_1931,val,1931.0,0,3.752549e-05
+d1_1932,d1,0,wifi+bluetooth,d1_1932,val,1932.0,0,1.2942402e-05
+d1_1933,d1,0,wifi+bluetooth,d1_1933,val,1933.0,0,3.639473e-05
+d1_1934,d1,0,wifi+bluetooth,d1_1934,val,1934.0,0,0.00013832042
+d1_1935,d1,0,bluetooth,d1_1935,val,1935.0,0,3.2990085e-06
+d1_1936,d1,0,wifi+bluetooth,d1_1936,val,1936.0,0,2.7841295e-06
+d1_1937,d1,0,wifi+bluetooth,d1_1937,val,1937.0,0,4.5458954e-05
+d1_1938,d1,0,wifi+bluetooth,d1_1938,val,1938.0,0,0.0044855904
+d1_1939,d1,0,wifi+bluetooth,d1_1939,val,1939.0,0,2.5900807e-05
+d1_1940,d1,0,wifi+bluetooth,d1_1940,val,1940.0,0,9.352541e-06
+d1_1941,d1,0,wifi+bluetooth,d1_1941,val,1941.0,0,4.7479105e-05
+d1_1942,d1,0,wifi+bluetooth,d1_1942,val,1942.0,0,8.676278e-06
+d1_1943,d1,0,wifi+bluetooth,d1_1943,val,1943.0,0,0.106533445
+d1_1944,d1,0,bluetooth,d1_1944,val,1944.0,0,3.802963e-05
+d1_1945,d1,0,wifi+bluetooth,d1_1945,val,1945.0,0,0.9088782
+d1_1946,d1,0,wifi+bluetooth,d1_1946,val,1946.0,0,0.04223915
+d1_1947,d1,0,bluetooth,d1_1947,val,1947.0,0,0.00038464667
+d1_1948,d1,0,bluetooth,d1_1948,val,1948.0,0,6.065244e-05
+d1_1949,d1,0,wifi+bluetooth,d1_1949,val,1949.0,0,4.1008425e-06
+d1_1950,d1,0,wifi+bluetooth,d1_1950,val,1950.0,0,7.718292e-06
+d1_1951,d1,0,bluetooth,d1_1951,val,1951.0,0,2.899214e-06
+d1_1952,d1,0,wifi+bluetooth,d1_1952,val,1952.0,0,2.8886213e-06
+d1_1953,d1,0,bluetooth,d1_1953,val,1953.0,0,5.301739e-06
+d1_1954,d1,0,wifi+bluetooth,d1_1954,val,1954.0,0,9.606028e-06
+d1_1955,d1,0,wifi,d1_1955,val,1955.0,0,2.5188215e-06
+d1_1956,d1,0,bluetooth,d1_1956,val,1956.0,0,1.8862612e-06
+d1_1957,d1,0,wifi+bluetooth,d1_1957,val,1957.0,0,0.00012100739
+d1_1958,d1,0,bluetooth,d1_1958,val,1958.0,0,8.314413e-06
+d1_1959,d1,0,bluetooth,d1_1959,val,1959.0,0,0.0020330285
+d1_1960,d1,0,bluetooth,d1_1960,val,1960.0,0,9.866586e-05
+d1_1961,d1,0,bluetooth,d1_1961,val,1961.0,0,0.00016566082
+d1_1962,d1,0,bluetooth,d1_1962,val,1962.0,0,7.808236e-05
+d1_1963,d1,0,bluetooth,d1_1963,val,1963.0,0,1.7068674e-05
+d1_1964,d1,0,wifi+bluetooth,d1_1964,val,1964.0,0,0.00010240731
+d1_1965,d1,0,wifi+bluetooth,d1_1965,val,1965.0,0,2.413429e-06
+d1_1966,d1,0,wifi+bluetooth,d1_1966,val,1966.0,0,1.594112e-05
+d1_1967,d1,0,wifi+bluetooth,d1_1967,val,1967.0,0,0.00011344512
+d1_1968,d1,0,bluetooth,d1_1968,val,1968.0,0,7.720279e-06
+d1_1969,d1,0,bluetooth,d1_1969,val,1969.0,0,0.00033956408
+d1_1970,d1,0,wifi+bluetooth,d1_1970,val,1970.0,0,2.1792042e-05
+d1_1971,d1,0,wifi+bluetooth,d1_1971,val,1971.0,0,0.00014450327
+d1_1972,d1,0,wifi+bluetooth,d1_1972,val,1972.0,0,0.0006692213
+d1_1973,d1,0,bluetooth,d1_1973,val,1973.0,0,1.232417e-05
+d1_1974,d1,0,wifi+bluetooth,d1_1974,val,1974.0,0,0.000113732596
+d1_1975,d1,0,bluetooth,d1_1975,val,1975.0,0,2.0426785e-05
+d1_1976,d1,0,wifi+bluetooth,d1_1976,val,1976.0,0,2.5592658e-06
+d1_1977,d1,0,bluetooth,d1_1977,val,1977.0,0,1.1131614e-06
+d1_1978,d1,0,wifi+bluetooth,d1_1978,val,1978.0,0,0.00039384843
+d1_1979,d1,0,wifi+bluetooth,d1_1979,val,1979.0,0,3.4312238e-06
+d1_1980,d1,0,bluetooth,d1_1980,val,1980.0,0,1.841235e-05
+d1_1981,d1,0,wifi+bluetooth,d1_1981,val,1981.0,0,8.160347e-05
+d1_1982,d1,0,wifi+bluetooth,d1_1982,val,1982.0,0,2.0571566e-05
+d1_1983,d1,0,wifi+bluetooth,d1_1983,val,1983.0,0,1.2140567e-05
+d1_1984,d1,0,bluetooth,d1_1984,val,1984.0,0,2.8350254e-05
+d1_1985,d1,0,wifi+bluetooth,d1_1985,val,1985.0,0,4.307649e-05
+d1_1986,d1,0,wifi+bluetooth,d1_1986,val,1986.0,0,0.000281507
+d1_1987,d1,0,bluetooth,d1_1987,val,1987.0,0,0.8055767
+d1_1988,d1,0,bluetooth,d1_1988,val,1988.0,0,6.1557555e-05
+d1_1989,d1,0,bluetooth,d1_1989,val,1989.0,0,2.8358583e-05
+d1_1990,d1,0,wifi+bluetooth,d1_1990,val,1990.0,0,0.0011199409
+d1_3825,d1,1,drone+bluetooth,d1_3825,val,3825.0,1,1.0
+d1_3826,d1,1,drone+bluetooth,d1_3826,val,3826.0,1,1.0
+d1_3827,d1,1,drone+wifi+bluetooth,d1_3827,val,3827.0,1,1.0
+d1_3828,d1,1,drone+bluetooth,d1_3828,val,3828.0,1,1.0
+d1_3829,d1,1,drone+wifi+bluetooth,d1_3829,val,3829.0,1,0.99999976
+d1_3830,d1,1,drone+bluetooth,d1_3830,val,3830.0,1,1.0
+d1_3831,d1,1,drone+bluetooth,d1_3831,val,3831.0,1,1.0
+d1_3863,d1,1,drone+bluetooth,d1_3863,val,3863.0,1,1.0
+d1_3864,d1,1,drone+bluetooth,d1_3864,val,3864.0,1,1.0
+d1_3866,d1,1,drone+wifi+bluetooth,d1_3866,val,3866.0,1,1.0
+d1_3867,d1,1,drone+bluetooth,d1_3867,val,3867.0,1,1.0
+d1_3868,d1,1,drone+bluetooth,d1_3868,val,3868.0,1,1.0
+d1_3869,d1,1,drone+bluetooth,d1_3869,val,3869.0,1,1.0
+d1_3890,d1,1,drone+wifi+bluetooth,d1_3890,val,3890.0,1,0.99995995
+d1_3891,d1,1,drone+bluetooth,d1_3891,val,3891.0,1,1.0
+d1_3892,d1,1,drone+bluetooth,d1_3892,val,3892.0,1,0.99997246
+d1_3893,d1,1,drone+wifi+bluetooth,d1_3893,val,3893.0,1,1.0
+d1_3894,d1,1,drone+wifi+bluetooth,d1_3894,val,3894.0,1,0.99999976
+d1_3895,d1,1,drone+bluetooth,d1_3895,val,3895.0,1,1.0
+d1_3896,d1,1,drone+bluetooth,d1_3896,val,3896.0,1,1.0
+d1_3897,d1,1,drone+wifi+bluetooth,d1_3897,val,3897.0,1,0.99999964
+d1_3898,d1,1,drone+bluetooth,d1_3898,val,3898.0,1,1.0
+d1_3899,d1,1,drone+bluetooth,d1_3899,val,3899.0,1,1.0
+d1_3900,d1,1,drone+bluetooth,d1_3900,val,3900.0,1,0.99999976
+d1_3901,d1,1,drone+bluetooth,d1_3901,val,3901.0,1,0.9999993
+d1_3902,d1,1,drone+bluetooth,d1_3902,val,3902.0,1,0.9999925
+d1_3903,d1,1,drone+bluetooth,d1_3903,val,3903.0,1,1.0
+d1_3905,d1,1,drone+bluetooth,d1_3905,val,3905.0,1,1.0
+d1_3906,d1,1,drone+bluetooth,d1_3906,val,3906.0,1,1.0
+d1_3907,d1,1,drone+bluetooth,d1_3907,val,3907.0,1,1.0
+d1_3908,d1,1,drone+bluetooth,d1_3908,val,3908.0,1,0.9999999
+d1_3909,d1,1,drone+bluetooth,d1_3909,val,3909.0,1,0.9999149
+d1_3910,d1,1,drone+bluetooth,d1_3910,val,3910.0,1,0.9867987
+d1_3911,d1,1,drone+wifi+bluetooth,d1_3911,val,3911.0,1,0.9999994
+d1_3912,d1,1,drone+bluetooth,d1_3912,val,3912.0,1,1.0
+d1_3913,d1,1,drone+wifi+bluetooth,d1_3913,val,3913.0,1,1.0
+d1_3914,d1,1,drone+bluetooth,d1_3914,val,3914.0,1,0.9999962
+d1_3915,d1,1,drone+bluetooth,d1_3915,val,3915.0,1,0.99999917
+d1_3916,d1,1,drone+bluetooth,d1_3916,val,3916.0,1,1.0
+d1_3917,d1,1,drone+bluetooth,d1_3917,val,3917.0,1,1.0
+d1_3918,d1,1,drone+bluetooth,d1_3918,val,3918.0,1,1.0
+d1_3919,d1,1,drone+bluetooth,d1_3919,val,3919.0,1,1.0
+d1_3920,d1,1,drone+bluetooth,d1_3920,val,3920.0,1,1.0
+d1_3921,d1,1,drone+bluetooth,d1_3921,val,3921.0,1,0.9999999
+d1_3922,d1,1,drone+bluetooth,d1_3922,val,3922.0,1,0.99999964
+d1_3923,d1,1,drone+bluetooth,d1_3923,val,3923.0,1,1.0
+d1_3924,d1,1,drone+bluetooth,d1_3924,val,3924.0,1,0.99999976
+d1_3925,d1,1,drone+bluetooth,d1_3925,val,3925.0,1,1.0
+d1_3926,d1,1,drone+wifi+bluetooth,d1_3926,val,3926.0,1,0.9999913
+d1_3927,d1,1,drone+bluetooth,d1_3927,val,3927.0,1,0.9999901
+d1_3928,d1,1,drone+bluetooth,d1_3928,val,3928.0,1,0.9999995
+d1_3929,d1,1,drone+wifi+bluetooth,d1_3929,val,3929.0,1,0.9999633
+d1_3930,d1,1,drone+bluetooth,d1_3930,val,3930.0,1,0.99999774
+d1_3931,d1,1,drone+bluetooth,d1_3931,val,3931.0,1,0.99963224
+d1_3932,d1,1,drone+bluetooth,d1_3932,val,3932.0,1,1.0
+d1_3933,d1,1,drone+bluetooth,d1_3933,val,3933.0,1,1.0
+d1_3934,d1,1,drone+bluetooth,d1_3934,val,3934.0,1,1.0
+d1_3935,d1,1,drone+bluetooth,d1_3935,val,3935.0,1,1.0
+d1_3936,d1,1,drone+bluetooth,d1_3936,val,3936.0,1,0.99999034
+d1_3937,d1,1,drone+wifi+bluetooth,d1_3937,val,3937.0,1,0.9999995
+d1_3938,d1,1,drone+bluetooth,d1_3938,val,3938.0,1,1.0
+d1_3939,d1,1,drone+bluetooth,d1_3939,val,3939.0,1,1.0
+d1_3940,d1,1,drone+wifi+bluetooth,d1_3940,val,3940.0,1,1.0
+d1_3941,d1,1,drone+bluetooth,d1_3941,val,3941.0,1,1.0
+d1_3942,d1,1,drone+bluetooth,d1_3942,val,3942.0,1,0.9999846
+d1_3943,d1,1,drone+bluetooth,d1_3943,val,3943.0,1,1.0
+d1_3944,d1,1,drone+bluetooth,d1_3944,val,3944.0,1,1.0
+d1_3945,d1,1,drone+bluetooth,d1_3945,val,3945.0,1,1.0
+d1_3946,d1,1,drone+bluetooth,d1_3946,val,3946.0,1,0.99999964
+d1_3947,d1,1,drone+bluetooth,d1_3947,val,3947.0,1,0.99999964
+d1_3948,d1,1,drone+bluetooth,d1_3948,val,3948.0,1,1.0
+d1_3949,d1,1,drone+bluetooth,d1_3949,val,3949.0,1,1.0
+d1_3950,d1,1,drone+bluetooth,d1_3950,val,3950.0,1,1.0
+d1_3951,d1,1,drone+wifi+bluetooth,d1_3951,val,3951.0,1,0.9999987
+d1_3952,d1,1,drone+bluetooth,d1_3952,val,3952.0,1,1.0
+d1_3953,d1,1,drone+bluetooth,d1_3953,val,3953.0,1,1.0
+d1_3954,d1,1,drone+bluetooth,d1_3954,val,3954.0,1,1.0
+d1_3955,d1,1,drone+bluetooth,d1_3955,val,3955.0,1,0.99999976
+d1_3956,d1,1,drone+bluetooth,d1_3956,val,3956.0,1,0.9998603
+d1_3957,d1,1,drone+bluetooth,d1_3957,val,3957.0,1,0.9995653
+d1_3958,d1,1,drone+bluetooth,d1_3958,val,3958.0,1,0.99999225
+d1_3959,d1,1,drone+bluetooth,d1_3959,val,3959.0,1,1.0
+d1_3960,d1,1,drone+bluetooth,d1_3960,val,3960.0,1,1.0
+d1_3961,d1,1,drone+wifi+bluetooth,d1_3961,val,3961.0,1,1.0
+d1_3962,d1,1,drone+bluetooth,d1_3962,val,3962.0,1,0.9999982
+d1_3963,d1,1,drone+bluetooth,d1_3963,val,3963.0,1,0.9973507
+d1_3964,d1,1,drone+bluetooth,d1_3964,val,3964.0,1,1.0
+d1_3965,d1,1,drone+wifi+bluetooth,d1_3965,val,3965.0,1,0.99999917
+d1_3966,d1,1,drone+wifi,d1_3966,val,3966.0,1,0.9999994
+d1_3967,d1,1,drone+wifi+bluetooth,d1_3967,val,3967.0,1,0.9999999
+d1_3968,d1,1,drone,d1_3968,val,3968.0,1,0.9960359
+d1_3969,d1,1,drone+wifi+bluetooth,d1_3969,val,3969.0,1,0.9999999
+d1_3970,d1,1,drone+bluetooth,d1_3970,val,3970.0,1,1.0
+d1_3971,d1,1,drone+bluetooth,d1_3971,val,3971.0,1,1.0
+d1_3972,d1,1,drone+bluetooth,d1_3972,val,3972.0,1,1.0
+d1_3973,d1,1,drone+bluetooth,d1_3973,val,3973.0,1,1.0
+d1_3974,d1,1,drone+wifi+bluetooth,d1_3974,val,3974.0,1,1.0
+d1_3975,d1,1,drone+bluetooth,d1_3975,val,3975.0,1,0.9999893
+d1_3976,d1,1,drone+bluetooth,d1_3976,val,3976.0,1,1.0
+d1_3977,d1,1,drone+bluetooth,d1_3977,val,3977.0,1,0.99999154
+d1_3978,d1,1,drone+bluetooth,d1_3978,val,3978.0,1,0.9999993
+d1_3979,d1,1,drone+bluetooth,d1_3979,val,3979.0,1,0.99998355
+d1_3980,d1,1,drone+bluetooth,d1_3980,val,3980.0,1,0.9999535
+d1_3981,d1,1,drone+bluetooth,d1_3981,val,3981.0,1,0.99996746
+d1_3982,d1,1,drone+bluetooth,d1_3982,val,3982.0,1,1.0
+d1_3983,d1,1,drone+bluetooth,d1_3983,val,3983.0,1,0.99997866
+d1_3984,d1,1,drone+bluetooth,d1_3984,val,3984.0,1,0.9999348
+d1_3985,d1,1,drone+bluetooth,d1_3985,val,3985.0,1,1.0
+d1_3986,d1,1,drone+bluetooth,d1_3986,val,3986.0,1,0.99999774
+d1_3987,d1,1,drone+bluetooth,d1_3987,val,3987.0,1,1.0
+d1_3988,d1,1,drone+bluetooth,d1_3988,val,3988.0,1,1.0
+d1_3989,d1,1,drone+bluetooth,d1_3989,val,3989.0,1,0.9999994
+d1_3990,d1,1,drone+wifi+bluetooth,d1_3990,val,3990.0,1,0.9999999
+d1_3991,d1,1,drone,d1_3991,val,3991.0,1,0.9211659
+d1_3992,d1,1,drone+bluetooth,d1_3992,val,3992.0,1,1.0
+d1_3993,d1,1,drone+wifi+bluetooth,d1_3993,val,3993.0,1,0.9999218
+d1_3994,d1,1,drone+bluetooth,d1_3994,val,3994.0,1,1.0
+d1_3995,d1,1,drone+bluetooth,d1_3995,val,3995.0,1,1.0
+d1_3996,d1,1,drone+bluetooth,d1_3996,val,3996.0,1,0.9999943
+d1_3997,d1,1,drone+bluetooth,d1_3997,val,3997.0,1,0.9999999
+d1_3998,d1,1,drone+bluetooth,d1_3998,val,3998.0,1,0.99982315
+d1_3999,d1,1,drone+bluetooth,d1_3999,val,3999.0,1,1.0
+d1_4000,d1,1,drone+bluetooth,d1_4000,val,4000.0,1,1.0
+d1_4001,d1,1,drone+wifi+bluetooth,d1_4001,val,4001.0,1,1.0
+d1_4641,d1,1,drone+bluetooth,d1_4641,val,4641.0,1,1.0
+d1_4642,d1,1,drone+bluetooth,d1_4642,val,4642.0,1,1.0
+d1_4643,d1,1,drone+wifi+bluetooth,d1_4643,val,4643.0,1,1.0
+d1_4644,d1,1,drone+bluetooth,d1_4644,val,4644.0,1,1.0
+d1_4645,d1,1,drone+bluetooth,d1_4645,val,4645.0,1,1.0
+d1_4646,d1,1,drone+bluetooth,d1_4646,val,4646.0,1,1.0
+d1_4647,d1,1,drone+bluetooth,d1_4647,val,4647.0,1,1.0
+d1_4648,d1,1,drone+bluetooth,d1_4648,val,4648.0,1,1.0
+d1_4649,d1,1,drone+wifi+bluetooth,d1_4649,val,4649.0,1,1.0
+d1_4650,d1,1,drone+bluetooth,d1_4650,val,4650.0,1,1.0
+d1_4651,d1,1,drone+bluetooth,d1_4651,val,4651.0,1,1.0
+d1_4652,d1,1,drone+wifi+bluetooth,d1_4652,val,4652.0,1,1.0
+d1_4653,d1,1,drone+bluetooth,d1_4653,val,4653.0,1,1.0
+d1_4654,d1,1,drone+bluetooth,d1_4654,val,4654.0,1,1.0
+d1_4655,d1,1,drone+bluetooth,d1_4655,val,4655.0,1,1.0
+d1_4656,d1,1,drone+bluetooth,d1_4656,val,4656.0,1,1.0
+d1_4657,d1,1,drone+wifi+bluetooth,d1_4657,val,4657.0,1,1.0
+d1_4658,d1,1,drone+bluetooth,d1_4658,val,4658.0,1,0.9999999
+d1_4659,d1,1,drone+bluetooth,d1_4659,val,4659.0,1,1.0
+d1_4660,d1,1,drone+bluetooth,d1_4660,val,4660.0,1,1.0
+d1_4661,d1,1,drone+bluetooth,d1_4661,val,4661.0,1,1.0
+d1_4662,d1,1,drone+bluetooth,d1_4662,val,4662.0,1,1.0
+d1_4663,d1,1,drone+bluetooth,d1_4663,val,4663.0,1,1.0
+d1_4664,d1,1,drone+bluetooth,d1_4664,val,4664.0,1,1.0
+d1_4665,d1,1,drone,d1_4665,val,4665.0,1,1.0
+d1_4666,d1,1,drone+bluetooth,d1_4666,val,4666.0,1,1.0
+d1_4667,d1,1,drone+bluetooth,d1_4667,val,4667.0,1,1.0
+d1_4668,d1,1,drone+bluetooth,d1_4668,val,4668.0,1,1.0
+d1_4669,d1,1,drone+bluetooth,d1_4669,val,4669.0,1,1.0
+d1_4670,d1,1,drone+bluetooth,d1_4670,val,4670.0,1,1.0
+d1_4671,d1,1,drone+bluetooth,d1_4671,val,4671.0,1,1.0
+d1_4672,d1,1,drone+bluetooth,d1_4672,val,4672.0,1,1.0
+d1_4673,d1,1,drone+bluetooth,d1_4673,val,4673.0,1,1.0
+d1_4674,d1,1,drone+bluetooth,d1_4674,val,4674.0,1,1.0
+d1_4675,d1,1,drone+bluetooth,d1_4675,val,4675.0,1,1.0
+d1_4676,d1,1,drone+bluetooth,d1_4676,val,4676.0,1,1.0
+d1_4677,d1,1,drone+bluetooth,d1_4677,val,4677.0,1,1.0
+d1_4678,d1,1,drone+bluetooth,d1_4678,val,4678.0,1,1.0
+d1_4679,d1,1,drone+bluetooth,d1_4679,val,4679.0,1,1.0
+d1_4680,d1,1,drone+bluetooth,d1_4680,val,4680.0,1,1.0
+d1_4681,d1,1,drone+bluetooth,d1_4681,val,4681.0,1,1.0
+d1_4682,d1,1,drone+bluetooth,d1_4682,val,4682.0,1,0.9999982
+d1_4683,d1,1,drone+bluetooth,d1_4683,val,4683.0,1,0.9999999
+d1_4684,d1,1,drone+bluetooth,d1_4684,val,4684.0,1,1.0
+d1_4685,d1,1,drone+bluetooth,d1_4685,val,4685.0,1,1.0
+d1_4686,d1,1,drone+bluetooth,d1_4686,val,4686.0,1,1.0
+d1_4687,d1,1,drone+bluetooth,d1_4687,val,4687.0,1,1.0
+d1_4688,d1,1,drone+bluetooth,d1_4688,val,4688.0,1,1.0
+d1_4689,d1,1,drone+bluetooth,d1_4689,val,4689.0,1,1.0
+d1_4690,d1,1,drone+bluetooth,d1_4690,val,4690.0,1,1.0
+d1_4691,d1,1,drone+bluetooth,d1_4691,val,4691.0,1,1.0
+d1_4692,d1,1,drone+bluetooth,d1_4692,val,4692.0,1,1.0
+d1_4693,d1,1,drone+bluetooth,d1_4693,val,4693.0,1,1.0
+d1_4694,d1,1,drone+bluetooth,d1_4694,val,4694.0,1,1.0
+d1_4695,d1,1,drone+bluetooth,d1_4695,val,4695.0,1,1.0
+d1_4696,d1,1,drone+bluetooth,d1_4696,val,4696.0,1,1.0
+d1_4697,d1,1,drone+bluetooth,d1_4697,val,4697.0,1,1.0
+d1_4698,d1,1,drone+bluetooth,d1_4698,val,4698.0,1,1.0
+d1_4699,d1,1,drone+bluetooth,d1_4699,val,4699.0,1,1.0
+d1_4700,d1,1,drone+bluetooth,d1_4700,val,4700.0,1,1.0
+d1_4701,d1,1,drone+bluetooth,d1_4701,val,4701.0,1,1.0
+d1_4702,d1,1,drone+bluetooth,d1_4702,val,4702.0,1,1.0
+d1_4703,d1,1,drone+bluetooth,d1_4703,val,4703.0,1,1.0
+d1_4704,d1,1,drone+bluetooth,d1_4704,val,4704.0,1,1.0
+d1_4705,d1,1,drone+bluetooth,d1_4705,val,4705.0,1,1.0
+d1_4706,d1,1,drone+bluetooth,d1_4706,val,4706.0,1,1.0
+d1_4707,d1,1,drone+bluetooth,d1_4707,val,4707.0,1,1.0
+d1_4708,d1,1,drone+wifi+bluetooth,d1_4708,val,4708.0,1,1.0
+d1_4709,d1,1,drone+bluetooth,d1_4709,val,4709.0,1,1.0
+d1_4710,d1,1,drone+bluetooth,d1_4710,val,4710.0,1,1.0
+d1_4711,d1,1,drone+bluetooth,d1_4711,val,4711.0,1,1.0
+d1_4712,d1,1,drone+bluetooth,d1_4712,val,4712.0,1,1.0
+d1_4713,d1,1,drone+bluetooth,d1_4713,val,4713.0,1,1.0
+d1_4714,d1,1,drone+bluetooth,d1_4714,val,4714.0,1,1.0
+d1_4715,d1,1,drone+wifi+bluetooth,d1_4715,val,4715.0,1,1.0
+d1_4716,d1,1,drone+bluetooth,d1_4716,val,4716.0,1,1.0
+d1_4717,d1,1,drone+bluetooth,d1_4717,val,4717.0,1,1.0
+d1_4718,d1,1,drone+bluetooth,d1_4718,val,4718.0,1,1.0
+d1_4719,d1,1,drone,d1_4719,val,4719.0,1,1.0
+d1_4720,d1,1,drone+bluetooth,d1_4720,val,4720.0,1,1.0
+d1_4721,d1,1,drone+bluetooth,d1_4721,val,4721.0,1,1.0
+d1_4722,d1,1,drone+bluetooth,d1_4722,val,4722.0,1,1.0
+d1_4723,d1,1,drone+bluetooth,d1_4723,val,4723.0,1,1.0
+d1_4724,d1,1,drone+bluetooth,d1_4724,val,4724.0,1,0.9999999
+d1_4725,d1,1,drone+bluetooth,d1_4725,val,4725.0,1,1.0
+d1_4726,d1,1,drone+bluetooth,d1_4726,val,4726.0,1,1.0
+d1_4727,d1,1,drone+bluetooth,d1_4727,val,4727.0,1,1.0
+d1_4728,d1,1,drone+bluetooth,d1_4728,val,4728.0,1,1.0
+d1_4729,d1,1,drone+bluetooth,d1_4729,val,4729.0,1,1.0
+d1_4730,d1,1,drone+bluetooth,d1_4730,val,4730.0,1,1.0
+d1_4731,d1,1,drone+bluetooth,d1_4731,val,4731.0,1,1.0
+d1_4732,d1,1,drone+bluetooth,d1_4732,val,4732.0,1,1.0
+d1_4733,d1,1,drone+bluetooth,d1_4733,val,4733.0,1,1.0
+d1_4734,d1,1,drone+bluetooth,d1_4734,val,4734.0,1,1.0
+d1_4735,d1,1,drone+bluetooth,d1_4735,val,4735.0,1,0.99999857
+d1_4736,d1,1,drone+bluetooth,d1_4736,val,4736.0,1,1.0
+d1_4737,d1,1,drone+bluetooth,d1_4737,val,4737.0,1,1.0
+d1_4738,d1,1,drone+bluetooth,d1_4738,val,4738.0,1,1.0
+d1_4739,d1,1,drone+bluetooth,d1_4739,val,4739.0,1,1.0
+d1_4740,d1,1,drone+bluetooth,d1_4740,val,4740.0,1,1.0
+d1_4741,d1,1,drone+bluetooth,d1_4741,val,4741.0,1,1.0
+d1_4742,d1,1,drone+bluetooth,d1_4742,val,4742.0,1,1.0
+d1_4743,d1,1,drone+bluetooth,d1_4743,val,4743.0,1,1.0
+d1_4744,d1,1,drone+bluetooth,d1_4744,val,4744.0,1,1.0
+d1_4745,d1,1,drone+bluetooth,d1_4745,val,4745.0,1,1.0
+d1_4746,d1,1,drone+bluetooth,d1_4746,val,4746.0,1,1.0
+d1_4747,d1,1,drone+bluetooth,d1_4747,val,4747.0,1,1.0
+d1_4748,d1,1,drone+bluetooth,d1_4748,val,4748.0,1,1.0
+d1_4749,d1,1,drone+bluetooth,d1_4749,val,4749.0,1,1.0
+d1_4750,d1,1,drone,d1_4750,val,4750.0,1,0.99999976
+d1_4751,d1,1,drone+bluetooth,d1_4751,val,4751.0,1,1.0
+d1_4752,d1,1,drone+bluetooth,d1_4752,val,4752.0,1,1.0
+d1_4753,d1,1,drone+bluetooth,d1_4753,val,4753.0,1,0.9999999
+d1_4754,d1,1,drone+bluetooth,d1_4754,val,4754.0,1,1.0
+d1_4755,d1,1,drone+bluetooth,d1_4755,val,4755.0,1,0.9999999
+d1_4756,d1,1,drone+bluetooth,d1_4756,val,4756.0,1,1.0
+d1_4757,d1,1,drone+bluetooth,d1_4757,val,4757.0,1,1.0
+d1_4758,d1,1,drone+bluetooth,d1_4758,val,4758.0,1,1.0
+d1_4759,d1,1,drone+bluetooth,d1_4759,val,4759.0,1,1.0
+d1_4760,d1,1,drone+bluetooth,d1_4760,val,4760.0,1,1.0
+d1_4761,d1,1,drone+bluetooth,d1_4761,val,4761.0,1,1.0
+d1_4762,d1,1,drone+bluetooth,d1_4762,val,4762.0,1,1.0
+d1_4763,d1,1,drone+bluetooth,d1_4763,val,4763.0,1,1.0
+d1_4764,d1,1,drone+bluetooth,d1_4764,val,4764.0,1,1.0
+d1_4765,d1,1,drone+bluetooth,d1_4765,val,4765.0,1,1.0
+d1_4766,d1,1,drone+bluetooth,d1_4766,val,4766.0,1,1.0
+d1_4767,d1,1,drone+bluetooth,d1_4767,val,4767.0,1,1.0
+d1_4768,d1,1,drone+bluetooth,d1_4768,val,4768.0,1,1.0
+d1_4769,d1,1,drone+bluetooth,d1_4769,val,4769.0,1,0.99999106
+d1_4770,d1,1,drone+bluetooth,d1_4770,val,4770.0,1,1.0
+d1_4771,d1,1,drone+bluetooth,d1_4771,val,4771.0,1,1.0
+d1_4772,d1,1,drone+bluetooth,d1_4772,val,4772.0,1,1.0
+d1_4774,d1,1,drone+bluetooth,d1_4774,val,4774.0,1,1.0
+d1_4775,d1,1,drone+bluetooth,d1_4775,val,4775.0,1,1.0
+d1_4776,d1,1,drone+bluetooth,d1_4776,val,4776.0,1,1.0
+d1_4777,d1,1,drone+bluetooth,d1_4777,val,4777.0,1,1.0
+d1_4778,d1,1,drone+bluetooth,d1_4778,val,4778.0,1,1.0
+d1_4779,d1,1,drone+bluetooth,d1_4779,val,4779.0,1,1.0
+d1_4780,d1,1,drone+bluetooth,d1_4780,val,4780.0,1,1.0
+d1_4781,d1,1,drone+bluetooth,d1_4781,val,4781.0,1,1.0
+d1_4782,d1,1,drone+bluetooth,d1_4782,val,4782.0,1,1.0
+d1_4783,d1,1,drone+bluetooth,d1_4783,val,4783.0,1,1.0
+d1_4784,d1,1,drone+bluetooth,d1_4784,val,4784.0,1,1.0
+d1_4785,d1,1,drone+bluetooth,d1_4785,val,4785.0,1,1.0
+d1_4786,d1,1,drone+bluetooth,d1_4786,val,4786.0,1,1.0
+d1_4787,d1,1,drone+bluetooth,d1_4787,val,4787.0,1,1.0
+d1_4788,d1,1,drone+bluetooth,d1_4788,val,4788.0,1,1.0
+d1_4789,d1,1,drone+bluetooth,d1_4789,val,4789.0,1,1.0
+d1_4790,d1,1,drone+bluetooth,d1_4790,val,4790.0,1,1.0
+d1_4791,d1,1,drone+bluetooth,d1_4791,val,4791.0,1,0.9999999
+d1_4792,d1,1,drone+bluetooth,d1_4792,val,4792.0,1,1.0
+d1_4793,d1,1,drone+bluetooth,d1_4793,val,4793.0,1,1.0
+d1_4794,d1,1,drone+bluetooth,d1_4794,val,4794.0,1,1.0
+d1_4795,d1,1,drone+bluetooth,d1_4795,val,4795.0,1,1.0
+d1_4796,d1,1,drone+bluetooth,d1_4796,val,4796.0,1,1.0
+d1_4797,d1,1,drone+bluetooth,d1_4797,val,4797.0,1,1.0
+mix_val_0,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,1.0
+mix_val_1,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,1.0
+mix_val_2,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,1.0
+mix_val_3,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,1.0
+mix_val_4,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,1.0
+mix_val_5,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.99966025
+mix_val_6,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,1.0
+mix_val_7,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,1.0
+mix_val_8,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,1.0
+mix_val_9,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,1.0
+mix_val_10,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.99999905
+mix_val_11,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,1.0
+mix_val_12,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,1.0
+mix_val_13,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,1.0
+mix_val_14,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,1.0
+mix_val_15,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.999995
+mix_val_16,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,1.0
+mix_val_17,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,1.0
+mix_val_18,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,1.0
+mix_val_19,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,1.0
+mix_val_20,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.9997687
+mix_val_21,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.9999976
+mix_val_22,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,1.0
+mix_val_23,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,1.0
+mix_val_24,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,1.0
+mix_val_25,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,1.0
+mix_val_26,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,1.0
+mix_val_27,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,1.0
+mix_val_28,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.9999981
+mix_val_29,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,1.0
+mix_val_30,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,1.0
+mix_val_31,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,1.0
+mix_val_32,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.99999964
+mix_val_33,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,1.0
+mix_val_34,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.99944824
+mix_val_35,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,1.0
+mix_val_36,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.99998164
+mix_val_37,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.9999995
+mix_val_38,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,1.0
+mix_val_39,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.9999988
+mix_val_40,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,1.0
+mix_val_41,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,1.0
+mix_val_42,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.9999994
+mix_val_43,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,1.0
+mix_val_44,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.9999999
+mix_val_45,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,1.0
+mix_val_46,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,1.0
+mix_val_47,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,1.0
+mix_val_48,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.9999846
+mix_val_49,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.99999976
+mix_val_50,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,1.0
+mix_val_51,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,1.0
+mix_val_52,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,1.0
+mix_val_53,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.9999999
+mix_val_54,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,1.0
+mix_val_55,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,1.0
+mix_val_56,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,1.0
+mix_val_57,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.9576898
+mix_val_58,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.9999993
+mix_val_59,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,1.0
+mix_val_60,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,1.0
+mix_val_61,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,1.0
+mix_val_62,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,1.0
+mix_val_63,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,1.0
+mix_val_64,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,1.0
+mix_val_65,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,1.0
+mix_val_66,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,1.0
+mix_val_67,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.99999845
+mix_val_68,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,1.0
+mix_val_69,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,1.0
+mix_val_70,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,1.0
+mix_val_71,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,1.0
+mix_val_72,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.00940192
+mix_val_73,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,1.0
+mix_val_74,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,1.0
+mix_val_75,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,1.0
+mix_val_76,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.9997003
+mix_val_77,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,1.0
+mix_val_78,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,1.0
+mix_val_79,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,1.0
+mix_val_80,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,1.0
+mix_val_81,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.9999689
+mix_val_82,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,1.0
+mix_val_83,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,1.0
+mix_val_84,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,1.0
+mix_val_85,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,1.0
+mix_val_86,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,1.0
+mix_val_87,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.9999987
+mix_val_88,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,1.0
+mix_val_89,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.9999901
+mix_val_90,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,1.0
+mix_val_91,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,1.0
+mix_val_92,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.99999404
+mix_val_93,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.999775
+mix_val_94,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,1.0
+mix_val_95,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,1.0
+mix_val_96,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,1.0
+mix_val_97,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,1.0
+mix_val_98,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.99999976
+mix_val_99,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,1.0
+mix_val_100,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,1.0
+mix_val_101,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,1.0
+mix_val_102,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.99355364
+mix_val_103,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,1.0
+mix_val_104,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.9999987
+mix_val_105,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,1.0
+mix_val_106,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.99996567
+mix_val_107,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,1.0
+mix_val_108,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.9999993
+mix_val_109,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,1.0
+mix_val_110,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,1.0
+mix_val_111,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,1.0
+mix_val_112,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,1.0
+mix_val_113,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,1.0
+mix_val_114,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,1.0
+mix_val_115,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,1.0
+mix_val_116,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,1.0
+mix_val_117,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,1.0
+mix_val_118,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.99999535
+mix_val_119,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,1.0
+mix_val_120,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.99999976
+mix_val_121,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.9999982
+mix_val_122,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,1.0
+mix_val_123,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.99999917
+mix_val_124,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.99999666
+mix_val_125,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,1.0
+mix_val_126,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.9908132
+mix_val_127,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,1.0
+mix_val_128,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,1.0
+mix_val_129,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.9999994
+mix_val_130,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,1.0
+mix_val_131,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.93221813
+mix_val_132,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,1.0
+mix_val_133,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,1.0
+mix_val_134,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,1.0
+mix_val_135,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.9999889
+mix_val_136,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.9999999
+mix_val_137,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,1.0
+mix_val_138,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.99999964
+mix_val_139,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,1.0
+mix_val_140,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,1.0
+mix_val_141,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.99999976
+mix_val_142,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.9999999
+mix_val_143,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.9999994
+mix_val_144,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,1.0
+mix_val_145,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,1.0
+mix_val_146,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.99999964
+mix_val_147,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,1.0
+mix_val_148,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,1.0
+mix_val_149,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,1.0
+mix_val_150,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.99984705
+mix_val_151,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,1.0
+mix_val_152,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,1.0
+mix_val_153,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.99999976
+mix_val_154,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.99996364
+mix_val_155,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.9999999
+mix_val_156,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.9040865
+mix_val_157,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,1.0
+mix_val_158,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,1.0
+mix_val_159,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,1.0
+mix_val_160,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,1.0
+mix_val_161,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,1.0
+mix_val_162,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.99999595
+mix_val_163,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.99999845
+mix_val_164,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,1.0
+mix_val_165,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,1.0
+mix_val_166,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.9999511
+mix_val_167,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,1.0
+mix_val_168,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,1.0
+mix_val_169,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.9999999
+mix_val_170,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.9999958
+mix_val_171,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,1.0
+mix_val_172,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,1.0
+mix_val_173,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,1.0
+mix_val_174,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,1.0
+mix_val_175,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,1.0
+mix_val_176,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,1.0
+mix_val_177,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.9999988
+mix_val_178,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,1.0
+mix_val_179,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,1.0
+mix_val_180,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,1.0
+mix_val_181,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.96531695
+mix_val_182,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,1.0
+mix_val_183,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,1.0
+mix_val_184,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,1.0
+mix_val_185,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,1.0
+mix_val_186,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.9997795
+mix_val_187,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,1.0
+mix_val_188,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,1.0
+mix_val_189,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.9987821
+mix_val_190,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.9999956
+mix_val_191,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,1.0
+mix_val_192,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,1.0
+mix_val_193,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,1.0
+mix_val_194,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.9999995
+mix_val_195,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,1.0
+mix_val_196,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,1.0
+mix_val_197,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,1.0
+mix_val_198,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,1.0
+mix_val_199,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,1.0
+mix_val_200,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.9999788
+mix_val_201,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.999995
+mix_val_202,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,1.0
+mix_val_203,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.99999166
+mix_val_204,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,1.0
+mix_val_205,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.99999845
+mix_val_206,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,1.0
+mix_val_207,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.9996457
+mix_val_208,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.9999968
+mix_val_209,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,1.0
+mix_val_210,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.99807787
+mix_val_211,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,1.0
+mix_val_212,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.9999993
+mix_val_213,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,1.0
+mix_val_214,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.9923396
+mix_val_215,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,1.0
+mix_val_216,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.99970776
+mix_val_217,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,1.0
+mix_val_218,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.99696666
+mix_val_219,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.9999994
+mix_val_220,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.9999958
+mix_val_221,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,1.0
+mix_val_222,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.9999714
+mix_val_223,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.9999995
+mix_val_224,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,1.0
+mix_val_225,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.9998319
+mix_val_226,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.99999785
+mix_val_227,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,1.0
+mix_val_228,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,1.0
+mix_val_229,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,1.0
+mix_val_230,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,1.0
+mix_val_231,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.9991748
+mix_val_232,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,1.0
+mix_val_233,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,1.0
+mix_val_234,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,1.0
+mix_val_235,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,1.0
+mix_val_236,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,1.0
+mix_val_237,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,1.0
+mix_val_238,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.99999857
+mix_val_239,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,1.0
+mix_val_240,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,1.0
+mix_val_241,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,1.0
+mix_val_242,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,1.0
+mix_val_243,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,1.0
+mix_val_244,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,1.0
+mix_val_245,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,1.0
+mix_val_246,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,1.0
+mix_val_247,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,1.0
+mix_val_248,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,1.0
+mix_val_249,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.99999833
+mix_val_250,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.9999999
+mix_val_251,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,1.0
+mix_val_252,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,1.0
+mix_val_253,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.9999995
+mix_val_254,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,1.0
+mix_val_255,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.99999964
+mix_val_256,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,1.0
+mix_val_257,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,1.0
+mix_val_258,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,1.0
+mix_val_259,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,1.0
+mix_val_260,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.99999976
+mix_val_261,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.9999999
+mix_val_262,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.99999833
+mix_val_263,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,1.0
+mix_val_264,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,1.0
+mix_val_265,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,1.0
+mix_val_266,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,1.0
+mix_val_267,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,1.0
+mix_val_268,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.9999999
+mix_val_269,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,1.0
+mix_val_270,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,1.0
+mix_val_271,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,1.0
+mix_val_272,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,1.0
+mix_val_273,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,1.0
+mix_val_274,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,1.0
+mix_val_275,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,1.0
+mix_val_276,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,1.0
+mix_val_277,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.9999999
+mix_val_278,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.9999999
+mix_val_279,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,1.0
+mix_val_280,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.99994016
+mix_val_281,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,1.0
+mix_val_282,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,1.0
+mix_val_283,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,1.0
+mix_val_284,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.9999987
+mix_val_285,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,1.0
+mix_val_286,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,1.0
+mix_val_287,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,1.0
+mix_val_288,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,1.0
+mix_val_289,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,1.0
+mix_val_290,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,1.0
+mix_val_291,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,1.0
+mix_val_292,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.9999999
+mix_val_293,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.9999893
+mix_val_294,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.9999565
+mix_val_295,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,1.0
+mix_val_296,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.9999715
+mix_val_297,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,1.0
+mix_val_298,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,1.0
+mix_val_299,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.99999106
+mix_val_300,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,1.0
+mix_val_301,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,1.0
+mix_val_302,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,1.0
+mix_val_303,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,1.0
+mix_val_304,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,1.0
+mix_val_305,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,1.0
+mix_val_306,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.99999034
+mix_val_307,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,1.0
+mix_val_308,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,1.0
+mix_val_309,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.99999976
+mix_val_310,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.9999995
+mix_val_311,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.99997973
+mix_val_312,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.058631875
+mix_val_313,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.99998474
+mix_val_314,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,1.0
+mix_val_315,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.9999999
+mix_val_316,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.9999999
+mix_val_317,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,1.0
+mix_val_318,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.9994407
+mix_val_319,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,1.0
+mix_val_320,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.0069251996
+mix_val_321,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,1.0
+mix_val_322,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,1.0
+mix_val_323,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,1.0
+mix_val_324,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,1.0
+mix_val_325,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.9999995
+mix_val_326,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,1.0
+mix_val_327,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,1.0
+mix_val_328,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,1.0
+mix_val_329,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,1.0
+mix_val_330,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.9999995
+mix_val_331,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,1.0
+mix_val_332,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,1.0
+mix_val_333,mix,1,FRSKY-X20R,FRSKY-X20R,val,,1,1.0
+mix_val_334,mix,1,JUMPER-T14,JUMPER-T14,val,,1,1.0
+mix_val_335,mix,1,JUMPER-T14,JUMPER-T14,val,,1,1.0
+mix_val_336,mix,1,JUMPER-T14,JUMPER-T14,val,,1,0.9989484
+mix_val_337,mix,1,JUMPER-T14,JUMPER-T14,val,,1,1.0
+mix_val_338,mix,1,JUMPER-T14,JUMPER-T14,val,,1,1.0
+mix_val_339,mix,1,JUMPER-T14,JUMPER-T14,val,,1,1.0
+mix_val_340,mix,1,JUMPER-T14,JUMPER-T14,val,,1,1.0
+mix_val_341,mix,1,JUMPER-T14,JUMPER-T14,val,,1,1.0
+mix_val_342,mix,1,JUMPER-T14,JUMPER-T14,val,,1,1.0
+mix_val_343,mix,1,JUMPER-T14,JUMPER-T14,val,,1,1.0
+mix_val_344,mix,1,JUMPER-T14,JUMPER-T14,val,,1,1.0
+mix_val_345,mix,1,JUMPER-T14,JUMPER-T14,val,,1,1.0
+mix_val_346,mix,1,JUMPER-T14,JUMPER-T14,val,,1,1.0
+mix_val_347,mix,1,JUMPER-T14,JUMPER-T14,val,,1,1.0
+mix_val_348,mix,1,JUMPER-T14,JUMPER-T14,val,,1,1.0
+mix_val_349,mix,1,JUMPER-T14,JUMPER-T14,val,,1,1.0
+mix_val_350,mix,1,JUMPER-T14,JUMPER-T14,val,,1,1.0
+mix_val_351,mix,1,JUMPER-T14,JUMPER-T14,val,,1,1.0
+mix_val_352,mix,1,JUMPER-T14,JUMPER-T14,val,,1,1.0
+mix_val_353,mix,1,JUMPER-T14,JUMPER-T14,val,,1,1.0
+mix_val_354,mix,1,JUMPER-T14,JUMPER-T14,val,,1,1.0
+mix_val_355,mix,1,JUMPER-T14,JUMPER-T14,val,,1,0.9999949
+mix_val_356,mix,1,JUMPER-T14,JUMPER-T14,val,,1,1.0
+mix_val_357,mix,1,JUMPER-T14,JUMPER-T14,val,,1,1.0
+mix_val_358,mix,1,JUMPER-T14,JUMPER-T14,val,,1,1.0
+mix_val_359,mix,1,JUMPER-T14,JUMPER-T14,val,,1,0.9999999
+mix_val_360,mix,1,JUMPER-T14,JUMPER-T14,val,,1,1.0
+mix_val_361,mix,1,JUMPER-T14,JUMPER-T14,val,,1,0.9986388
+mix_val_362,mix,1,JUMPER-T14,JUMPER-T14,val,,1,1.0
+mix_val_363,mix,1,JUMPER-T14,JUMPER-T14,val,,1,1.0
+mix_val_364,mix,1,JUMPER-T14,JUMPER-T14,val,,1,1.0
+mix_val_365,mix,1,JUMPER-T14,JUMPER-T14,val,,1,1.0
+mix_val_366,mix,1,JUMPER-T14,JUMPER-T14,val,,1,1.0
+mix_val_367,mix,1,JUMPER-T14,JUMPER-T14,val,,1,0.9999999
+mix_val_368,mix,1,JUMPER-T14,JUMPER-T14,val,,1,1.0
+mix_val_369,mix,1,JUMPER-T14,JUMPER-T14,val,,1,1.0
+mix_val_370,mix,1,JUMPER-T14,JUMPER-T14,val,,1,0.9999995
+mix_val_371,mix,1,JUMPER-T14,JUMPER-T14,val,,1,1.0
+mix_val_372,mix,1,JUMPER-T14,JUMPER-T14,val,,1,1.0
+mix_val_373,mix,1,JUMPER-T14,JUMPER-T14,val,,1,1.0
+mix_val_374,mix,1,JUMPER-T14,JUMPER-T14,val,,1,1.0
+mix_val_375,mix,1,JUMPER-T14,JUMPER-T14,val,,1,1.0
+mix_val_376,mix,1,JUMPER-T14,JUMPER-T14,val,,1,1.0
+mix_val_377,mix,1,JUMPER-T14,JUMPER-T14,val,,1,1.0
+mix_val_378,mix,1,JUMPER-T14,JUMPER-T14,val,,1,1.0
+mix_val_379,mix,1,JUMPER-T14,JUMPER-T14,val,,1,0.9993099
+mix_val_380,mix,1,JUMPER-T14,JUMPER-T14,val,,1,1.0
+mix_val_381,mix,1,JUMPER-T14,JUMPER-T14,val,,1,1.0
+mix_val_382,mix,1,JUMPER-T14,JUMPER-T14,val,,1,1.0
+mix_val_383,mix,1,JUMPER-T14,JUMPER-T14,val,,1,1.0
+mix_val_384,mix,1,JUMPER-T14,JUMPER-T14,val,,1,1.0
+mix_val_385,mix,1,JUMPER-T14,JUMPER-T14,val,,1,1.0
+mix_val_386,mix,1,JUMPER-T14,JUMPER-T14,val,,1,1.0
+mix_val_387,mix,1,JUMPER-T14,JUMPER-T14,val,,1,1.0
+mix_val_388,mix,1,JUMPER-T14,JUMPER-T14,val,,1,1.0
+mix_val_389,mix,1,JUMPER-T14,JUMPER-T14,val,,1,1.0
+mix_val_390,mix,1,JUMPER-T14,JUMPER-T14,val,,1,0.9998343
+mix_val_391,mix,1,JUMPER-T14,JUMPER-T14,val,,1,1.0
+mix_val_392,mix,1,JUMPER-T14,JUMPER-T14,val,,1,1.0
+mix_val_393,mix,1,JUMPER-T14,JUMPER-T14,val,,1,1.0
+mix_val_394,mix,1,JUMPER-T14,JUMPER-T14,val,,1,1.0
+mix_val_395,mix,1,JUMPER-T14,JUMPER-T14,val,,1,1.0
+mix_val_396,mix,1,JUMPER-T14,JUMPER-T14,val,,1,1.0
+mix_val_397,mix,1,JUMPER-T14,JUMPER-T14,val,,1,0.9999999
+mix_val_398,mix,1,JUMPER-T14,JUMPER-T14,val,,1,1.0
+mix_val_399,mix,1,JUMPER-T14,JUMPER-T14,val,,1,1.0
+mix_val_400,mix,1,JUMPER-T14,JUMPER-T14,val,,1,1.0
+mix_val_401,mix,1,JUMPER-T14,JUMPER-T14,val,,1,0.9999809
+mix_val_402,mix,1,JUMPER-T14,JUMPER-T14,val,,1,0.9794871
+mix_val_403,mix,1,JUMPER-T14,JUMPER-T14,val,,1,1.0
+mix_val_404,mix,1,JUMPER-T14,JUMPER-T14,val,,1,1.0
+mix_val_405,mix,1,JUMPER-T14,JUMPER-T14,val,,1,1.0
+mix_val_406,mix,1,JUMPER-T14,JUMPER-T14,val,,1,1.0
+mix_val_407,mix,1,JUMPER-T14,JUMPER-T14,val,,1,1.0
+mix_val_408,mix,1,JUMPER-T14,JUMPER-T14,val,,1,1.0
+mix_val_409,mix,1,JUMPER-T14,JUMPER-T14,val,,1,1.0
+mix_val_410,mix,1,JUMPER-T14,JUMPER-T14,val,,1,1.0
+mix_val_411,mix,1,JUMPER-T14,JUMPER-T14,val,,1,1.0
+mix_val_412,mix,1,JUMPER-T14,JUMPER-T14,val,,1,1.0
+mix_val_413,mix,1,JUMPER-T14,JUMPER-T14,val,,1,1.0
+mix_val_414,mix,1,JUMPER-T14,JUMPER-T14,val,,1,1.0
+mix_val_415,mix,1,JUMPER-T14,JUMPER-T14,val,,1,1.0
+mix_val_416,mix,1,JUMPER-T14,JUMPER-T14,val,,1,1.0
+mix_val_417,mix,1,JUMPER-T14,JUMPER-T14,val,,1,1.0
+mix_val_418,mix,1,JUMPER-T14,JUMPER-T14,val,,1,1.0
+mix_val_419,mix,1,JUMPER-T14,JUMPER-T14,val,,1,0.99990773
+mix_val_420,mix,1,JUMPER-T14,JUMPER-T14,val,,1,1.0
+mix_val_421,mix,1,JUMPER-T14,JUMPER-T14,val,,1,1.0
+mix_val_422,mix,1,JUMPER-T14,JUMPER-T14,val,,1,1.0
+mix_val_423,mix,1,JUMPER-T14,JUMPER-T14,val,,1,1.0
+mix_val_424,mix,1,JUMPER-T14,JUMPER-T14,val,,1,1.0
+mix_val_425,mix,1,JUMPER-T14,JUMPER-T14,val,,1,1.0
+mix_val_426,mix,1,JUMPER-T14,JUMPER-T14,val,,1,1.0
+mix_val_427,mix,1,JUMPER-T14,JUMPER-T14,val,,1,0.9994455
+mix_val_428,mix,1,JUMPER-T14,JUMPER-T14,val,,1,1.0
+mix_val_429,mix,1,JUMPER-T14,JUMPER-T14,val,,1,1.0
+mix_val_430,mix,1,JUMPER-T14,JUMPER-T14,val,,1,1.0
+mix_val_431,mix,1,JUMPER-T14,JUMPER-T14,val,,1,1.0
+mix_val_432,mix,1,JUMPER-T14,JUMPER-T14,val,,1,0.99869967
+mix_val_433,mix,1,JUMPER-T14,JUMPER-T14,val,,1,1.0
+mix_val_434,mix,1,JUMPER-T14,JUMPER-T14,val,,1,1.0
+mix_val_435,mix,1,JUMPER-T14,JUMPER-T14,val,,1,0.887371
+mix_val_436,mix,1,JUMPER-T14,JUMPER-T14,val,,1,1.0
+mix_val_437,mix,1,JUMPER-T14,JUMPER-T14,val,,1,1.0
+mix_val_438,mix,1,JUMPER-T14,JUMPER-T14,val,,1,1.0
+mix_val_439,mix,1,JUMPER-T14,JUMPER-T14,val,,1,1.0
+mix_val_440,mix,1,JUMPER-T14,JUMPER-T14,val,,1,1.0
+mix_val_441,mix,1,JUMPER-T14,JUMPER-T14,val,,1,0.9999999
+mix_val_442,mix,1,JUMPER-T14,JUMPER-T14,val,,1,1.0
+mix_val_443,mix,1,JUMPER-T14,JUMPER-T14,val,,1,0.9999999
+mix_val_444,mix,1,JUMPER-T14,JUMPER-T14,val,,1,0.99991
+mix_val_445,mix,1,JUMPER-T14,JUMPER-T14,val,,1,0.9999995
+mix_val_446,mix,1,JUMPER-T14,JUMPER-T14,val,,1,1.0
+mix_val_447,mix,1,JUMPER-T14,JUMPER-T14,val,,1,1.0
+mix_val_448,mix,1,JUMPER-T14,JUMPER-T14,val,,1,1.0
+mix_val_449,mix,1,JUMPER-T14,JUMPER-T14,val,,1,1.0
+mix_val_450,mix,1,JUMPER-T14,JUMPER-T14,val,,1,1.0
+mix_val_451,mix,1,JUMPER-T14,JUMPER-T14,val,,1,0.9999999
+mix_val_452,mix,1,JUMPER-T14,JUMPER-T14,val,,1,0.9999982
+mix_val_453,mix,1,JUMPER-T14,JUMPER-T14,val,,1,1.0
+mix_val_454,mix,1,JUMPER-T14,JUMPER-T14,val,,1,1.0
+mix_val_455,mix,1,JUMPER-T14,JUMPER-T14,val,,1,1.0
+mix_val_456,mix,1,JUMPER-T14,JUMPER-T14,val,,1,1.0
+mix_val_457,mix,1,JUMPER-T14,JUMPER-T14,val,,1,1.0
+mix_val_458,mix,1,JUMPER-T14,JUMPER-T14,val,,1,1.0
+mix_val_459,mix,1,JUMPER-T14,JUMPER-T14,val,,1,1.0
+mix_val_460,mix,1,JUMPER-T14,JUMPER-T14,val,,1,1.0
+mix_val_461,mix,1,JUMPER-T14,JUMPER-T14,val,,1,1.0
+mix_val_462,mix,1,JUMPER-T14,JUMPER-T14,val,,1,1.0
+mix_val_463,mix,1,JUMPER-T14,JUMPER-T14,val,,1,1.0
+mix_val_464,mix,1,JUMPER-T14,JUMPER-T14,val,,1,0.50073785
+mix_val_465,mix,1,JUMPER-T14,JUMPER-T14,val,,1,0.9997521
+mix_val_466,mix,1,JUMPER-T14,JUMPER-T14,val,,1,1.0
+mix_val_467,mix,1,JUMPER-T14,JUMPER-T14,val,,1,1.0
+mix_val_468,mix,1,JUMPER-T14,JUMPER-T14,val,,1,1.0
+mix_val_469,mix,1,JUMPER-T14,JUMPER-T14,val,,1,1.0
+mix_val_470,mix,1,JUMPER-T14,JUMPER-T14,val,,1,1.0
+mix_val_471,mix,1,JUMPER-T14,JUMPER-T14,val,,1,0.9997727
+mix_val_472,mix,1,JUMPER-T14,JUMPER-T14,val,,1,1.0
+mix_val_473,mix,1,JUMPER-T14,JUMPER-T14,val,,1,1.0
+mix_val_474,mix,1,JUMPER-T14,JUMPER-T14,val,,1,1.0
+mix_val_475,mix,1,JUMPER-T14,JUMPER-T14,val,,1,1.0
+mix_val_476,mix,1,JUMPER-T14,JUMPER-T14,val,,1,0.982586
+mix_val_477,mix,1,JUMPER-T14,JUMPER-T14,val,,1,1.0
+mix_val_478,mix,1,JUMPER-T14,JUMPER-T14,val,,1,1.0
+mix_val_479,mix,1,JUMPER-T14,JUMPER-T14,val,,1,1.0
+mix_val_480,mix,1,JUMPER-T14,JUMPER-T14,val,,1,0.9999999
+mix_val_481,mix,1,JUMPER-T14,JUMPER-T14,val,,1,1.0
+mix_val_482,mix,1,JUMPER-T14,JUMPER-T14,val,,1,1.0
+mix_val_483,mix,1,JUMPER-T14,JUMPER-T14,val,,1,1.0
+mix_val_484,mix,1,JUMPER-T14,JUMPER-T14,val,,1,1.0
+mix_val_485,mix,1,JUMPER-T14,JUMPER-T14,val,,1,1.0
+mix_val_486,mix,1,JUMPER-T14,JUMPER-T14,val,,1,1.0
+mix_val_487,mix,1,JUMPER-T14,JUMPER-T14,val,,1,1.0
+mix_val_488,mix,1,JUMPER-T14,JUMPER-T14,val,,1,1.0
+mix_val_489,mix,1,JUMPER-T14,JUMPER-T14,val,,1,1.0
+mix_val_490,mix,1,JUMPER-T14,JUMPER-T14,val,,1,1.0
+mix_val_491,mix,1,JUMPER-T14,JUMPER-T14,val,,1,1.0
+mix_val_492,mix,1,JUMPER-T14,JUMPER-T14,val,,1,1.0
+mix_val_493,mix,1,JUMPER-T14,JUMPER-T14,val,,1,1.0
+mix_val_494,mix,1,JUMPER-T14,JUMPER-T14,val,,1,1.0
+mix_val_495,mix,1,JUMPER-T14,JUMPER-T14,val,,1,1.0
+mix_val_496,mix,1,JUMPER-T14,JUMPER-T14,val,,1,1.0
+mix_val_497,mix,1,JUMPER-T14,JUMPER-T14,val,,1,1.0
+mix_val_498,mix,1,JUMPER-T14,JUMPER-T14,val,,1,1.0
+mix_val_499,mix,1,JUMPER-T14,JUMPER-T14,val,,1,1.0
+mix_val_500,mix,1,JUMPER-T14,JUMPER-T14,val,,1,0.9999999
+mix_val_501,mix,1,JUMPER-T14,JUMPER-T14,val,,1,1.0
+mix_val_502,mix,1,JUMPER-T14,JUMPER-T14,val,,1,1.0
+mix_val_503,mix,1,JUMPER-T14,JUMPER-T14,val,,1,1.0
+mix_val_504,mix,1,JUMPER-T14,JUMPER-T14,val,,1,1.0
+mix_val_505,mix,1,JUMPER-T14,JUMPER-T14,val,,1,1.0
+mix_val_506,mix,1,JUMPER-T14,JUMPER-T14,val,,1,1.0
+mix_val_507,mix,1,JUMPER-T14,JUMPER-T14,val,,1,1.0
+mix_val_508,mix,1,JUMPER-T14,JUMPER-T14,val,,1,1.0
+mix_val_509,mix,1,JUMPER-T14,JUMPER-T14,val,,1,1.0
+mix_val_510,mix,1,JUMPER-T14,JUMPER-T14,val,,1,1.0
+mix_val_511,mix,1,JUMPER-T14,JUMPER-T14,val,,1,1.0
+mix_val_512,mix,1,JUMPER-T14,JUMPER-T14,val,,1,0.9999989
+mix_val_513,mix,1,JUMPER-T14,JUMPER-T14,val,,1,0.9999981
+mix_val_514,mix,1,JUMPER-T14,JUMPER-T14,val,,1,1.0
+mix_val_515,mix,1,JUMPER-T14,JUMPER-T14,val,,1,1.0
+mix_val_516,mix,1,JUMPER-T14,JUMPER-T14,val,,1,1.0
+mix_val_517,mix,1,JUMPER-T14,JUMPER-T14,val,,1,1.0
+mix_val_518,mix,1,JUMPER-T14,JUMPER-T14,val,,1,1.0
+mix_val_519,mix,1,JUMPER-T14,JUMPER-T14,val,,1,1.0
+mix_val_520,mix,1,JUMPER-T14,JUMPER-T14,val,,1,1.0
+mix_val_521,mix,1,JUMPER-T14,JUMPER-T14,val,,1,1.0
+mix_val_522,mix,1,JUMPER-T14,JUMPER-T14,val,,1,0.994338
+mix_val_523,mix,1,JUMPER-T14,JUMPER-T14,val,,1,1.0
+mix_val_524,mix,1,JUMPER-T14,JUMPER-T14,val,,1,1.0
+mix_val_525,mix,1,JUMPER-T14,JUMPER-T14,val,,1,0.99934846
+mix_val_526,mix,1,JUMPER-T14,JUMPER-T14,val,,1,0.9607533
+mix_val_527,mix,1,JUMPER-T14,JUMPER-T14,val,,1,0.9999995
+mix_val_528,mix,1,JUMPER-T14,JUMPER-T14,val,,1,1.0
+mix_val_529,mix,1,JUMPER-T14,JUMPER-T14,val,,1,1.0
+mix_val_530,mix,1,JUMPER-T14,JUMPER-T14,val,,1,1.0
+mix_val_531,mix,1,JUMPER-T14,JUMPER-T14,val,,1,0.9990138
+mix_val_532,mix,1,JUMPER-T14,JUMPER-T14,val,,1,1.0
+mix_val_533,mix,1,JUMPER-T14,JUMPER-T14,val,,1,1.0
+mix_val_534,mix,1,JUMPER-T14,JUMPER-T14,val,,1,0.99694
+mix_val_535,mix,1,JUMPER-T14,JUMPER-T14,val,,1,0.99999976
+mix_val_536,mix,1,JUMPER-T14,JUMPER-T14,val,,1,1.0
+mix_val_537,mix,1,JUMPER-T14,JUMPER-T14,val,,1,1.0
+mix_val_538,mix,1,JUMPER-T14,JUMPER-T14,val,,1,0.9999999
+mix_val_539,mix,1,JUMPER-T14,JUMPER-T14,val,,1,0.9999591
+mix_val_540,mix,1,JUMPER-T14,JUMPER-T14,val,,1,1.0
+mix_val_541,mix,1,JUMPER-T14,JUMPER-T14,val,,1,1.0
+mix_val_542,mix,1,JUMPER-T14,JUMPER-T14,val,,1,1.0
+mix_val_543,mix,1,JUMPER-T14,JUMPER-T14,val,,1,1.0
+mix_val_544,mix,1,JUMPER-T14,JUMPER-T14,val,,1,1.0
+mix_val_545,mix,1,JUMPER-T14,JUMPER-T14,val,,1,1.0
+mix_val_546,mix,1,JUMPER-T14,JUMPER-T14,val,,1,1.0
+mix_val_547,mix,1,JUMPER-T14,JUMPER-T14,val,,1,1.0
+mix_val_548,mix,1,JUMPER-T14,JUMPER-T14,val,,1,1.0
+mix_val_549,mix,1,JUMPER-T14,JUMPER-T14,val,,1,1.0
+mix_val_550,mix,1,JUMPER-T14,JUMPER-T14,val,,1,1.0
+mix_val_551,mix,1,JUMPER-T14,JUMPER-T14,val,,1,1.0
+mix_val_552,mix,1,JUMPER-T14,JUMPER-T14,val,,1,1.0
+mix_val_553,mix,1,JUMPER-T14,JUMPER-T14,val,,1,1.0
+mix_val_554,mix,1,JUMPER-T14,JUMPER-T14,val,,1,0.99999356
+mix_val_555,mix,1,JUMPER-T14,JUMPER-T14,val,,1,1.0
+mix_val_556,mix,1,JUMPER-T14,JUMPER-T14,val,,1,1.0
+mix_val_557,mix,1,JUMPER-T14,JUMPER-T14,val,,1,1.0
+mix_val_558,mix,1,JUMPER-T14,JUMPER-T14,val,,1,1.0
+mix_val_559,mix,1,JUMPER-T14,JUMPER-T14,val,,1,0.28991628
+mix_val_560,mix,1,JUMPER-T14,JUMPER-T14,val,,1,1.0
+mix_val_561,mix,1,JUMPER-T14,JUMPER-T14,val,,1,1.0
+mix_val_562,mix,1,JUMPER-T14,JUMPER-T14,val,,1,0.99999976
+mix_val_563,mix,1,JUMPER-T14,JUMPER-T14,val,,1,1.0
+mix_val_564,mix,1,JUMPER-T14,JUMPER-T14,val,,1,1.0
+mix_val_565,mix,1,JUMPER-T14,JUMPER-T14,val,,1,0.99996865
+mix_val_566,mix,1,JUMPER-T14,JUMPER-T14,val,,1,1.0
+mix_val_567,mix,1,JUMPER-T14,JUMPER-T14,val,,1,0.9999696
+mix_val_568,mix,1,JUMPER-T14,JUMPER-T14,val,,1,1.0
+mix_val_569,mix,1,JUMPER-T14,JUMPER-T14,val,,1,1.0
+mix_val_570,mix,1,JUMPER-T14,JUMPER-T14,val,,1,1.0
+mix_val_571,mix,1,JUMPER-T14,JUMPER-T14,val,,1,1.0
+mix_val_572,mix,1,JUMPER-T14,JUMPER-T14,val,,1,1.0
+mix_val_573,mix,1,JUMPER-T14,JUMPER-T14,val,,1,1.0
+mix_val_574,mix,1,JUMPER-T14,JUMPER-T14,val,,1,1.0
+mix_val_575,mix,1,JUMPER-T14,JUMPER-T14,val,,1,0.2940434
+mix_val_576,mix,1,JUMPER-T14,JUMPER-T14,val,,1,0.9968278
+mix_val_577,mix,1,JUMPER-T14,JUMPER-T14,val,,1,0.99999976
+mix_val_578,mix,1,JUMPER-T14,JUMPER-T14,val,,1,0.9999323
+mix_val_579,mix,1,JUMPER-T14,JUMPER-T14,val,,1,0.99808383
+mix_val_580,mix,1,JUMPER-T14,JUMPER-T14,val,,1,1.0
+mix_val_581,mix,1,JUMPER-T14,JUMPER-T14,val,,1,1.0
+mix_val_582,mix,1,JUMPER-T14,JUMPER-T14,val,,1,1.0
+mix_val_583,mix,1,JUMPER-T14,JUMPER-T14,val,,1,1.0
+mix_val_584,mix,1,JUMPER-T14,JUMPER-T14,val,,1,1.0
+mix_val_585,mix,1,JUMPER-T14,JUMPER-T14,val,,1,1.0
+mix_val_586,mix,1,JUMPER-T14,JUMPER-T14,val,,1,1.0
+mix_val_587,mix,1,JUMPER-T14,JUMPER-T14,val,,1,1.0
+mix_val_588,mix,1,JUMPER-T14,JUMPER-T14,val,,1,1.0
+mix_val_589,mix,1,JUMPER-T14,JUMPER-T14,val,,1,1.0
+mix_val_590,mix,1,JUMPER-T14,JUMPER-T14,val,,1,1.0
+mix_val_591,mix,1,JUMPER-T14,JUMPER-T14,val,,1,1.0
+mix_val_592,mix,1,JUMPER-T14,JUMPER-T14,val,,1,1.0
+mix_val_593,mix,1,JUMPER-T14,JUMPER-T14,val,,1,0.9998185
+mix_val_594,mix,1,JUMPER-T14,JUMPER-T14,val,,1,0.99999845
+mix_val_595,mix,1,JUMPER-T14,JUMPER-T14,val,,1,1.0
+mix_val_596,mix,1,JUMPER-T14,JUMPER-T14,val,,1,1.0
+mix_val_597,mix,1,JUMPER-T14,JUMPER-T14,val,,1,1.0
+mix_val_598,mix,1,JUMPER-T14,JUMPER-T14,val,,1,0.9734211
+mix_val_599,mix,1,JUMPER-T14,JUMPER-T14,val,,1,0.99999976
+mix_val_600,mix,1,JUMPER-T14,JUMPER-T14,val,,1,1.0
+mix_val_601,mix,1,JUMPER-T14,JUMPER-T14,val,,1,1.0
+mix_val_602,mix,1,JUMPER-T14,JUMPER-T14,val,,1,1.0
+mix_val_603,mix,1,JUMPER-T14,JUMPER-T14,val,,1,1.0
+mix_val_604,mix,1,JUMPER-T14,JUMPER-T14,val,,1,1.0
+mix_val_605,mix,1,JUMPER-T14,JUMPER-T14,val,,1,1.0
+mix_val_606,mix,1,JUMPER-T14,JUMPER-T14,val,,1,0.9995815
+mix_val_607,mix,1,JUMPER-T14,JUMPER-T14,val,,1,1.0
+mix_val_608,mix,1,JUMPER-T14,JUMPER-T14,val,,1,1.0
+mix_val_609,mix,1,JUMPER-T14,JUMPER-T14,val,,1,0.019066937
+mix_val_610,mix,1,JUMPER-T14,JUMPER-T14,val,,1,1.0
+mix_val_611,mix,1,JUMPER-T14,JUMPER-T14,val,,1,1.0
+mix_val_612,mix,1,JUMPER-T14,JUMPER-T14,val,,1,1.0
+mix_val_613,mix,1,JUMPER-T14,JUMPER-T14,val,,1,1.0
+mix_val_614,mix,1,JUMPER-T14,JUMPER-T14,val,,1,1.0
+mix_val_615,mix,1,JUMPER-T14,JUMPER-T14,val,,1,1.0
+mix_val_616,mix,1,JUMPER-T14,JUMPER-T14,val,,1,0.9999621
+mix_val_617,mix,1,JUMPER-T14,JUMPER-T14,val,,1,1.0
+mix_val_618,mix,1,JUMPER-T14,JUMPER-T14,val,,1,1.0
+mix_val_619,mix,1,JUMPER-T14,JUMPER-T14,val,,1,1.0
+mix_val_620,mix,1,JUMPER-T14,JUMPER-T14,val,,1,1.0
+mix_val_621,mix,1,JUMPER-T14,JUMPER-T14,val,,1,1.0
+mix_val_622,mix,1,JUMPER-T14,JUMPER-T14,val,,1,1.0
+mix_val_623,mix,1,JUMPER-T14,JUMPER-T14,val,,1,1.0
+mix_val_624,mix,1,JUMPER-T14,JUMPER-T14,val,,1,1.0
+mix_val_625,mix,1,JUMPER-T14,JUMPER-T14,val,,1,1.0
+mix_val_626,mix,1,JUMPER-T14,JUMPER-T14,val,,1,1.0
+mix_val_627,mix,1,JUMPER-T14,JUMPER-T14,val,,1,1.0
+mix_val_628,mix,1,JUMPER-T14,JUMPER-T14,val,,1,0.9999995
+mix_val_629,mix,1,JUMPER-T14,JUMPER-T14,val,,1,1.0
+mix_val_630,mix,1,JUMPER-T14,JUMPER-T14,val,,1,1.0
+mix_val_631,mix,1,JUMPER-T14,JUMPER-T14,val,,1,1.0
+mix_val_632,mix,1,JUMPER-T14,JUMPER-T14,val,,1,0.99999523
+mix_val_633,mix,1,JUMPER-T14,JUMPER-T14,val,,1,1.0
+mix_val_634,mix,1,JUMPER-T14,JUMPER-T14,val,,1,1.0
+mix_val_635,mix,1,JUMPER-T14,JUMPER-T14,val,,1,0.0052930573
+mix_val_636,mix,1,JUMPER-T14,JUMPER-T14,val,,1,1.0
+mix_val_637,mix,1,JUMPER-T14,JUMPER-T14,val,,1,1.0
+mix_val_638,mix,1,JUMPER-T14,JUMPER-T14,val,,1,1.0
+mix_val_639,mix,1,JUMPER-T14,JUMPER-T14,val,,1,1.0
+mix_val_640,mix,1,JUMPER-T14,JUMPER-T14,val,,1,1.0
+mix_val_641,mix,1,JUMPER-T14,JUMPER-T14,val,,1,1.0
+mix_val_642,mix,1,JUMPER-T14,JUMPER-T14,val,,1,0.9999975
+mix_val_643,mix,1,JUMPER-T14,JUMPER-T14,val,,1,0.9999995
+mix_val_644,mix,1,JUMPER-T14,JUMPER-T14,val,,1,0.028190937
+mix_val_645,mix,1,JUMPER-T14,JUMPER-T14,val,,1,0.99995077
+mix_val_646,mix,1,JUMPER-T14,JUMPER-T14,val,,1,1.0
+mix_val_647,mix,1,JUMPER-T14,JUMPER-T14,val,,1,1.0
+mix_val_648,mix,1,JUMPER-T14,JUMPER-T14,val,,1,1.0
+mix_val_649,mix,1,JUMPER-T14,JUMPER-T14,val,,1,1.0
+mix_val_650,mix,1,JUMPER-T14,JUMPER-T14,val,,1,1.0
+mix_val_651,mix,1,JUMPER-T14,JUMPER-T14,val,,1,0.9579607
+mix_val_652,mix,1,JUMPER-T14,JUMPER-T14,val,,1,1.0
+mix_val_653,mix,1,JUMPER-T14,JUMPER-T14,val,,1,0.9999268
+mix_val_654,mix,1,JUMPER-T14,JUMPER-T14,val,,1,1.0
+mix_val_655,mix,1,JUMPER-T14,JUMPER-T14,val,,1,0.9999999
+mix_val_656,mix,1,JUMPER-T14,JUMPER-T14,val,,1,1.0
+mix_val_657,mix,1,JUMPER-T14,JUMPER-T14,val,,1,0.9999993
+mix_val_658,mix,1,JUMPER-T14,JUMPER-T14,val,,1,1.0
+mix_val_659,mix,1,JUMPER-T14,JUMPER-T14,val,,1,1.0
+mix_val_660,mix,1,JUMPER-T14,JUMPER-T14,val,,1,1.0
+mix_val_661,mix,1,JUMPER-T14,JUMPER-T14,val,,1,0.9999999
+mix_val_662,mix,1,JUMPER-T14,JUMPER-T14,val,,1,1.0
+mix_val_663,mix,1,JUMPER-T14,JUMPER-T14,val,,1,1.0
+mix_val_664,mix,1,JUMPER-T14,JUMPER-T14,val,,1,1.0
+mix_val_665,mix,1,JUMPER-T14,JUMPER-T14,val,,1,1.0
+mix_val_666,mix,1,JUMPER-T14,JUMPER-T14,val,,1,1.0
+mix_val_667,mix,1,JUMPER-T14,JUMPER-T14,val,,1,1.0
+mix_val_668,mix,1,WFLY ET10,WFLY ET10,val,,1,1.0
+mix_val_669,mix,1,WFLY ET10,WFLY ET10,val,,1,0.9988023
+mix_val_670,mix,1,WFLY ET10,WFLY ET10,val,,1,0.99999857
+mix_val_671,mix,1,WFLY ET10,WFLY ET10,val,,1,1.0
+mix_val_672,mix,1,WFLY ET10,WFLY ET10,val,,1,0.9999999
+mix_val_673,mix,1,WFLY ET10,WFLY ET10,val,,1,0.9681675
+mix_val_674,mix,1,WFLY ET10,WFLY ET10,val,,1,0.95494694
+mix_val_675,mix,1,WFLY ET10,WFLY ET10,val,,1,1.0
+mix_val_676,mix,1,WFLY ET10,WFLY ET10,val,,1,1.0
+mix_val_677,mix,1,WFLY ET10,WFLY ET10,val,,1,1.0
+mix_val_678,mix,1,WFLY ET10,WFLY ET10,val,,1,1.0
+mix_val_679,mix,1,WFLY ET10,WFLY ET10,val,,1,0.9999999
+mix_val_680,mix,1,WFLY ET10,WFLY ET10,val,,1,1.0
+mix_val_681,mix,1,WFLY ET10,WFLY ET10,val,,1,1.0
+mix_val_682,mix,1,WFLY ET10,WFLY ET10,val,,1,0.99980146
+mix_val_683,mix,1,WFLY ET10,WFLY ET10,val,,1,0.99999464
+mix_val_684,mix,1,WFLY ET10,WFLY ET10,val,,1,0.99942243
+mix_val_685,mix,1,WFLY ET10,WFLY ET10,val,,1,1.0
+mix_val_686,mix,1,WFLY ET10,WFLY ET10,val,,1,0.99989784
+mix_val_687,mix,1,WFLY ET10,WFLY ET10,val,,1,0.99998546
+mix_val_688,mix,1,WFLY ET10,WFLY ET10,val,,1,0.017439771
+mix_val_689,mix,1,WFLY ET10,WFLY ET10,val,,1,0.9999994
+mix_val_690,mix,1,WFLY ET10,WFLY ET10,val,,1,0.98649746
+mix_val_691,mix,1,WFLY ET10,WFLY ET10,val,,1,1.0
+mix_val_692,mix,1,WFLY ET10,WFLY ET10,val,,1,0.98138785
+mix_val_693,mix,1,WFLY ET10,WFLY ET10,val,,1,0.91342616
+mix_val_694,mix,1,WFLY ET10,WFLY ET10,val,,1,1.0
+mix_val_695,mix,1,WFLY ET10,WFLY ET10,val,,1,0.9481007
+mix_val_696,mix,1,WFLY ET10,WFLY ET10,val,,1,0.99998176
+mix_val_697,mix,1,WFLY ET10,WFLY ET10,val,,1,0.99871206
+mix_val_698,mix,1,WFLY ET10,WFLY ET10,val,,1,1.0
+mix_val_699,mix,1,WFLY ET10,WFLY ET10,val,,1,1.0
+mix_val_700,mix,1,WFLY ET10,WFLY ET10,val,,1,0.99930894
+mix_val_701,mix,1,WFLY ET10,WFLY ET10,val,,1,0.83263165
+mix_val_702,mix,1,WFLY ET10,WFLY ET10,val,,1,1.0
+mix_val_703,mix,1,WFLY ET10,WFLY ET10,val,,1,0.99263895
+mix_val_704,mix,1,WFLY ET10,WFLY ET10,val,,1,1.0
+mix_val_705,mix,1,WFLY ET10,WFLY ET10,val,,1,1.0
+mix_val_706,mix,1,WFLY ET10,WFLY ET10,val,,1,0.99994576
+mix_val_707,mix,1,WFLY ET10,WFLY ET10,val,,1,0.2117383
+mix_val_708,mix,1,WFLY ET10,WFLY ET10,val,,1,0.99999726
+mix_val_709,mix,1,WFLY ET10,WFLY ET10,val,,1,0.9996049
+mix_val_710,mix,1,WFLY ET10,WFLY ET10,val,,1,0.99883765
+mix_val_711,mix,1,WFLY ET10,WFLY ET10,val,,1,0.9999993
+mix_val_712,mix,1,WFLY ET10,WFLY ET10,val,,1,0.99961287
+mix_val_713,mix,1,WFLY ET10,WFLY ET10,val,,1,0.9985617
+mix_val_714,mix,1,WFLY ET10,WFLY ET10,val,,1,1.0
+mix_val_715,mix,1,WFLY ET10,WFLY ET10,val,,1,0.999997
+mix_val_716,mix,1,WFLY ET10,WFLY ET10,val,,1,0.99755365
+mix_val_717,mix,1,WFLY ET10,WFLY ET10,val,,1,0.99999964
+mix_val_718,mix,1,WFLY ET10,WFLY ET10,val,,1,0.9998004
+mix_val_719,mix,1,WFLY ET10,WFLY ET10,val,,1,0.9997731
+mix_val_720,mix,1,WFLY ET10,WFLY ET10,val,,1,0.95264274
+mix_val_721,mix,1,WFLY ET10,WFLY ET10,val,,1,0.99999905
+mix_val_722,mix,1,WFLY ET10,WFLY ET10,val,,1,0.9984131
+mix_val_723,mix,1,WFLY ET10,WFLY ET10,val,,1,0.9996394
+mix_val_724,mix,1,WFLY ET10,WFLY ET10,val,,1,1.0
+mix_val_725,mix,1,WFLY ET10,WFLY ET10,val,,1,1.0
+mix_val_726,mix,1,WFLY ET10,WFLY ET10,val,,1,0.9999999
+mix_val_727,mix,1,WFLY ET10,WFLY ET10,val,,1,0.99996865
+mix_val_728,mix,1,WFLY ET10,WFLY ET10,val,,1,1.0
+mix_val_729,mix,1,WFLY ET10,WFLY ET10,val,,1,0.99997413
+mix_val_730,mix,1,WFLY ET10,WFLY ET10,val,,1,0.99913174
+mix_val_731,mix,1,WFLY ET10,WFLY ET10,val,,1,1.0
+mix_val_732,mix,1,WFLY ET10,WFLY ET10,val,,1,0.9954762
+mix_val_733,mix,1,WFLY ET10,WFLY ET10,val,,1,1.0
+mix_val_734,mix,1,WFLY ET10,WFLY ET10,val,,1,1.0
+mix_val_735,mix,1,WFLY ET10,WFLY ET10,val,,1,1.0
+mix_val_736,mix,1,WFLY ET10,WFLY ET10,val,,1,0.99999976
+mix_val_737,mix,1,WFLY ET10,WFLY ET10,val,,1,0.99999917
+mix_val_738,mix,1,WFLY ET10,WFLY ET10,val,,1,1.0
+mix_val_739,mix,1,WFLY ET10,WFLY ET10,val,,1,0.36747536
+mix_val_740,mix,1,WFLY ET10,WFLY ET10,val,,1,0.99954516
+mix_val_741,mix,1,WFLY ET10,WFLY ET10,val,,1,1.0
+mix_val_742,mix,1,WFLY ET10,WFLY ET10,val,,1,1.0
+mix_val_743,mix,1,WFLY ET10,WFLY ET10,val,,1,0.9999882
+mix_val_744,mix,1,WFLY ET10,WFLY ET10,val,,1,0.9279999
+mix_val_745,mix,1,WFLY ET10,WFLY ET10,val,,1,0.88022566
+mix_val_746,mix,1,WFLY ET10,WFLY ET10,val,,1,1.0
+mix_val_747,mix,1,WFLY ET10,WFLY ET10,val,,1,0.99999833
+mix_val_748,mix,1,WFLY ET10,WFLY ET10,val,,1,0.9930934
+mix_val_749,mix,1,WFLY ET10,WFLY ET10,val,,1,0.90573466
+mix_val_750,mix,1,WFLY ET10,WFLY ET10,val,,1,0.99672085
+mix_val_751,mix,1,WFLY ET10,WFLY ET10,val,,1,1.0
+mix_val_752,mix,1,WFLY ET10,WFLY ET10,val,,1,0.9970674
+mix_val_753,mix,1,WFLY ET10,WFLY ET10,val,,1,0.9999999
+mix_val_754,mix,1,WFLY ET10,WFLY ET10,val,,1,1.0
+mix_val_755,mix,1,WFLY ET10,WFLY ET10,val,,1,0.99983156
+mix_val_756,mix,1,WFLY ET10,WFLY ET10,val,,1,1.0
+mix_val_757,mix,1,WFLY ET10,WFLY ET10,val,,1,1.0
+mix_val_758,mix,1,WFLY ET10,WFLY ET10,val,,1,0.9999974
+mix_val_759,mix,1,WFLY ET10,WFLY ET10,val,,1,0.9999995
+mix_val_760,mix,1,WFLY ET10,WFLY ET10,val,,1,0.99928755
+mix_val_761,mix,1,WFLY ET10,WFLY ET10,val,,1,0.9999883
+mix_val_762,mix,1,WFLY ET10,WFLY ET10,val,,1,0.99975353
+mix_val_763,mix,1,WFLY ET10,WFLY ET10,val,,1,0.9848044
+mix_val_764,mix,1,WFLY ET10,WFLY ET10,val,,1,0.98905504
+mix_val_765,mix,1,WFLY ET10,WFLY ET10,val,,1,0.99999356
+mix_val_766,mix,1,WFLY ET10,WFLY ET10,val,,1,1.0
+mix_val_767,mix,1,WFLY ET10,WFLY ET10,val,,1,0.9995715
+mix_val_768,mix,1,WFLY ET10,WFLY ET10,val,,1,0.9662642
+mix_val_769,mix,1,WFLY ET10,WFLY ET10,val,,1,0.85135436
+mix_val_770,mix,1,WFLY ET10,WFLY ET10,val,,1,1.0
+mix_val_771,mix,1,WFLY ET10,WFLY ET10,val,,1,0.9963367
+mix_val_772,mix,1,WFLY ET10,WFLY ET10,val,,1,1.0
+mix_val_773,mix,1,WFLY ET10,WFLY ET10,val,,1,0.994964
+mix_val_774,mix,1,WFLY ET10,WFLY ET10,val,,1,0.97934914
+mix_val_775,mix,1,WFLY ET10,WFLY ET10,val,,1,0.99453956
+mix_val_776,mix,1,WFLY ET10,WFLY ET10,val,,1,1.0
+mix_val_777,mix,1,WFLY ET10,WFLY ET10,val,,1,1.0
+mix_val_778,mix,1,WFLY ET10,WFLY ET10,val,,1,0.9999999
+mix_val_779,mix,1,WFLY ET10,WFLY ET10,val,,1,0.99669904
+mix_val_780,mix,1,WFLY ET10,WFLY ET10,val,,1,0.9990814
+mix_val_781,mix,1,WFLY ET10,WFLY ET10,val,,1,0.99474573
+mix_val_782,mix,1,WFLY ET10,WFLY ET10,val,,1,0.061518565
+mix_val_783,mix,1,WFLY ET10,WFLY ET10,val,,1,1.0
+mix_val_784,mix,1,WFLY ET10,WFLY ET10,val,,1,0.9999763
+mix_val_785,mix,1,WFLY ET10,WFLY ET10,val,,1,1.0
+mix_val_786,mix,1,WFLY ET10,WFLY ET10,val,,1,0.821773
+mix_val_787,mix,1,WFLY ET10,WFLY ET10,val,,1,1.0
+mix_val_788,mix,1,WFLY ET10,WFLY ET10,val,,1,1.0
+mix_val_789,mix,1,WFLY ET10,WFLY ET10,val,,1,0.9999969
+mix_val_790,mix,1,WFLY ET10,WFLY ET10,val,,1,0.23504086
+mix_val_791,mix,1,WFLY ET10,WFLY ET10,val,,1,0.99982005
+mix_val_792,mix,1,WFLY ET10,WFLY ET10,val,,1,0.9998259
+mix_val_793,mix,1,WFLY ET10,WFLY ET10,val,,1,1.0
+mix_val_794,mix,1,WFLY ET10,WFLY ET10,val,,1,0.9900191
+mix_val_795,mix,1,WFLY ET10,WFLY ET10,val,,1,0.9999949
+mix_val_796,mix,1,WFLY ET10,WFLY ET10,val,,1,1.0
+mix_val_797,mix,1,WFLY ET10,WFLY ET10,val,,1,1.0
+mix_val_798,mix,1,WFLY ET10,WFLY ET10,val,,1,1.0
+mix_val_799,mix,1,WFLY ET10,WFLY ET10,val,,1,0.99969244
+mix_val_800,mix,1,WFLY ET10,WFLY ET10,val,,1,0.99987423
+mix_val_801,mix,1,WFLY ET10,WFLY ET10,val,,1,1.0
+mix_val_802,mix,1,WFLY ET10,WFLY ET10,val,,1,0.99999833
+mix_val_803,mix,1,WFLY ET10,WFLY ET10,val,,1,1.0
+mix_val_804,mix,1,WFLY ET10,WFLY ET10,val,,1,1.0
+mix_val_805,mix,1,WFLY ET10,WFLY ET10,val,,1,1.0
+mix_val_806,mix,1,WFLY ET10,WFLY ET10,val,,1,0.99999726
+mix_val_807,mix,1,WFLY ET10,WFLY ET10,val,,1,0.9998852
+mix_val_808,mix,1,WFLY ET10,WFLY ET10,val,,1,1.0
+mix_val_809,mix,1,WFLY ET10,WFLY ET10,val,,1,0.9999715
+mix_val_810,mix,1,WFLY ET10,WFLY ET10,val,,1,1.0
+mix_val_811,mix,1,WFLY ET10,WFLY ET10,val,,1,0.9954081
+mix_val_812,mix,1,WFLY ET10,WFLY ET10,val,,1,0.9906454
+mix_val_813,mix,1,WFLY ET10,WFLY ET10,val,,1,1.0
+mix_val_814,mix,1,WFLY ET10,WFLY ET10,val,,1,1.0
+mix_val_815,mix,1,WFLY ET10,WFLY ET10,val,,1,0.9999974
+mix_val_816,mix,1,WFLY ET10,WFLY ET10,val,,1,1.0
+mix_val_817,mix,1,WFLY ET10,WFLY ET10,val,,1,0.9989818
+mix_val_818,mix,1,WFLY ET10,WFLY ET10,val,,1,1.0
+mix_val_819,mix,1,WFLY ET10,WFLY ET10,val,,1,0.9639306
+mix_val_820,mix,1,WFLY ET10,WFLY ET10,val,,1,1.0
+mix_val_821,mix,1,WFLY ET10,WFLY ET10,val,,1,0.9999988
+mix_val_822,mix,1,WFLY ET10,WFLY ET10,val,,1,0.86836374
+mix_val_823,mix,1,WFLY ET10,WFLY ET10,val,,1,0.999998
+mix_val_824,mix,1,WFLY ET10,WFLY ET10,val,,1,1.0
+mix_val_825,mix,1,WFLY ET10,WFLY ET10,val,,1,0.07471104
+mix_val_826,mix,1,WFLY ET10,WFLY ET10,val,,1,1.0
+mix_val_827,mix,1,WFLY ET10,WFLY ET10,val,,1,0.9997768
+mix_val_828,mix,1,WFLY ET10,WFLY ET10,val,,1,0.9999999
+mix_val_829,mix,1,WFLY ET10,WFLY ET10,val,,1,0.9983164
+mix_val_830,mix,1,WFLY ET10,WFLY ET10,val,,1,1.0
+mix_val_831,mix,1,WFLY ET10,WFLY ET10,val,,1,0.9999697
+mix_val_832,mix,1,WFLY ET10,WFLY ET10,val,,1,1.0
+mix_val_833,mix,1,WFLY ET10,WFLY ET10,val,,1,0.93937767
+mix_val_834,mix,1,WFLY ET10,WFLY ET10,val,,1,0.99999833
+mix_val_835,mix,1,WFLY ET10,WFLY ET10,val,,1,0.017892743
+mix_val_836,mix,1,WFLY ET10,WFLY ET10,val,,1,1.0
+mix_val_837,mix,1,WFLY ET10,WFLY ET10,val,,1,1.0
+mix_val_838,mix,1,WFLY ET10,WFLY ET10,val,,1,0.0040955627
+mix_val_839,mix,1,WFLY ET10,WFLY ET10,val,,1,0.9698346
+mix_val_840,mix,1,WFLY ET10,WFLY ET10,val,,1,0.99999416
+mix_val_841,mix,1,WFLY ET10,WFLY ET10,val,,1,0.07504847
+mix_val_842,mix,1,WFLY ET10,WFLY ET10,val,,1,1.0
+mix_val_843,mix,1,WFLY ET10,WFLY ET10,val,,1,1.0
+mix_val_844,mix,1,WFLY ET10,WFLY ET10,val,,1,0.99932325
+mix_val_845,mix,1,WFLY ET10,WFLY ET10,val,,1,1.0
+mix_val_846,mix,1,WFLY ET10,WFLY ET10,val,,1,0.9999999
+mix_val_847,mix,1,WFLY ET10,WFLY ET10,val,,1,0.98402196
+mix_val_848,mix,1,WFLY ET10,WFLY ET10,val,,1,0.9691897
+mix_val_849,mix,1,WFLY ET10,WFLY ET10,val,,1,0.99480104
+mix_val_850,mix,1,WFLY ET10,WFLY ET10,val,,1,1.0
+mix_val_851,mix,1,WFLY ET10,WFLY ET10,val,,1,1.0
+mix_val_852,mix,1,WFLY ET10,WFLY ET10,val,,1,0.99041617
+mix_val_853,mix,1,WFLY ET10,WFLY ET10,val,,1,0.9994593
+mix_val_854,mix,1,WFLY ET10,WFLY ET10,val,,1,1.0
+mix_val_855,mix,1,WFLY ET10,WFLY ET10,val,,1,0.023920363
+mix_val_856,mix,1,WFLY ET10,WFLY ET10,val,,1,0.97670025
+mix_val_857,mix,1,WFLY ET10,WFLY ET10,val,,1,0.99869674
+mix_val_858,mix,1,WFLY ET10,WFLY ET10,val,,1,1.0
+mix_val_859,mix,1,WFLY ET10,WFLY ET10,val,,1,0.28669444
+mix_val_860,mix,1,WFLY ET10,WFLY ET10,val,,1,1.0
+mix_val_861,mix,1,WFLY ET10,WFLY ET10,val,,1,0.985114
+mix_val_862,mix,1,WFLY ET10,WFLY ET10,val,,1,1.0
+mix_val_863,mix,1,WFLY ET10,WFLY ET10,val,,1,0.9999721
+mix_val_864,mix,1,WFLY ET10,WFLY ET10,val,,1,0.5114848
+mix_val_865,mix,1,WFLY ET10,WFLY ET10,val,,1,0.91257155
+mix_val_866,mix,1,WFLY ET10,WFLY ET10,val,,1,0.5894684
+mix_val_867,mix,1,WFLY ET10,WFLY ET10,val,,1,0.99948514
+mix_val_868,mix,1,WFLY ET10,WFLY ET10,val,,1,0.9999298
+mix_val_869,mix,1,WFLY ET10,WFLY ET10,val,,1,0.97274965
+mix_val_870,mix,1,WFLY ET10,WFLY ET10,val,,1,0.99840933
+mix_val_871,mix,1,WFLY ET10,WFLY ET10,val,,1,0.8846418
+mix_val_872,mix,1,WFLY ET10,WFLY ET10,val,,1,0.86413485
+mix_val_873,mix,1,WFLY ET10,WFLY ET10,val,,1,0.99986804
+mix_val_874,mix,1,WFLY ET10,WFLY ET10,val,,1,1.0
+mix_val_875,mix,1,WFLY ET10,WFLY ET10,val,,1,1.0
+mix_val_876,mix,1,WFLY ET10,WFLY ET10,val,,1,0.023193993
+mix_val_877,mix,1,WFLY ET10,WFLY ET10,val,,1,0.9989706
+mix_val_878,mix,1,WFLY ET10,WFLY ET10,val,,1,0.86360323
+mix_val_879,mix,1,WFLY ET10,WFLY ET10,val,,1,0.9442422
+mix_val_880,mix,1,WFLY ET10,WFLY ET10,val,,1,1.0
+mix_val_881,mix,1,WFLY ET10,WFLY ET10,val,,1,0.9999559
+mix_val_882,mix,1,WFLY ET10,WFLY ET10,val,,1,0.06936107
+mix_val_883,mix,1,WFLY ET10,WFLY ET10,val,,1,0.86012006
+mix_val_884,mix,1,WFLY ET10,WFLY ET10,val,,1,1.0
+mix_val_885,mix,1,WFLY ET10,WFLY ET10,val,,1,0.9898004
+mix_val_886,mix,1,WFLY ET10,WFLY ET10,val,,1,0.7302971
+mix_val_887,mix,1,WFLY ET10,WFLY ET10,val,,1,0.24219553
+mix_val_888,mix,1,WFLY ET10,WFLY ET10,val,,1,1.0
+mix_val_889,mix,1,WFLY ET10,WFLY ET10,val,,1,1.0
+mix_val_890,mix,1,WFLY ET10,WFLY ET10,val,,1,0.85382974
+mix_val_891,mix,1,WFLY ET10,WFLY ET10,val,,1,0.999972
+mix_val_892,mix,1,WFLY ET10,WFLY ET10,val,,1,1.0
+mix_val_893,mix,1,WFLY ET10,WFLY ET10,val,,1,0.9708435
+mix_val_894,mix,1,WFLY ET10,WFLY ET10,val,,1,0.9990313
+mix_val_895,mix,1,WFLY ET10,WFLY ET10,val,,1,0.81246233
+mix_val_896,mix,1,WFLY ET10,WFLY ET10,val,,1,1.0
+mix_val_897,mix,1,WFLY ET10,WFLY ET10,val,,1,0.999967
+mix_val_898,mix,1,WFLY ET10,WFLY ET10,val,,1,0.43795142
+mix_val_899,mix,1,WFLY ET10,WFLY ET10,val,,1,0.0010045695
+mix_val_900,mix,1,WFLY ET10,WFLY ET10,val,,1,0.028358912
+mix_val_901,mix,1,WFLY ET10,WFLY ET10,val,,1,0.98360705
+mix_val_902,mix,1,WFLY ET10,WFLY ET10,val,,1,0.97351414
+mix_val_903,mix,1,WFLY ET10,WFLY ET10,val,,1,0.99972147
+mix_val_904,mix,1,WFLY ET10,WFLY ET10,val,,1,1.0
+mix_val_905,mix,1,WFLY ET10,WFLY ET10,val,,1,0.96079767
+mix_val_906,mix,1,WFLY ET10,WFLY ET10,val,,1,0.99989116
+mix_val_907,mix,1,WFLY ET10,WFLY ET10,val,,1,0.99480903
+mix_val_908,mix,1,WFLY ET10,WFLY ET10,val,,1,0.99999976
+mix_val_909,mix,1,WFLY ET10,WFLY ET10,val,,1,0.9999987
+mix_val_910,mix,1,WFLY ET10,WFLY ET10,val,,1,0.81660515
+mix_val_911,mix,1,WFLY ET10,WFLY ET10,val,,1,0.97067845
+mix_val_912,mix,1,WFLY ET10,WFLY ET10,val,,1,0.9828902
+mix_val_913,mix,1,WFLY ET10,WFLY ET10,val,,1,1.0
+mix_val_914,mix,1,WFLY ET10,WFLY ET10,val,,1,0.97453225
+mix_val_915,mix,1,WFLY ET10,WFLY ET10,val,,1,0.9446239
+mix_val_916,mix,1,WFLY ET10,WFLY ET10,val,,1,1.0
+mix_val_917,mix,1,WFLY ET10,WFLY ET10,val,,1,1.0
+mix_val_918,mix,1,WFLY ET10,WFLY ET10,val,,1,0.9912868
+mix_val_919,mix,1,WFLY ET10,WFLY ET10,val,,1,0.9999999
+mix_val_920,mix,1,WFLY ET10,WFLY ET10,val,,1,1.0
+mix_val_921,mix,1,WFLY ET10,WFLY ET10,val,,1,0.91098464
+mix_val_922,mix,1,WFLY ET10,WFLY ET10,val,,1,0.9999999
+mix_val_923,mix,1,WFLY ET10,WFLY ET10,val,,1,0.9999993
+mix_val_924,mix,1,WFLY ET10,WFLY ET10,val,,1,1.0
+mix_val_925,mix,1,WFLY ET10,WFLY ET10,val,,1,1.0
+mix_val_926,mix,1,WFLY ET10,WFLY ET10,val,,1,0.0066622663
+mix_val_927,mix,1,WFLY ET10,WFLY ET10,val,,1,0.99397117
+mix_val_928,mix,1,WFLY ET10,WFLY ET10,val,,1,0.999902
+mix_val_929,mix,1,WFLY ET10,WFLY ET10,val,,1,0.67045647
+mix_val_930,mix,1,WFLY ET10,WFLY ET10,val,,1,1.0
+mix_val_931,mix,1,WFLY ET10,WFLY ET10,val,,1,0.94630975
+mix_val_932,mix,1,WFLY ET10,WFLY ET10,val,,1,0.7691735
+mix_val_933,mix,1,WFLY ET10,WFLY ET10,val,,1,0.97763044
+mix_val_934,mix,1,WFLY ET10,WFLY ET10,val,,1,0.9999974
+mix_val_935,mix,1,WFLY ET10,WFLY ET10,val,,1,0.9999981
+mix_val_936,mix,1,WFLY ET10,WFLY ET10,val,,1,0.9999492
+mix_val_937,mix,1,WFLY ET10,WFLY ET10,val,,1,1.0
+mix_val_938,mix,1,WFLY ET10,WFLY ET10,val,,1,0.99999213
+mix_val_939,mix,1,WFLY ET10,WFLY ET10,val,,1,0.9999999
+mix_val_940,mix,1,WFLY ET10,WFLY ET10,val,,1,0.9925809
+mix_val_941,mix,1,WFLY ET10,WFLY ET10,val,,1,0.9999927
+mix_val_942,mix,1,WFLY ET10,WFLY ET10,val,,1,1.0
+mix_val_943,mix,1,WFLY ET10,WFLY ET10,val,,1,0.9999989
+mix_val_944,mix,1,WFLY ET10,WFLY ET10,val,,1,1.0
+mix_val_945,mix,1,WFLY ET10,WFLY ET10,val,,1,0.02635791
+mix_val_946,mix,1,WFLY ET10,WFLY ET10,val,,1,0.78175
+mix_val_947,mix,1,WFLY ET10,WFLY ET10,val,,1,1.0
+mix_val_948,mix,1,WFLY ET10,WFLY ET10,val,,1,1.0
+mix_val_949,mix,1,WFLY ET10,WFLY ET10,val,,1,0.9999999
+mix_val_950,mix,1,WFLY ET10,WFLY ET10,val,,1,0.9999908
+mix_val_951,mix,1,WFLY ET10,WFLY ET10,val,,1,0.9999927
+mix_val_952,mix,1,WFLY ET10,WFLY ET10,val,,1,0.9978296
+mix_val_953,mix,1,WFLY ET10,WFLY ET10,val,,1,1.0
+mix_val_954,mix,1,WFLY ET10,WFLY ET10,val,,1,0.9997559
+mix_val_955,mix,1,WFLY ET10,WFLY ET10,val,,1,1.0
+mix_val_956,mix,1,WFLY ET10,WFLY ET10,val,,1,0.9830346
+mix_val_957,mix,1,WFLY ET10,WFLY ET10,val,,1,0.9113751
+mix_val_958,mix,1,WFLY ET10,WFLY ET10,val,,1,0.7702906
+mix_val_959,mix,1,WFLY ET10,WFLY ET10,val,,1,0.95588917
+mix_val_960,mix,1,WFLY ET10,WFLY ET10,val,,1,0.97243047
+mix_val_961,mix,1,WFLY ET10,WFLY ET10,val,,1,0.903427
+mix_val_962,mix,1,WFLY ET10,WFLY ET10,val,,1,0.99998736
+mix_val_963,mix,1,WFLY ET10,WFLY ET10,val,,1,0.9999732
+mix_val_964,mix,1,WFLY ET10,WFLY ET10,val,,1,0.9937023
+mix_val_965,mix,1,WFLY ET10,WFLY ET10,val,,1,0.9996573
+mix_val_966,mix,1,WFLY ET10,WFLY ET10,val,,1,0.9942021
+mix_val_967,mix,1,WFLY ET10,WFLY ET10,val,,1,0.99997866
+mix_val_968,mix,1,WFLY ET10,WFLY ET10,val,,1,1.0
+mix_val_969,mix,1,WFLY ET10,WFLY ET10,val,,1,0.98717
+mix_val_970,mix,1,WFLY ET10,WFLY ET10,val,,1,0.9999882
+mix_val_971,mix,1,WFLY ET10,WFLY ET10,val,,1,0.9984029
+mix_val_972,mix,1,WFLY ET10,WFLY ET10,val,,1,0.9999981
+mix_val_973,mix,1,WFLY ET10,WFLY ET10,val,,1,0.71725094
+mix_val_974,mix,1,WFLY ET10,WFLY ET10,val,,1,1.0
+mix_val_975,mix,1,WFLY ET10,WFLY ET10,val,,1,0.9828987
+mix_val_976,mix,1,WFLY ET10,WFLY ET10,val,,1,0.99548244
+mix_val_977,mix,1,WFLY ET10,WFLY ET10,val,,1,1.0
+mix_val_978,mix,1,WFLY ET10,WFLY ET10,val,,1,0.99997926
+mix_val_979,mix,1,WFLY ET10,WFLY ET10,val,,1,0.99999976
+mix_val_980,mix,1,WFLY ET10,WFLY ET10,val,,1,1.0
+mix_val_981,mix,1,WFLY ET10,WFLY ET10,val,,1,0.9967782
+mix_val_982,mix,1,WFLY ET10,WFLY ET10,val,,1,0.98412204
+mix_val_983,mix,1,WFLY ET10,WFLY ET10,val,,1,1.0
+mix_val_984,mix,1,WFLY ET10,WFLY ET10,val,,1,0.99566597
+mix_val_985,mix,1,WFLY ET10,WFLY ET10,val,,1,0.9999999
+mix_val_986,mix,1,WFLY ET10,WFLY ET10,val,,1,0.8910859
+mix_val_987,mix,1,WFLY ET10,WFLY ET10,val,,1,0.9461856
+mix_val_988,mix,1,WFLY ET10,WFLY ET10,val,,1,1.0
+mix_val_989,mix,1,WFLY ET10,WFLY ET10,val,,1,0.9999206
+mix_val_990,mix,1,WFLY ET10,WFLY ET10,val,,1,1.0
+mix_val_991,mix,1,WFLY ET10,WFLY ET10,val,,1,1.0
+mix_val_992,mix,1,WFLY ET10,WFLY ET10,val,,1,0.9992636
+mix_val_993,mix,1,WFLY ET10,WFLY ET10,val,,1,0.578385
+mix_val_994,mix,1,WFLY ET10,WFLY ET10,val,,1,0.7668425
+mix_val_995,mix,1,WFLY ET10,WFLY ET10,val,,1,0.99792176
+mix_val_996,mix,1,WFLY ET10,WFLY ET10,val,,1,0.6104468
+mix_val_997,mix,1,WFLY ET10,WFLY ET10,val,,1,0.999995
+mix_val_998,mix,1,WFLY ET10,WFLY ET10,val,,1,0.9987092
+mix_val_999,mix,1,WFLY ET10,WFLY ET10,val,,1,0.9686891
+paste_val_0,paste,0,wifi,d1_783,val,,0,1.7311784e-06
+paste_val_1,paste,0,bluetooth,d1_1868,val,,0,0.0004135681
+paste_val_2,paste,0,wifi,d1_775,val,,0,2.0893772e-07
+paste_val_3,paste,0,wifi+bluetooth,d1_1884,val,,0,3.232535e-09
+paste_val_4,paste,0,wifi+bluetooth,d1_1982,val,,0,2.5325786e-10
+paste_val_5,paste,0,bluetooth,d1_1915,val,,0,2.3657176e-06
+paste_val_6,paste,0,bluetooth,d1_1864,val,,0,0.001093782
+paste_val_7,paste,0,bluetooth,d1_1928,val,,0,0.0997652
+paste_val_8,paste,0,wifi,d1_744,val,,0,0.0003812621
+paste_val_9,paste,0,wifi,d1_727,val,,0,1.0284247e-06
+paste_val_10,paste,0,wifi,d1_784,val,,0,9.240022e-09
+paste_val_11,paste,0,wifi,d1_658,val,,0,3.1961554e-06
+paste_val_12,paste,0,bluetooth,d1_1850,val,,0,5.0991002e-06
+paste_val_13,paste,0,wifi,d1_738,val,,0,3.367632e-09
+paste_val_14,paste,0,wifi,d1_727,val,,0,4.429868e-05
+paste_val_15,paste,0,wifi,d1_747,val,,0,1.34819065e-05
+paste_val_16,paste,0,bluetooth,d1_1921,val,,0,4.552613e-06
+paste_val_17,paste,0,wifi,d1_713,val,,0,1.356438e-07
+paste_val_18,paste,0,bluetooth,d1_1869,val,,0,0.00034632345
+paste_val_19,paste,0,wifi+bluetooth,d1_1937,val,,0,9.16614e-09
+paste_val_20,paste,0,bluetooth,d1_1947,val,,0,2.9273856e-06
+paste_val_21,paste,0,bluetooth,d1_1860,val,,0,9.527067e-06
+paste_val_22,paste,0,wifi,d1_675,val,,0,6.906732e-07
+paste_val_23,paste,0,wifi,d1_654,val,,0,0.00037586546
+paste_val_24,paste,0,wifi,d1_751,val,,0,2.4913618e-07
+paste_val_25,paste,0,bluetooth,d1_1910,val,,0,0.00062175386
+paste_val_26,paste,0,wifi+bluetooth,d1_691,val,,0,0.0014791384
+paste_val_27,paste,0,wifi,d1_729,val,,0,0.0004411858
+paste_val_28,paste,0,wifi,d1_780,val,,0,1.6396349e-07
+paste_val_29,paste,0,wifi+bluetooth,d1_1979,val,,0,3.781451e-09
+paste_val_30,paste,0,wifi,d1_717,val,,0,2.3779105e-08
+paste_val_31,paste,0,wifi,d1_699,val,,0,4.131573e-07
+paste_val_32,paste,0,bluetooth,d1_1897,val,,0,0.00015972677
+paste_val_33,paste,0,wifi,d1_655,val,,0,8.958727e-09
+paste_val_34,paste,0,wifi,d1_668,val,,0,1.4687095e-05
+paste_val_35,paste,0,bluetooth,d1_1859,val,,0,0.39343455
+paste_val_36,paste,0,bluetooth,d1_1953,val,,0,8.613405e-07
+paste_val_37,paste,0,wifi+bluetooth,d1_1940,val,,0,2.1827474e-07
+paste_val_38,paste,0,wifi,d1_630,val,,0,7.940527e-05
+paste_val_39,paste,0,wifi,d1_679,val,,0,6.507113e-08
+paste_val_40,paste,0,wifi+bluetooth,d1_1940,val,,0,3.0673596e-07
+paste_val_41,paste,0,wifi,d1_755,val,,0,5.8084808e-08
+paste_val_42,paste,0,wifi+bluetooth,d1_1967,val,,0,1.4391759e-08
+paste_val_43,paste,0,wifi,d1_761,val,,0,4.3999027e-08
+paste_val_44,paste,0,wifi,d1_648,val,,0,0.0050494177
+paste_val_45,paste,0,bluetooth,d1_1850,val,,0,0.0004354234
+paste_val_46,paste,0,bluetooth,d1_1865,val,,0,2.0545998e-05
+paste_val_47,paste,0,bluetooth,d1_1834,val,,0,4.8091492e-06
+paste_val_48,paste,0,wifi,d1_764,val,,0,9.160068e-06
+paste_val_49,paste,0,wifi,d1_769,val,,0,4.4986774e-09
+paste_val_50,paste,0,wifi,d1_695,val,,0,0.0051300474
+paste_val_51,paste,0,wifi+bluetooth,d1_1923,val,,0,3.2551938e-08
+paste_val_52,paste,0,wifi,d1_634,val,,0,2.0640011e-06
+paste_val_53,paste,0,bluetooth,d1_1951,val,,0,1.4771676e-06
+paste_val_54,paste,0,bluetooth,d1_1958,val,,0,2.7096425e-07
+paste_val_55,paste,0,wifi+bluetooth,d1_1976,val,,0,1.0260905e-09
+paste_val_56,paste,0,bluetooth,d1_1963,val,,0,0.0006584404
+paste_val_57,paste,0,wifi,d1_663,val,,0,6.511576e-10
+paste_val_58,paste,0,wifi,d1_760,val,,0,2.707199e-07
+paste_val_59,paste,0,bluetooth,d1_1850,val,,0,0.0020452999
+paste_val_60,paste,0,bluetooth,d1_1897,val,,0,0.041066013
+paste_val_61,paste,0,wifi,d1_759,val,,0,3.437027e-09
+paste_val_62,paste,0,wifi,d1_662,val,,0,7.290885e-09
+paste_val_63,paste,0,wifi+bluetooth,d1_1945,val,,0,3.4894e-05
+paste_val_64,paste,0,wifi+bluetooth,d1_1899,val,,0,5.563587e-09
+paste_val_65,paste,0,wifi,d1_664,val,,0,3.4629156e-08
+paste_val_66,paste,0,wifi,d1_651,val,,0,2.4815167e-06
+paste_val_67,paste,0,bluetooth,d1_1871,val,,0,5.207096e-08
+paste_val_68,paste,0,wifi+bluetooth,d1_1927,val,,0,6.431379e-06
+paste_val_69,paste,0,bluetooth,d1_1833,val,,0,1.6716372e-06
+paste_val_70,paste,0,wifi,d1_782,val,,0,0.00026111564
+paste_val_71,paste,0,bluetooth,d1_1847,val,,0,0.0014372338
+paste_val_72,paste,0,wifi+bluetooth,d1_1925,val,,0,1.3156983e-09
+paste_val_73,paste,0,wifi,d1_695,val,,0,8.3414034e-07
+paste_val_74,paste,0,bluetooth,d1_1960,val,,0,5.5070655e-06
+paste_val_75,paste,0,wifi+bluetooth,d1_1911,val,,0,5.891444e-10
+paste_val_76,paste,0,wifi+bluetooth,d1_626,val,,0,8.119003e-08
+paste_val_77,paste,0,bluetooth,d1_1865,val,,0,0.06765512
+paste_val_78,paste,0,wifi+bluetooth,d1_1990,val,,0,6.5432153e-09
+paste_val_79,paste,0,bluetooth,d1_1836,val,,0,1.1600549e-05
+paste_val_80,paste,0,wifi,d1_634,val,,0,3.0813496e-06
+paste_val_81,paste,0,wifi,d1_695,val,,0,2.769738e-08
+paste_val_82,paste,0,wifi+bluetooth,d1_691,val,,0,0.00023923321
+paste_val_83,paste,0,wifi+bluetooth,d1_1931,val,,0,5.6146026e-05
+paste_val_84,paste,0,wifi,d1_694,val,,0,7.0761726e-06
+paste_val_85,paste,0,bluetooth,d1_1840,val,,0,7.634678e-05
+paste_val_86,paste,0,bluetooth,d1_1859,val,,0,0.05281221
+paste_val_87,paste,0,wifi,d1_686,val,,0,2.0274507e-08
+paste_val_88,paste,0,wifi,d1_701,val,,0,2.0771745e-07
+paste_val_89,paste,0,wifi,d1_675,val,,0,1.2547927e-08
+paste_val_90,paste,0,wifi,d1_708,val,,0,1.5790526e-08
+paste_val_91,paste,0,bluetooth,d1_1953,val,,0,8.19599e-08
+paste_val_92,paste,0,wifi,d1_662,val,,0,0.00030438046
+paste_val_93,paste,0,wifi+bluetooth,d1_627,val,,0,1.7673767e-07
+paste_val_94,paste,0,wifi+bluetooth,d1_720,val,,0,4.7926207e-08
+paste_val_95,paste,0,wifi,d1_677,val,,0,8.679868e-07
+paste_val_96,paste,0,wifi+bluetooth,d1_1941,val,,0,2.9415133e-07
+paste_val_97,paste,0,wifi,d1_712,val,,0,1.3544739e-08
+paste_val_98,paste,0,wifi,d1_681,val,,0,1.5859934e-05
+paste_val_99,paste,0,wifi,d1_727,val,,0,2.642082e-06
+paste_val_100,paste,0,wifi,d1_755,val,,0,2.1681867e-08
+paste_val_101,paste,0,bluetooth,d1_1961,val,,0,0.0005738706
+paste_val_102,paste,0,bluetooth,d1_1953,val,,0,6.259262e-08
+paste_val_103,paste,0,bluetooth,d1_1864,val,,0,1.5248836e-06
+paste_val_104,paste,0,wifi+bluetooth,d1_1902,val,,0,3.3690158e-05
+paste_val_105,paste,0,bluetooth,d1_1948,val,,0,0.019500544
+paste_val_106,paste,0,bluetooth,d1_1969,val,,0,0.000106918866
+paste_val_107,paste,0,wifi,d1_656,val,,0,2.0554758e-06
+paste_val_108,paste,0,bluetooth,d1_1876,val,,0,0.16867827
+paste_val_109,paste,0,wifi+bluetooth,d1_1943,val,,0,0.014274458
+paste_val_110,paste,0,wifi,d1_638,val,,0,7.440163e-08
+paste_val_111,paste,0,wifi,d1_766,val,,0,2.4664752e-07
+paste_val_112,paste,0,wifi+bluetooth,d1_1954,val,,0,2.6304406e-08
+paste_val_113,paste,0,wifi+bluetooth,d1_1954,val,,0,6.1327174e-09
+paste_val_114,paste,0,wifi,d1_750,val,,0,7.676819e-09
+paste_val_115,paste,0,wifi,d1_753,val,,0,0.000105124585
+paste_val_116,paste,0,wifi+bluetooth,d1_1972,val,,0,3.416115e-08
+paste_val_117,paste,0,wifi+bluetooth,d1_1917,val,,0,0.006295257
+paste_val_118,paste,0,bluetooth,d1_1944,val,,0,1.1153738e-06
+paste_val_119,paste,0,bluetooth,d1_1868,val,,0,1.2456176e-05
+paste_val_120,paste,0,wifi+bluetooth,d1_1902,val,,0,9.8081365e-08
+paste_val_121,paste,0,bluetooth,d1_1837,val,,0,9.007558e-06
+paste_val_122,paste,0,wifi,d1_722,val,,0,5.365387e-10
+paste_val_123,paste,0,bluetooth,d1_1860,val,,0,0.0045309775
+paste_val_124,paste,0,wifi,d1_768,val,,0,1.6503412e-08
+paste_val_125,paste,0,wifi,d1_739,val,,0,1.6219754e-05
+paste_val_126,paste,0,bluetooth,d1_1935,val,,0,1.3219357e-05
+paste_val_127,paste,0,bluetooth,d1_1846,val,,0,6.5675425e-07
+paste_val_128,paste,0,wifi,d1_646,val,,0,2.2382974e-05
+paste_val_129,paste,0,wifi+bluetooth,d1_1917,val,,0,0.013549734
+paste_val_130,paste,0,wifi,d1_767,val,,0,1.3267574e-07
+paste_val_131,paste,0,wifi+bluetooth,d1_1978,val,,0,4.162328e-06
+paste_val_132,paste,0,wifi,d1_648,val,,0,0.0010786415
+paste_val_133,paste,0,bluetooth,d1_1907,val,,0,5.7701857e-07
+paste_val_134,paste,0,bluetooth,d1_1930,val,,0,0.17114896
+paste_val_135,paste,0,wifi,d1_721,val,,0,0.0032447758
+paste_val_136,paste,0,wifi,d1_743,val,,0,7.5786346e-08
+paste_val_137,paste,0,bluetooth,d1_1879,val,,0,1.0783144e-06
+paste_val_138,paste,0,wifi+bluetooth,d1_1979,val,,0,6.344295e-05
+paste_val_139,paste,0,wifi,d1_750,val,,0,3.975269e-08
+paste_val_140,paste,0,wifi,d1_685,val,,0,0.0009031025
+paste_val_141,paste,0,wifi,d1_660,val,,0,1.9239141e-07
+paste_val_142,paste,0,wifi,d1_744,val,,0,6.228476e-08
+paste_val_143,paste,0,wifi,d1_768,val,,0,0.00013057356
+paste_val_144,paste,0,wifi+bluetooth,d1_1939,val,,0,1.3986109e-08
+paste_val_145,paste,0,wifi,d1_687,val,,0,4.343105e-07
+paste_val_146,paste,0,wifi,d1_786,val,,0,2.304292e-06
+paste_val_147,paste,0,bluetooth,d1_1844,val,,0,6.7026286e-07
+paste_val_148,paste,0,wifi,d1_775,val,,0,5.628376e-07
+paste_val_149,paste,0,wifi,d1_684,val,,0,6.446692e-05
+paste_val_150,paste,0,wifi+bluetooth,d1_1923,val,,0,1.2813632e-08
+paste_val_151,paste,0,bluetooth,d1_1844,val,,0,0.00030676383
+paste_val_152,paste,0,wifi,d1_638,val,,0,0.00031982682
+paste_val_153,paste,0,wifi,d1_734,val,,0,5.8767466e-07
+paste_val_154,paste,0,wifi+bluetooth,d1_1917,val,,0,1.0792015e-05
+paste_val_155,paste,0,wifi+bluetooth,d1_1964,val,,0,8.7006565e-06
+paste_val_156,paste,0,bluetooth,d1_1906,val,,0,8.497701e-07
+paste_val_157,paste,0,wifi+bluetooth,d1_627,val,,0,0.0032346563
+paste_val_158,paste,0,wifi+bluetooth,d1_691,val,,0,0.001003844
+paste_val_159,paste,0,bluetooth,d1_1849,val,,0,0.00959679
+paste_val_160,paste,0,wifi,d1_636,val,,0,4.989814e-06
+paste_val_161,paste,0,wifi,d1_739,val,,0,5.2492976e-07
+paste_val_162,paste,0,wifi,d1_681,val,,0,1.0111338e-07
+paste_val_163,paste,0,bluetooth,d1_1860,val,,0,0.0012147126
+paste_val_164,paste,0,wifi+bluetooth,d1_1873,val,,0,1.9288157e-07
+paste_val_165,paste,0,wifi,d1_665,val,,0,8.840198e-07
+paste_val_166,paste,0,bluetooth,d1_1909,val,,0,1.3221059e-05
+paste_val_167,paste,0,wifi+bluetooth,d1_1889,val,,0,0.2764577
+paste_val_168,paste,0,wifi,d1_714,val,,0,5.2453235e-08
+paste_val_169,paste,0,wifi,d1_663,val,,0,1.7936609e-08
+paste_val_170,paste,0,bluetooth,d1_1833,val,,0,6.13556e-09
+paste_val_171,paste,0,wifi+bluetooth,d1_1952,val,,0,3.4366077e-09
+paste_val_172,paste,0,wifi,d1_688,val,,0,3.4656313e-08
+paste_val_173,paste,0,wifi+bluetooth,d1_1854,val,,0,1.1275574e-05
+paste_val_174,paste,0,wifi,d1_722,val,,0,1.7956669e-08
+paste_val_175,paste,0,wifi+bluetooth,d1_1943,val,,0,0.013198355
+paste_val_176,paste,0,wifi,d1_636,val,,0,0.013898052
+paste_val_177,paste,0,wifi+bluetooth,d1_1917,val,,0,7.972198e-11
+paste_val_178,paste,0,wifi,d1_711,val,,0,1.18784214e-07
+paste_val_179,paste,0,wifi+bluetooth,d1_1927,val,,0,0.0010791111
+paste_val_180,paste,0,wifi,d1_751,val,,0,0.00032054816
+paste_val_181,paste,0,wifi,d1_753,val,,0,4.0294026e-06
+paste_val_182,paste,0,wifi,d1_751,val,,0,2.2421796e-07
+paste_val_183,paste,0,wifi,d1_655,val,,0,1.3188589e-09
+paste_val_184,paste,0,wifi,d1_685,val,,0,8.613327e-06
+paste_val_185,paste,0,wifi,d1_667,val,,0,6.774915e-08
+paste_val_186,paste,0,wifi+bluetooth,d1_1981,val,,0,1.521742e-10
+paste_val_187,paste,0,wifi+bluetooth,d1_1937,val,,0,3.4524082e-06
+paste_val_188,paste,0,wifi,d1_693,val,,0,2.7768778e-09
+paste_val_189,paste,0,bluetooth,d1_1881,val,,0,8.109191e-08
+paste_val_190,paste,0,wifi,d1_780,val,,0,0.0006479751
+paste_val_191,paste,0,wifi,d1_723,val,,0,3.0952158e-06
+paste_val_192,paste,0,bluetooth,d1_1977,val,,0,7.017037e-08
+paste_val_193,paste,0,wifi,d1_660,val,,0,0.00028754107
+paste_val_194,paste,0,bluetooth,d1_1908,val,,0,0.057132818
+paste_val_195,paste,0,wifi,d1_665,val,,0,4.5913755e-05
+paste_val_196,paste,0,wifi+bluetooth,d1_1857,val,,0,6.7553754e-09
+paste_val_197,paste,0,wifi+bluetooth,d1_1974,val,,0,9.711949e-08
+paste_val_198,paste,0,bluetooth,d1_1894,val,,0,6.064174e-08
+paste_val_199,paste,0,bluetooth,d1_1881,val,,0,1.0836279e-05
+paste_val_200,paste,0,wifi+bluetooth,d1_1941,val,,0,9.580358e-06
+paste_val_201,paste,0,bluetooth,d1_1969,val,,0,1.0048725e-05
+paste_val_202,paste,0,wifi,d1_638,val,,0,4.016098e-06
+paste_val_203,paste,0,wifi,d1_1863,val,,0,2.546667e-05
+paste_val_204,paste,0,wifi,d1_633,val,,0,0.0003108093
+paste_val_205,paste,0,wifi,d1_769,val,,0,0.007065979
+paste_val_206,paste,0,bluetooth,d1_1869,val,,0,0.002345528
+paste_val_207,paste,0,bluetooth,d1_1861,val,,0,7.147719e-05
+paste_val_208,paste,0,bluetooth,d1_1944,val,,0,8.396753e-09
+paste_val_209,paste,0,wifi,d1_739,val,,0,3.9039012e-08
+paste_val_210,paste,0,wifi,d1_779,val,,0,2.0111224e-06
+paste_val_211,paste,0,wifi+bluetooth,d1_1957,val,,0,6.676495e-09
+paste_val_212,paste,0,wifi+bluetooth,d1_1938,val,,0,1.0960179e-09
+paste_val_213,paste,0,bluetooth,d1_1881,val,,0,1.34546e-07
+paste_val_214,paste,0,wifi,d1_751,val,,0,1.06390594e-07
+paste_val_215,paste,0,wifi,d1_718,val,,0,1.3619289e-09
+paste_val_216,paste,0,bluetooth,d1_1888,val,,0,0.0003063053
+paste_val_217,paste,0,bluetooth,d1_1850,val,,0,8.9221365e-05
+paste_val_218,paste,0,wifi+bluetooth,d1_1964,val,,0,1.9854198e-09
+paste_val_219,paste,0,wifi,d1_679,val,,0,3.7628948e-07
+paste_val_220,paste,0,wifi+bluetooth,d1_1919,val,,0,1.4528925e-06
+paste_val_221,paste,0,wifi,d1_771,val,,0,1.2657974e-08
+paste_val_222,paste,0,wifi,d1_660,val,,0,0.27357015
+paste_val_223,paste,0,wifi,d1_702,val,,0,1.89402e-09
+paste_val_224,paste,0,bluetooth,d1_1881,val,,0,4.921599e-05
+paste_val_225,paste,0,wifi,d1_783,val,,0,0.0019532824
+paste_val_226,paste,0,wifi,d1_677,val,,0,3.3520743e-07
+paste_val_227,paste,0,bluetooth,d1_1960,val,,0,3.208977e-06
+paste_val_228,paste,0,wifi,d1_744,val,,0,6.008431e-05
+paste_val_229,paste,0,wifi,d1_662,val,,0,0.00014875675
+paste_val_230,paste,0,bluetooth,d1_1962,val,,0,0.00020542464
+paste_val_231,paste,0,wifi+bluetooth,d1_1892,val,,0,0.00021547306
+paste_val_232,paste,0,bluetooth,d1_1847,val,,0,8.6085085e-05
+paste_val_233,paste,0,wifi,d1_682,val,,0,4.4326864e-08
+paste_val_234,paste,0,wifi+bluetooth,d1_720,val,,0,0.00020295581
+paste_val_235,paste,0,wifi,d1_683,val,,0,3.016713e-07
+paste_val_236,paste,0,wifi,d1_678,val,,0,5.052965e-09
+paste_val_237,paste,0,bluetooth,d1_1871,val,,0,1.7043461e-05
+paste_val_238,paste,0,wifi,d1_657,val,,0,5.3450357e-08
+paste_val_239,paste,0,bluetooth,d1_1961,val,,0,0.00020711584
+paste_val_240,paste,0,wifi+bluetooth,d1_1891,val,,0,0.30040914
+paste_val_241,paste,0,wifi,d1_738,val,,0,7.4144585e-10
+paste_val_242,paste,0,wifi+bluetooth,d1_1986,val,,0,4.8240505e-08
+paste_val_243,paste,0,wifi+bluetooth,d1_1976,val,,0,0.0002121093
+paste_val_244,paste,0,wifi+bluetooth,d1_1931,val,,0,1.031029e-06
+paste_val_245,paste,0,wifi+bluetooth,d1_1900,val,,0,3.6887304e-08
+paste_val_246,paste,0,wifi,d1_669,val,,0,0.00021632902
+paste_val_247,paste,0,wifi,d1_735,val,,0,0.0024661312
+paste_val_248,paste,0,wifi,d1_685,val,,0,0.0011412335
+paste_val_249,paste,0,bluetooth,d1_1875,val,,0,0.9301213
+paste_val_250,paste,0,wifi,d1_749,val,,0,1.1079042e-08
+paste_val_251,paste,0,wifi,d1_773,val,,0,3.6936868e-08
+paste_val_252,paste,0,wifi,d1_648,val,,0,8.561746e-05
+paste_val_253,paste,0,wifi,d1_632,val,,0,2.4878553e-05
+paste_val_254,paste,0,bluetooth,d1_1837,val,,0,0.0006790086
+paste_val_255,paste,0,bluetooth,d1_1869,val,,0,1.442429e-06
+paste_val_256,paste,0,bluetooth,d1_1975,val,,0,1.3567101e-06
+paste_val_257,paste,0,wifi+bluetooth,d1_1938,val,,0,3.1012944e-05
+paste_val_258,paste,0,wifi+bluetooth,d1_1979,val,,0,6.252547e-11
+paste_val_259,paste,0,wifi,d1_664,val,,0,1.6957173e-06
+paste_val_260,paste,0,wifi,d1_649,val,,0,8.67911e-06
+paste_val_261,paste,0,bluetooth,d1_1832,val,,0,0.00014930699
+paste_val_262,paste,0,wifi+bluetooth,d1_1949,val,,0,2.3043794e-09
+paste_val_263,paste,0,wifi,d1_747,val,,0,2.4021218e-05
+paste_val_264,paste,0,wifi+bluetooth,d1_703,val,,0,0.012902121
+paste_val_265,paste,0,wifi,d1_754,val,,0,1.766687e-05
+paste_val_266,paste,0,bluetooth,d1_1886,val,,0,3.5367304e-06
+paste_val_267,paste,0,wifi,d1_656,val,,0,7.91243e-09
+paste_val_268,paste,0,wifi,d1_764,val,,0,0.0066438024
+paste_val_269,paste,0,wifi+bluetooth,d1_1916,val,,0,4.128746e-09
+paste_val_270,paste,0,wifi+bluetooth,d1_1974,val,,0,1.1515608e-09
+paste_val_271,paste,0,wifi,d1_642,val,,0,2.7522825e-05
+paste_val_272,paste,0,wifi+bluetooth,d1_1884,val,,0,2.043477e-08
+paste_val_273,paste,0,bluetooth,d1_1875,val,,0,1.2592207e-06
+paste_val_274,paste,0,wifi,d1_694,val,,0,1.4548112e-07
+paste_val_275,paste,0,wifi,d1_731,val,,0,1.470546e-06
+paste_val_276,paste,0,wifi,d1_686,val,,0,3.6074556e-07
+paste_val_277,paste,0,wifi,d1_678,val,,0,1.0720744e-07
+paste_val_278,paste,0,bluetooth,d1_1909,val,,0,0.0007361728
+paste_val_279,paste,0,wifi,d1_701,val,,0,3.2179863e-09
+paste_val_280,paste,0,wifi+bluetooth,d1_1976,val,,0,1.6334341e-06
+paste_val_281,paste,0,wifi,d1_647,val,,0,7.251748e-05
+paste_val_282,paste,0,wifi,d1_771,val,,0,1.4233067e-06
+paste_val_283,paste,0,wifi+bluetooth,d1_1925,val,,0,1.1084009e-08
+paste_val_284,paste,0,wifi,d1_710,val,,0,5.0936585e-05
+paste_val_285,paste,0,wifi,d1_745,val,,0,1.0481356e-06
+paste_val_286,paste,0,bluetooth,d1_1851,val,,0,1.7812496e-05
+paste_val_287,paste,0,wifi,d1_672,val,,0,3.2866108e-06
+paste_val_288,paste,0,wifi+bluetooth,d1_1900,val,,0,4.7141037e-07
+paste_val_289,paste,0,wifi,d1_742,val,,0,4.2706205e-07
+paste_val_290,paste,0,bluetooth,d1_1882,val,,0,7.734153e-05
+paste_val_291,paste,0,bluetooth,d1_1912,val,,0,2.9558672e-05
+paste_val_292,paste,0,wifi,d1_727,val,,0,4.0938426e-09
+paste_val_293,paste,0,wifi+bluetooth,d1_1892,val,,0,0.49075276
+paste_val_294,paste,0,bluetooth,d1_1987,val,,0,2.2524464e-06
+paste_val_295,paste,0,wifi,d1_653,val,,0,2.1908402e-06
+paste_val_296,paste,0,wifi,d1_684,val,,0,3.8893938e-07
+paste_val_297,paste,0,bluetooth,d1_1904,val,,0,4.906266e-05
+paste_val_298,paste,0,wifi,d1_635,val,,0,5.5391487e-05
+paste_val_299,paste,0,bluetooth,d1_1913,val,,0,2.2662211e-06
+paste_val_300,paste,0,wifi,d1_644,val,,0,0.00011950395
+paste_val_301,paste,0,wifi,d1_678,val,,0,1.0583478e-08
+paste_val_302,paste,0,wifi+bluetooth,d1_1974,val,,0,2.9609748e-06
+paste_val_303,paste,0,bluetooth,d1_1849,val,,0,0.22752555
+paste_val_304,paste,0,wifi,d1_678,val,,0,2.4182302e-06
+paste_val_305,paste,0,wifi,d1_695,val,,0,6.488225e-07
+paste_val_306,paste,0,wifi,d1_669,val,,0,9.0954714e-08
+paste_val_307,paste,0,bluetooth,d1_1841,val,,0,5.1969087e-06
+paste_val_308,paste,0,wifi,d1_783,val,,0,1.1055531e-07
+paste_val_309,paste,0,bluetooth,d1_1915,val,,0,8.5562945e-08
+paste_val_310,paste,0,wifi,d1_784,val,,0,3.273861e-08
+paste_val_311,paste,0,wifi+bluetooth,d1_1972,val,,0,4.317643e-06
+paste_val_312,paste,0,bluetooth,d1_1918,val,,0,4.125573e-05
+paste_val_313,paste,0,wifi,d1_653,val,,0,4.906115e-06
+paste_val_314,paste,0,wifi+bluetooth,d1_1938,val,,0,1.5490013e-08
+paste_val_315,paste,0,wifi,d1_716,val,,0,8.9109767e-07
+paste_val_316,paste,0,wifi+bluetooth,d1_1982,val,,0,5.76704e-08
+paste_val_317,paste,0,wifi+bluetooth,d1_1884,val,,0,1.3996776e-09
+paste_val_318,paste,0,wifi+bluetooth,d1_1902,val,,0,7.024295e-05
+paste_val_319,paste,0,bluetooth,d1_1909,val,,0,5.194468e-07
+paste_val_320,paste,0,wifi+bluetooth,d1_1911,val,,0,2.4354502e-10
+paste_val_321,paste,0,wifi+bluetooth,d1_1970,val,,0,0.001514609
+paste_val_322,paste,0,wifi+bluetooth,d1_1970,val,,0,2.397187e-08
+paste_val_323,paste,0,wifi,d1_726,val,,0,1.8506778e-05
+paste_val_324,paste,0,bluetooth,d1_1851,val,,0,1.720077e-07
+paste_val_325,paste,0,bluetooth,d1_1861,val,,0,4.3050736e-06
+paste_val_326,paste,0,wifi,d1_667,val,,0,1.3420306e-07
+paste_val_327,paste,0,wifi,d1_702,val,,0,5.4042204e-10
+paste_val_328,paste,0,wifi+bluetooth,d1_1982,val,,0,3.1097718e-09
+paste_val_329,paste,0,wifi+bluetooth,d1_1952,val,,0,4.87836e-07
+paste_val_330,paste,0,wifi+bluetooth,d1_1924,val,,0,8.150777e-09
+paste_val_331,paste,0,bluetooth,d1_1969,val,,0,4.8029855e-05
+paste_val_332,paste,0,wifi,d1_694,val,,0,1.3751692e-05
+paste_val_333,paste,0,bluetooth,d1_1944,val,,0,0.0014810002
+paste_val_334,paste,0,wifi,d1_631,val,,0,5.024358e-07
+paste_val_335,paste,0,wifi+bluetooth,d1_1949,val,,0,1.110517e-06
+paste_val_336,paste,0,bluetooth,d1_1908,val,,0,4.3755534e-07
+paste_val_337,paste,0,wifi,d1_632,val,,0,6.669448e-06
+paste_val_338,paste,0,wifi+bluetooth,d1_1966,val,,0,1.8928077e-08
+paste_val_339,paste,0,wifi,d1_662,val,,0,2.8311756e-10
+paste_val_340,paste,0,bluetooth,d1_1876,val,,0,1.0676402e-07
+paste_val_341,paste,0,wifi+bluetooth,d1_1965,val,,0,0.001405383
+paste_val_342,paste,0,wifi,d1_653,val,,0,2.9652632e-05
+paste_val_343,paste,0,bluetooth,d1_1836,val,,0,4.934057e-07
+paste_val_344,paste,0,wifi,d1_733,val,,0,2.7947224e-06
+paste_val_345,paste,0,bluetooth,d1_1874,val,,0,1.533632e-08
+paste_val_346,paste,0,wifi,d1_635,val,,0,1.394248e-05
+paste_val_347,paste,0,bluetooth,d1_1915,val,,0,0.00061244867
+paste_val_348,paste,0,wifi,d1_647,val,,0,1.2413675e-05
+paste_val_349,paste,0,wifi,d1_679,val,,0,2.2422837e-08
+paste_val_350,paste,0,wifi,d1_714,val,,0,6.0427334e-07
+paste_val_351,paste,0,wifi,d1_751,val,,0,3.4259614e-08
+paste_val_352,paste,0,wifi,d1_1863,val,,0,2.7168921e-08
+paste_val_353,paste,0,wifi,d1_725,val,,0,9.33636e-09
+paste_val_354,paste,0,wifi,d1_751,val,,0,5.2757404e-10
+paste_val_355,paste,0,wifi,d1_770,val,,0,6.065181e-07
+paste_val_356,paste,0,bluetooth,d1_1885,val,,0,0.0038482375
+paste_val_357,paste,0,wifi,d1_664,val,,0,1.3203044e-08
+paste_val_358,paste,0,wifi+bluetooth,d1_1966,val,,0,3.5479686e-10
+paste_val_359,paste,0,wifi,d1_650,val,,0,1.3915813e-06
+paste_val_360,paste,0,wifi,d1_754,val,,0,0.00063732365
+paste_val_361,paste,0,bluetooth,d1_1968,val,,0,1.6663844e-05
+paste_val_362,paste,0,wifi,d1_673,val,,0,3.2980894e-09
+paste_val_363,paste,0,wifi+bluetooth,d1_1950,val,,0,2.54065e-09
+paste_val_364,paste,0,wifi,d1_666,val,,0,0.007053802
+paste_val_365,paste,0,wifi+bluetooth,d1_697,val,,0,6.3890766e-05
+paste_val_366,paste,0,bluetooth,d1_1870,val,,0,1.1145042e-05
+paste_val_367,paste,0,wifi+bluetooth,d1_629,val,,0,5.6736898e-08
+paste_val_368,paste,0,wifi+bluetooth,d1_1974,val,,0,1.5123749e-06
+paste_val_369,paste,0,wifi,d1_775,val,,0,0.00014133209
+paste_val_370,paste,0,bluetooth,d1_1868,val,,0,0.00012385951
+paste_val_371,paste,0,wifi,d1_647,val,,0,1.528865e-05
+paste_val_372,paste,0,wifi,d1_675,val,,0,5.3299556e-09
+paste_val_373,paste,0,wifi,d1_689,val,,0,0.0029915187
+paste_val_374,paste,0,bluetooth,d1_1958,val,,0,7.936024e-06
+paste_val_375,paste,0,wifi+bluetooth,d1_1902,val,,0,2.7773935e-06
+paste_val_376,paste,0,wifi,d1_688,val,,0,4.8287543e-06
+paste_val_377,paste,0,wifi,d1_744,val,,0,0.0010781278
+paste_val_378,paste,0,wifi+bluetooth,d1_1905,val,,0,2.340974e-06
+paste_val_379,paste,0,wifi,d1_665,val,,0,1.0260812e-06
+paste_val_380,paste,0,wifi,d1_709,val,,0,9.435901e-08
+paste_val_381,paste,0,bluetooth,d1_1918,val,,0,5.0883546e-06
+paste_val_382,paste,0,wifi,d1_736,val,,0,2.8828978e-07
+paste_val_383,paste,0,wifi,d1_767,val,,0,2.257888e-05
+paste_val_384,paste,0,wifi+bluetooth,d1_1941,val,,0,8.614822e-06
+paste_val_385,paste,0,wifi+bluetooth,d1_1945,val,,0,0.00056864007
+paste_val_386,paste,0,bluetooth,d1_1894,val,,0,3.3101656e-05
+paste_val_387,paste,0,wifi,d1_769,val,,0,2.0198024e-06
+paste_val_388,paste,0,wifi,d1_765,val,,0,3.478642e-05
+paste_val_389,paste,0,wifi,d1_678,val,,0,5.5349283e-06
+paste_val_390,paste,0,bluetooth,d1_1989,val,,0,4.9768784e-07
+paste_val_391,paste,0,wifi+bluetooth,d1_1981,val,,0,2.1103354e-08
+paste_val_392,paste,0,wifi,d1_683,val,,0,8.164828e-06
+paste_val_393,paste,0,wifi+bluetooth,d1_1940,val,,0,0.000119556506
+paste_val_394,paste,0,wifi,d1_678,val,,0,2.1818478e-08
+paste_val_395,paste,0,wifi+bluetooth,d1_1979,val,,0,7.171175e-08
+paste_val_396,paste,0,wifi+bluetooth,d1_1979,val,,0,2.5198739e-09
+paste_val_397,paste,0,bluetooth,d1_1948,val,,0,0.9590044
+paste_val_398,paste,0,wifi,d1_639,val,,0,2.924877e-06
+paste_val_399,paste,0,bluetooth,d1_1914,val,,0,2.1770811e-06
+paste_val_400,paste,0,bluetooth,d1_1969,val,,0,0.0007170991
+paste_val_401,paste,0,wifi,d1_770,val,,0,3.2778416e-07
+paste_val_402,paste,0,wifi,d1_683,val,,0,3.0741878e-06
+paste_val_403,paste,0,wifi,d1_696,val,,0,1.6959616e-07
+paste_val_404,paste,0,wifi,d1_652,val,,0,2.3255e-05
+paste_val_405,paste,0,wifi+bluetooth,d1_1952,val,,0,5.633725e-07
+paste_val_406,paste,0,wifi,d1_786,val,,0,3.536635e-08
+paste_val_407,paste,0,wifi,d1_725,val,,0,1.4426657e-06
+paste_val_408,paste,0,wifi+bluetooth,d1_1923,val,,0,0.00057362585
+paste_val_409,paste,0,wifi,d1_632,val,,0,0.00627349
+paste_val_410,paste,0,bluetooth,d1_1859,val,,0,1.9386227e-05
+paste_val_411,paste,0,wifi,d1_724,val,,0,3.7196693e-07
+paste_val_412,paste,0,bluetooth,d1_1947,val,,0,0.00062082836
+paste_val_413,paste,0,wifi,d1_775,val,,0,3.67215e-07
+paste_val_414,paste,0,wifi+bluetooth,d1_1920,val,,0,9.029761e-10
+paste_val_415,paste,0,wifi,d1_636,val,,0,3.9952905e-08
+paste_val_416,paste,0,bluetooth,d1_1847,val,,0,0.0036094477
+paste_val_417,paste,0,wifi+bluetooth,d1_1858,val,,0,4.3143293e-09
+paste_val_418,paste,0,wifi+bluetooth,d1_1929,val,,0,8.664212e-07
+paste_val_419,paste,0,wifi+bluetooth,d1_1857,val,,0,0.0002150435
+paste_val_420,paste,0,wifi,d1_665,val,,0,2.541985e-07
+paste_val_421,paste,0,wifi+bluetooth,d1_1979,val,,0,3.1176068e-08
+paste_val_422,paste,0,wifi,d1_726,val,,0,5.469407e-06
+paste_val_423,paste,0,wifi+bluetooth,d1_1938,val,,0,5.292648e-08
+paste_val_424,paste,0,wifi+bluetooth,d1_1854,val,,0,0.0002587287
+paste_val_425,paste,0,wifi,d1_684,val,,0,5.513831e-05
+paste_val_426,paste,0,wifi,d1_701,val,,0,1.1497461e-06
+paste_val_427,paste,0,wifi+bluetooth,d1_1970,val,,0,3.4263776e-06
+paste_val_428,paste,0,wifi,d1_701,val,,0,1.363255e-08
+paste_val_429,paste,0,bluetooth,d1_1869,val,,0,5.65088e-08
+paste_val_430,paste,0,bluetooth,d1_1890,val,,0,0.06382703
+paste_val_431,paste,0,wifi,d1_679,val,,0,5.9920154e-08
+paste_val_432,paste,0,wifi,d1_753,val,,0,3.8004615e-05
+paste_val_433,paste,0,bluetooth,d1_1930,val,,0,3.1297273e-05
+paste_val_434,paste,0,bluetooth,d1_1876,val,,0,1.7188115e-05
+paste_val_435,paste,0,bluetooth,d1_1904,val,,0,1.1906498e-06
+paste_val_436,paste,0,wifi,d1_735,val,,0,1.3320368e-06
+paste_val_437,paste,0,wifi+bluetooth,d1_1972,val,,0,0.00010080759
+paste_val_438,paste,0,wifi+bluetooth,d1_1929,val,,0,1.2257306e-07
+paste_val_439,paste,0,wifi,d1_735,val,,0,1.568741e-05
+paste_val_440,paste,0,bluetooth,d1_1913,val,,0,0.75144345
+paste_val_441,paste,0,wifi,d1_714,val,,0,2.782537e-07
+paste_val_442,paste,0,wifi+bluetooth,d1_1873,val,,0,2.2676161e-08
+paste_val_443,paste,0,bluetooth,d1_1907,val,,0,8.1814153e-07
+paste_val_444,paste,0,wifi,d1_764,val,,0,3.922271e-05
+paste_val_445,paste,0,bluetooth,d1_1908,val,,0,0.08936964
+paste_val_446,paste,0,wifi,d1_733,val,,0,2.0407505e-08
+paste_val_447,paste,0,wifi+bluetooth,d1_1943,val,,0,0.9876819
+paste_val_448,paste,0,wifi,d1_652,val,,0,7.6704987e-07
+paste_val_449,paste,0,wifi,d1_776,val,,0,3.0791805e-05
+paste_val_450,paste,0,wifi,d1_713,val,,0,6.4414434e-07
+paste_val_451,paste,0,wifi,d1_713,val,,0,1.4095506e-08
+paste_val_452,paste,0,bluetooth,d1_1968,val,,0,1.9077024e-06
+paste_val_453,paste,0,wifi+bluetooth,d1_1938,val,,0,3.197569e-09
+paste_val_454,paste,0,wifi+bluetooth,d1_705,val,,0,0.00036114472
+paste_val_455,paste,0,bluetooth,d1_1898,val,,0,0.00018447719
+paste_val_456,paste,0,wifi,d1_687,val,,0,5.6577926e-07
+paste_val_457,paste,0,wifi,d1_743,val,,0,1.892692e-08
+paste_val_458,paste,0,wifi+bluetooth,d1_1932,val,,0,6.809011e-08
+paste_val_459,paste,0,wifi+bluetooth,d1_1970,val,,0,0.0006021509
+paste_val_460,paste,0,wifi,d1_764,val,,0,6.4317587e-06
+paste_val_461,paste,0,wifi,d1_747,val,,0,1.4527637e-06
+paste_val_462,paste,0,bluetooth,d1_1847,val,,0,2.826442e-07
+paste_val_463,paste,0,wifi+bluetooth,d1_1966,val,,0,2.4751175e-08
+paste_val_464,paste,0,wifi,d1_754,val,,0,0.003841544
+paste_val_465,paste,0,wifi,d1_668,val,,0,0.000108862245
+paste_val_466,paste,0,bluetooth,d1_1980,val,,0,0.0001817202
+paste_val_467,paste,0,wifi,d1_787,val,,0,1.3209199e-06
+paste_val_468,paste,0,bluetooth,d1_1840,val,,0,7.28177e-07
+paste_val_469,paste,0,bluetooth,d1_1961,val,,0,0.00034472664
+paste_val_470,paste,0,bluetooth,d1_1862,val,,0,5.451628e-06
+paste_val_471,paste,0,bluetooth,d1_1903,val,,0,0.0004745968
+paste_val_472,paste,0,wifi,d1_727,val,,0,2.3952628e-08
+paste_val_473,paste,0,wifi+bluetooth,d1_1927,val,,0,1.05057886e-07
+paste_val_474,paste,0,wifi,d1_637,val,,0,7.3453484e-06
+paste_val_475,paste,0,wifi+bluetooth,d1_1932,val,,0,8.888858e-07
+paste_val_476,paste,0,wifi+bluetooth,d1_1922,val,,0,3.563408e-08
+paste_val_477,paste,0,bluetooth,d1_1861,val,,0,8.980234e-08
+paste_val_478,paste,0,wifi,d1_758,val,,0,5.0537636e-07
+paste_val_479,paste,0,wifi,d1_642,val,,0,0.00032115995
+paste_val_480,paste,0,bluetooth,d1_1861,val,,0,2.2737156e-06
+paste_val_481,paste,0,bluetooth,d1_1963,val,,0,7.704392e-06
+paste_val_482,paste,0,wifi,d1_752,val,,0,7.354921e-10
+paste_val_483,paste,0,wifi,d1_781,val,,0,6.6359867e-06
+paste_val_484,paste,0,bluetooth,d1_1958,val,,0,4.3082648e-05
+paste_val_485,paste,0,wifi,d1_773,val,,0,1.5142236e-06
+paste_val_486,paste,0,wifi,d1_675,val,,0,0.00078082463
+paste_val_487,paste,0,bluetooth,d1_1928,val,,0,0.00019465401
+paste_val_488,paste,0,wifi,d1_723,val,,0,1.0058343e-06
+paste_val_489,paste,0,wifi,d1_640,val,,0,8.6845404e-08
+paste_val_490,paste,0,bluetooth,d1_1833,val,,0,0.015696239
+paste_val_491,paste,0,bluetooth,d1_1951,val,,0,5.339368e-05
+paste_val_492,paste,0,wifi+bluetooth,d1_1983,val,,0,2.2195263e-09
+paste_val_493,paste,0,wifi+bluetooth,d1_626,val,,0,5.995239e-07
+paste_val_494,paste,0,wifi,d1_739,val,,0,9.869171e-06
+paste_val_495,paste,0,wifi,d1_727,val,,0,1.4784812e-06
+paste_val_496,paste,0,wifi+bluetooth,d1_1927,val,,0,4.3039958e-10
+paste_val_497,paste,0,wifi,d1_682,val,,0,0.000586712
+paste_val_498,paste,0,wifi+bluetooth,d1_1990,val,,0,7.864793e-09
+paste_val_499,paste,0,wifi,d1_777,val,,0,2.0224421e-07

@@ -1,0 +1,1281 @@
+id,source,label,subtype,group,split,num,y_true,p_pos
+d1_3825,d1,1,drone+bluetooth,d1_3825,val,3825.0,0,7.6776237e-13
+d1_3826,d1,1,drone+bluetooth,d1_3826,val,3826.0,0,2.8612668e-10
+d1_3827,d1,1,drone+wifi+bluetooth,d1_3827,val,3827.0,0,3.591794e-12
+d1_3828,d1,1,drone+bluetooth,d1_3828,val,3828.0,0,3.9697712e-10
+d1_3829,d1,1,drone+wifi+bluetooth,d1_3829,val,3829.0,0,8.105235e-15
+d1_3830,d1,1,drone+bluetooth,d1_3830,val,3830.0,0,2.0998318e-08
+d1_3831,d1,1,drone+bluetooth,d1_3831,val,3831.0,0,2.351426e-16
+d1_3863,d1,1,drone+bluetooth,d1_3863,val,3863.0,0,3.560272e-14
+d1_3864,d1,1,drone+bluetooth,d1_3864,val,3864.0,0,2.3751164e-17
+d1_3866,d1,1,drone+wifi+bluetooth,d1_3866,val,3866.0,0,4.9033652e-08
+d1_3867,d1,1,drone+bluetooth,d1_3867,val,3867.0,0,9.61516e-13
+d1_3868,d1,1,drone+bluetooth,d1_3868,val,3868.0,0,6.80979e-08
+d1_3869,d1,1,drone+bluetooth,d1_3869,val,3869.0,0,7.078569e-14
+d1_3890,d1,1,drone+wifi+bluetooth,d1_3890,val,3890.0,0,4.206177e-05
+d1_3891,d1,1,drone+bluetooth,d1_3891,val,3891.0,0,3.9312393e-13
+d1_3892,d1,1,drone+bluetooth,d1_3892,val,3892.0,0,2.987784e-05
+d1_3893,d1,1,drone+wifi+bluetooth,d1_3893,val,3893.0,0,6.626449e-12
+d1_3894,d1,1,drone+wifi+bluetooth,d1_3894,val,3894.0,0,2.4845217e-06
+d1_3895,d1,1,drone+bluetooth,d1_3895,val,3895.0,0,3.7405228e-11
+d1_3896,d1,1,drone+bluetooth,d1_3896,val,3896.0,0,4.5483065e-07
+d1_3897,d1,1,drone+wifi+bluetooth,d1_3897,val,3897.0,0,5.691671e-05
+d1_3898,d1,1,drone+bluetooth,d1_3898,val,3898.0,0,3.5710401e-09
+d1_3899,d1,1,drone+bluetooth,d1_3899,val,3899.0,0,8.2433794e-13
+d1_3900,d1,1,drone+bluetooth,d1_3900,val,3900.0,0,7.256447e-10
+d1_3901,d1,1,drone+bluetooth,d1_3901,val,3901.0,0,0.0008208061
+d1_3902,d1,1,drone+bluetooth,d1_3902,val,3902.0,0,1.8107504e-06
+d1_3903,d1,1,drone+bluetooth,d1_3903,val,3903.0,0,5.239039e-10
+d1_3905,d1,1,drone+bluetooth,d1_3905,val,3905.0,0,3.195097e-11
+d1_3906,d1,1,drone+bluetooth,d1_3906,val,3906.0,0,1.0167079e-10
+d1_3907,d1,1,drone+bluetooth,d1_3907,val,3907.0,0,2.6943378e-10
+d1_3908,d1,1,drone+bluetooth,d1_3908,val,3908.0,0,9.6829704e-11
+d1_3909,d1,1,drone+bluetooth,d1_3909,val,3909.0,0,6.524248e-09
+d1_3910,d1,1,drone+bluetooth,d1_3910,val,3910.0,0,0.0010128998
+d1_3911,d1,1,drone+wifi+bluetooth,d1_3911,val,3911.0,0,1.820572e-09
+d1_3912,d1,1,drone+bluetooth,d1_3912,val,3912.0,0,3.154356e-08
+d1_3913,d1,1,drone+wifi+bluetooth,d1_3913,val,3913.0,0,6.620069e-08
+d1_3914,d1,1,drone+bluetooth,d1_3914,val,3914.0,0,2.521342e-07
+d1_3915,d1,1,drone+bluetooth,d1_3915,val,3915.0,0,6.9327437e-09
+d1_3916,d1,1,drone+bluetooth,d1_3916,val,3916.0,0,3.3279852e-09
+d1_3917,d1,1,drone+bluetooth,d1_3917,val,3917.0,0,9.0619984e-08
+d1_3918,d1,1,drone+bluetooth,d1_3918,val,3918.0,0,2.8717204e-10
+d1_3919,d1,1,drone+bluetooth,d1_3919,val,3919.0,0,8.911727e-08
+d1_3920,d1,1,drone+bluetooth,d1_3920,val,3920.0,0,1.5932822e-10
+d1_3921,d1,1,drone+bluetooth,d1_3921,val,3921.0,0,3.1302413e-10
+d1_3922,d1,1,drone+bluetooth,d1_3922,val,3922.0,0,1.3572803e-05
+d1_3923,d1,1,drone+bluetooth,d1_3923,val,3923.0,0,1.2274965e-12
+d1_3924,d1,1,drone+bluetooth,d1_3924,val,3924.0,0,2.4237433e-11
+d1_3925,d1,1,drone+bluetooth,d1_3925,val,3925.0,0,7.444138e-08
+d1_3926,d1,1,drone+wifi+bluetooth,d1_3926,val,3926.0,0,1.2775075e-08
+d1_3927,d1,1,drone+bluetooth,d1_3927,val,3927.0,0,1.8124642e-06
+d1_3928,d1,1,drone+bluetooth,d1_3928,val,3928.0,0,9.741967e-06
+d1_3929,d1,1,drone+wifi+bluetooth,d1_3929,val,3929.0,0,1.8736974e-09
+d1_3930,d1,1,drone+bluetooth,d1_3930,val,3930.0,0,4.3550255e-08
+d1_3931,d1,1,drone+bluetooth,d1_3931,val,3931.0,0,0.00018042892
+d1_3932,d1,1,drone+bluetooth,d1_3932,val,3932.0,0,3.6862758e-08
+d1_3933,d1,1,drone+bluetooth,d1_3933,val,3933.0,0,1.7059532e-12
+d1_3934,d1,1,drone+bluetooth,d1_3934,val,3934.0,0,2.5609608e-05
+d1_3935,d1,1,drone+bluetooth,d1_3935,val,3935.0,0,3.7239135e-12
+d1_3936,d1,1,drone+bluetooth,d1_3936,val,3936.0,0,2.6859522e-11
+d1_3937,d1,1,drone+wifi+bluetooth,d1_3937,val,3937.0,0,1.2944685e-05
+d1_3938,d1,1,drone+bluetooth,d1_3938,val,3938.0,0,7.431668e-12
+d1_3939,d1,1,drone+bluetooth,d1_3939,val,3939.0,0,7.5043545e-07
+d1_3940,d1,1,drone+wifi+bluetooth,d1_3940,val,3940.0,0,2.8031981e-09
+d1_3941,d1,1,drone+bluetooth,d1_3941,val,3941.0,0,4.298616e-09
+d1_3942,d1,1,drone+bluetooth,d1_3942,val,3942.0,0,0.00012937312
+d1_3943,d1,1,drone+bluetooth,d1_3943,val,3943.0,0,1.8371246e-12
+d1_3944,d1,1,drone+bluetooth,d1_3944,val,3944.0,0,4.1377865e-10
+d1_3945,d1,1,drone+bluetooth,d1_3945,val,3945.0,0,4.0595136e-09
+d1_3946,d1,1,drone+bluetooth,d1_3946,val,3946.0,0,4.0589774e-05
+d1_3947,d1,1,drone+bluetooth,d1_3947,val,3947.0,0,0.00019078769
+d1_3948,d1,1,drone+bluetooth,d1_3948,val,3948.0,0,4.1060755e-08
+d1_3949,d1,1,drone+bluetooth,d1_3949,val,3949.0,0,2.5446206e-10
+d1_3950,d1,1,drone+bluetooth,d1_3950,val,3950.0,0,9.5955436e-08
+d1_3951,d1,1,drone+wifi+bluetooth,d1_3951,val,3951.0,0,1.1775052e-09
+d1_3952,d1,1,drone+bluetooth,d1_3952,val,3952.0,0,1.926122e-10
+d1_3953,d1,1,drone+bluetooth,d1_3953,val,3953.0,0,8.428819e-06
+d1_3954,d1,1,drone+bluetooth,d1_3954,val,3954.0,0,9.318585e-13
+d1_3955,d1,1,drone+bluetooth,d1_3955,val,3955.0,0,2.6344432e-07
+d1_3956,d1,1,drone+bluetooth,d1_3956,val,3956.0,0,3.719837e-09
+d1_3957,d1,1,drone+bluetooth,d1_3957,val,3957.0,0,4.061661e-08
+d1_3958,d1,1,drone+bluetooth,d1_3958,val,3958.0,0,1.6977175e-09
+d1_3959,d1,1,drone+bluetooth,d1_3959,val,3959.0,0,1.2060441e-07
+d1_3960,d1,1,drone+bluetooth,d1_3960,val,3960.0,0,9.606361e-13
+d1_3961,d1,1,drone+wifi+bluetooth,d1_3961,val,3961.0,0,6.839967e-15
+d1_3962,d1,1,drone+bluetooth,d1_3962,val,3962.0,0,4.623966e-06
+d1_3963,d1,1,drone+bluetooth,d1_3963,val,3963.0,0,1.0615882e-09
+d1_3964,d1,1,drone+bluetooth,d1_3964,val,3964.0,0,1.7093584e-14
+d1_3965,d1,1,drone+wifi+bluetooth,d1_3965,val,3965.0,0,1.6254777e-11
+d1_3966,d1,1,drone+wifi,d1_3966,val,3966.0,0,3.74053e-11
+d1_3967,d1,1,drone+wifi+bluetooth,d1_3967,val,3967.0,0,3.5848274e-08
+d1_3968,d1,1,drone,d1_3968,val,3968.0,0,0.0053041736
+d1_3969,d1,1,drone+wifi+bluetooth,d1_3969,val,3969.0,0,7.9160484e-10
+d1_3970,d1,1,drone+bluetooth,d1_3970,val,3970.0,0,1.2195876e-08
+d1_3971,d1,1,drone+bluetooth,d1_3971,val,3971.0,0,5.4145244e-11
+d1_3972,d1,1,drone+bluetooth,d1_3972,val,3972.0,0,2.4999563e-11
+d1_3973,d1,1,drone+bluetooth,d1_3973,val,3973.0,0,8.9794905e-10
+d1_3974,d1,1,drone+wifi+bluetooth,d1_3974,val,3974.0,0,4.9914206e-09
+d1_3975,d1,1,drone+bluetooth,d1_3975,val,3975.0,0,5.0077097e-06
+d1_3976,d1,1,drone+bluetooth,d1_3976,val,3976.0,0,1.2768527e-11
+d1_3977,d1,1,drone+bluetooth,d1_3977,val,3977.0,0,6.357522e-10
+d1_3978,d1,1,drone+bluetooth,d1_3978,val,3978.0,0,2.889887e-07
+d1_3979,d1,1,drone+bluetooth,d1_3979,val,3979.0,0,1.3597498e-05
+d1_3980,d1,1,drone+bluetooth,d1_3980,val,3980.0,0,0.000479144
+d1_3981,d1,1,drone+bluetooth,d1_3981,val,3981.0,0,2.9219713e-14
+d1_3982,d1,1,drone+bluetooth,d1_3982,val,3982.0,0,0.0002614143
+d1_3983,d1,1,drone+bluetooth,d1_3983,val,3983.0,0,0.00082449004
+d1_3984,d1,1,drone+bluetooth,d1_3984,val,3984.0,0,3.032279e-05
+d1_3985,d1,1,drone+bluetooth,d1_3985,val,3985.0,0,1.5901559e-09
+d1_3986,d1,1,drone+bluetooth,d1_3986,val,3986.0,0,7.0184917e-13
+d1_3987,d1,1,drone+bluetooth,d1_3987,val,3987.0,0,2.6224538e-13
+d1_3988,d1,1,drone+bluetooth,d1_3988,val,3988.0,0,3.5989464e-12
+d1_3989,d1,1,drone+bluetooth,d1_3989,val,3989.0,0,1.4150059e-15
+d1_3990,d1,1,drone+wifi+bluetooth,d1_3990,val,3990.0,0,9.57526e-10
+d1_3991,d1,1,drone,d1_3991,val,3991.0,0,0.0045224493
+d1_3992,d1,1,drone+bluetooth,d1_3992,val,3992.0,0,4.0461246e-13
+d1_3993,d1,1,drone+wifi+bluetooth,d1_3993,val,3993.0,0,3.4484212e-12
+d1_3994,d1,1,drone+bluetooth,d1_3994,val,3994.0,0,1.9078584e-14
+d1_3995,d1,1,drone+bluetooth,d1_3995,val,3995.0,0,1.6119523e-14
+d1_3996,d1,1,drone+bluetooth,d1_3996,val,3996.0,0,1.1545761e-09
+d1_3997,d1,1,drone+bluetooth,d1_3997,val,3997.0,0,4.1273466e-08
+d1_3998,d1,1,drone+bluetooth,d1_3998,val,3998.0,0,1.8053232e-05
+d1_3999,d1,1,drone+bluetooth,d1_3999,val,3999.0,0,2.164534e-08
+d1_4000,d1,1,drone+bluetooth,d1_4000,val,4000.0,0,1.1873071e-08
+d1_4001,d1,1,drone+wifi+bluetooth,d1_4001,val,4001.0,0,6.5937284e-13
+d1_4641,d1,1,drone+bluetooth,d1_4641,val,4641.0,0,6.2963296e-13
+d1_4642,d1,1,drone+bluetooth,d1_4642,val,4642.0,0,1.2287916e-16
+d1_4643,d1,1,drone+wifi+bluetooth,d1_4643,val,4643.0,0,2.2170105e-19
+d1_4644,d1,1,drone+bluetooth,d1_4644,val,4644.0,0,2.2698716e-11
+d1_4645,d1,1,drone+bluetooth,d1_4645,val,4645.0,0,2.3688586e-14
+d1_4646,d1,1,drone+bluetooth,d1_4646,val,4646.0,0,2.1625372e-15
+d1_4647,d1,1,drone+bluetooth,d1_4647,val,4647.0,0,3.2622928e-15
+d1_4648,d1,1,drone+bluetooth,d1_4648,val,4648.0,0,5.7564905e-15
+d1_4649,d1,1,drone+wifi+bluetooth,d1_4649,val,4649.0,0,6.766294e-14
+d1_4650,d1,1,drone+bluetooth,d1_4650,val,4650.0,0,1.7177457e-13
+d1_4651,d1,1,drone+bluetooth,d1_4651,val,4651.0,0,3.7635147e-12
+d1_4652,d1,1,drone+wifi+bluetooth,d1_4652,val,4652.0,0,2.256682e-16
+d1_4653,d1,1,drone+bluetooth,d1_4653,val,4653.0,0,2.4719137e-12
+d1_4654,d1,1,drone+bluetooth,d1_4654,val,4654.0,0,4.9397156e-14
+d1_4655,d1,1,drone+bluetooth,d1_4655,val,4655.0,0,6.075227e-13
+d1_4656,d1,1,drone+bluetooth,d1_4656,val,4656.0,0,4.6105994e-16
+d1_4657,d1,1,drone+wifi+bluetooth,d1_4657,val,4657.0,0,1.2619035e-13
+d1_4658,d1,1,drone+bluetooth,d1_4658,val,4658.0,0,4.1622453e-10
+d1_4659,d1,1,drone+bluetooth,d1_4659,val,4659.0,0,2.1008882e-13
+d1_4660,d1,1,drone+bluetooth,d1_4660,val,4660.0,0,5.5419426e-15
+d1_4661,d1,1,drone+bluetooth,d1_4661,val,4661.0,0,4.8696415e-13
+d1_4662,d1,1,drone+bluetooth,d1_4662,val,4662.0,0,3.068618e-15
+d1_4663,d1,1,drone+bluetooth,d1_4663,val,4663.0,0,4.037744e-17
+d1_4664,d1,1,drone+bluetooth,d1_4664,val,4664.0,0,1.8849993e-13
+d1_4665,d1,1,drone,d1_4665,val,4665.0,0,7.3325124e-13
+d1_4666,d1,1,drone+bluetooth,d1_4666,val,4666.0,0,2.5857452e-12
+d1_4667,d1,1,drone+bluetooth,d1_4667,val,4667.0,0,1.4124563e-13
+d1_4668,d1,1,drone+bluetooth,d1_4668,val,4668.0,0,2.2696291e-11
+d1_4669,d1,1,drone+bluetooth,d1_4669,val,4669.0,0,1.138012e-17
+d1_4670,d1,1,drone+bluetooth,d1_4670,val,4670.0,0,1.9023488e-15
+d1_4671,d1,1,drone+bluetooth,d1_4671,val,4671.0,0,2.7424038e-15
+d1_4672,d1,1,drone+bluetooth,d1_4672,val,4672.0,0,9.4017e-15
+d1_4673,d1,1,drone+bluetooth,d1_4673,val,4673.0,0,1.5919674e-13
+d1_4674,d1,1,drone+bluetooth,d1_4674,val,4674.0,0,1.2006085e-12
+d1_4675,d1,1,drone+bluetooth,d1_4675,val,4675.0,0,1.52493e-13
+d1_4676,d1,1,drone+bluetooth,d1_4676,val,4676.0,0,3.8865802e-13
+d1_4677,d1,1,drone+bluetooth,d1_4677,val,4677.0,0,5.704929e-20
+d1_4678,d1,1,drone+bluetooth,d1_4678,val,4678.0,0,5.46579e-16
+d1_4679,d1,1,drone+bluetooth,d1_4679,val,4679.0,0,4.2705e-11
+d1_4680,d1,1,drone+bluetooth,d1_4680,val,4680.0,0,1.5647279e-15
+d1_4681,d1,1,drone+bluetooth,d1_4681,val,4681.0,0,2.1338459e-17
+d1_4682,d1,1,drone+bluetooth,d1_4682,val,4682.0,0,3.3068783e-08
+d1_4683,d1,1,drone+bluetooth,d1_4683,val,4683.0,0,6.09372e-11
+d1_4684,d1,1,drone+bluetooth,d1_4684,val,4684.0,0,3.1603565e-14
+d1_4685,d1,1,drone+bluetooth,d1_4685,val,4685.0,0,1.218759e-13
+d1_4686,d1,1,drone+bluetooth,d1_4686,val,4686.0,0,1.8778202e-15
+d1_4687,d1,1,drone+bluetooth,d1_4687,val,4687.0,0,2.8991284e-17
+d1_4688,d1,1,drone+bluetooth,d1_4688,val,4688.0,0,1.5260708e-09
+d1_4689,d1,1,drone+bluetooth,d1_4689,val,4689.0,0,2.2728574e-14
+d1_4690,d1,1,drone+bluetooth,d1_4690,val,4690.0,0,7.8370296e-13
+d1_4691,d1,1,drone+bluetooth,d1_4691,val,4691.0,0,1.0073088e-15
+d1_4692,d1,1,drone+bluetooth,d1_4692,val,4692.0,0,3.210191e-11
+d1_4693,d1,1,drone+bluetooth,d1_4693,val,4693.0,0,9.901409e-11
+d1_4694,d1,1,drone+bluetooth,d1_4694,val,4694.0,0,1.6350727e-16
+d1_4695,d1,1,drone+bluetooth,d1_4695,val,4695.0,0,2.0427742e-13
+d1_4696,d1,1,drone+bluetooth,d1_4696,val,4696.0,0,9.14889e-19
+d1_4697,d1,1,drone+bluetooth,d1_4697,val,4697.0,0,1.0276123e-13
+d1_4698,d1,1,drone+bluetooth,d1_4698,val,4698.0,0,4.93024e-09
+d1_4699,d1,1,drone+bluetooth,d1_4699,val,4699.0,0,8.341262e-10
+d1_4700,d1,1,drone+bluetooth,d1_4700,val,4700.0,0,6.2612845e-14
+d1_4701,d1,1,drone+bluetooth,d1_4701,val,4701.0,0,9.2117035e-14
+d1_4702,d1,1,drone+bluetooth,d1_4702,val,4702.0,0,8.407637e-12
+d1_4703,d1,1,drone+bluetooth,d1_4703,val,4703.0,0,1.372459e-06
+d1_4704,d1,1,drone+bluetooth,d1_4704,val,4704.0,0,1.744225e-08
+d1_4705,d1,1,drone+bluetooth,d1_4705,val,4705.0,0,5.289368e-07
+d1_4706,d1,1,drone+bluetooth,d1_4706,val,4706.0,0,2.82038e-05
+d1_4707,d1,1,drone+bluetooth,d1_4707,val,4707.0,0,0.0008766802
+d1_4708,d1,1,drone+wifi+bluetooth,d1_4708,val,4708.0,0,3.7613492e-11
+d1_4709,d1,1,drone+bluetooth,d1_4709,val,4709.0,0,7.629883e-07
+d1_4710,d1,1,drone+bluetooth,d1_4710,val,4710.0,0,2.2247752e-07
+d1_4711,d1,1,drone+bluetooth,d1_4711,val,4711.0,0,2.9565357e-16
+d1_4712,d1,1,drone+bluetooth,d1_4712,val,4712.0,0,5.997129e-11
+d1_4713,d1,1,drone+bluetooth,d1_4713,val,4713.0,0,3.510282e-13
+d1_4714,d1,1,drone+bluetooth,d1_4714,val,4714.0,0,2.4537945e-09
+d1_4715,d1,1,drone+wifi+bluetooth,d1_4715,val,4715.0,0,4.6549453e-10
+d1_4716,d1,1,drone+bluetooth,d1_4716,val,4716.0,0,3.182563e-10
+d1_4717,d1,1,drone+bluetooth,d1_4717,val,4717.0,0,3.3263507e-11
+d1_4718,d1,1,drone+bluetooth,d1_4718,val,4718.0,0,6.491275e-18
+d1_4719,d1,1,drone,d1_4719,val,4719.0,0,1.6058649e-06
+d1_4720,d1,1,drone+bluetooth,d1_4720,val,4720.0,0,6.49327e-14
+d1_4721,d1,1,drone+bluetooth,d1_4721,val,4721.0,0,9.128832e-14
+d1_4722,d1,1,drone+bluetooth,d1_4722,val,4722.0,0,8.033981e-13
+d1_4723,d1,1,drone+bluetooth,d1_4723,val,4723.0,0,3.2970305e-18
+d1_4724,d1,1,drone+bluetooth,d1_4724,val,4724.0,0,5.619234e-13
+d1_4725,d1,1,drone+bluetooth,d1_4725,val,4725.0,0,1.5313475e-14
+d1_4726,d1,1,drone+bluetooth,d1_4726,val,4726.0,0,3.540068e-13
+d1_4727,d1,1,drone+bluetooth,d1_4727,val,4727.0,0,1.7706511e-13
+d1_4728,d1,1,drone+bluetooth,d1_4728,val,4728.0,0,3.571271e-17
+d1_4729,d1,1,drone+bluetooth,d1_4729,val,4729.0,0,1.2470299e-14
+d1_4730,d1,1,drone+bluetooth,d1_4730,val,4730.0,0,9.4138985e-12
+d1_4731,d1,1,drone+bluetooth,d1_4731,val,4731.0,0,1.9251475e-15
+d1_4732,d1,1,drone+bluetooth,d1_4732,val,4732.0,0,1.6000369e-10
+d1_4733,d1,1,drone+bluetooth,d1_4733,val,4733.0,0,3.513689e-18
+d1_4734,d1,1,drone+bluetooth,d1_4734,val,4734.0,0,9.576802e-12
+d1_4735,d1,1,drone+bluetooth,d1_4735,val,4735.0,0,8.21125e-11
+d1_4736,d1,1,drone+bluetooth,d1_4736,val,4736.0,0,4.4699936e-15
+d1_4737,d1,1,drone+bluetooth,d1_4737,val,4737.0,0,7.973696e-13
+d1_4738,d1,1,drone+bluetooth,d1_4738,val,4738.0,0,2.2463704e-13
+d1_4739,d1,1,drone+bluetooth,d1_4739,val,4739.0,0,3.4322922e-12
+d1_4740,d1,1,drone+bluetooth,d1_4740,val,4740.0,0,1.4032292e-14
+d1_4741,d1,1,drone+bluetooth,d1_4741,val,4741.0,0,1.8449937e-16
+d1_4742,d1,1,drone+bluetooth,d1_4742,val,4742.0,0,7.786539e-12
+d1_4743,d1,1,drone+bluetooth,d1_4743,val,4743.0,0,1.0377982e-12
+d1_4744,d1,1,drone+bluetooth,d1_4744,val,4744.0,0,1.0685986e-17
+d1_4745,d1,1,drone+bluetooth,d1_4745,val,4745.0,0,2.4260662e-14
+d1_4746,d1,1,drone+bluetooth,d1_4746,val,4746.0,0,3.2327961e-15
+d1_4747,d1,1,drone+bluetooth,d1_4747,val,4747.0,0,1.1075453e-15
+d1_4748,d1,1,drone+bluetooth,d1_4748,val,4748.0,0,1.0334446e-16
+d1_4749,d1,1,drone+bluetooth,d1_4749,val,4749.0,0,3.162936e-15
+d1_4750,d1,1,drone,d1_4750,val,4750.0,0,1.3442517e-11
+d1_4751,d1,1,drone+bluetooth,d1_4751,val,4751.0,0,2.1810266e-13
+d1_4752,d1,1,drone+bluetooth,d1_4752,val,4752.0,0,1.6447003e-12
+d1_4753,d1,1,drone+bluetooth,d1_4753,val,4753.0,0,1.6715401e-13
+d1_4754,d1,1,drone+bluetooth,d1_4754,val,4754.0,0,4.3949053e-11
+d1_4755,d1,1,drone+bluetooth,d1_4755,val,4755.0,0,5.9036313e-12
+d1_4756,d1,1,drone+bluetooth,d1_4756,val,4756.0,0,5.0152867e-17
+d1_4757,d1,1,drone+bluetooth,d1_4757,val,4757.0,0,4.5023914e-14
+d1_4758,d1,1,drone+bluetooth,d1_4758,val,4758.0,0,1.614006e-12
+d1_4759,d1,1,drone+bluetooth,d1_4759,val,4759.0,0,8.6174813e-16
+d1_4760,d1,1,drone+bluetooth,d1_4760,val,4760.0,0,2.9314232e-17
+d1_4761,d1,1,drone+bluetooth,d1_4761,val,4761.0,0,4.4849135e-11
+d1_4762,d1,1,drone+bluetooth,d1_4762,val,4762.0,0,1.0777699e-15
+d1_4763,d1,1,drone+bluetooth,d1_4763,val,4763.0,0,6.482053e-08
+d1_4764,d1,1,drone+bluetooth,d1_4764,val,4764.0,0,1.3614288e-11
+d1_4765,d1,1,drone+bluetooth,d1_4765,val,4765.0,0,3.538824e-14
+d1_4766,d1,1,drone+bluetooth,d1_4766,val,4766.0,0,1.086697e-12
+d1_4767,d1,1,drone+bluetooth,d1_4767,val,4767.0,0,6.972147e-11
+d1_4768,d1,1,drone+bluetooth,d1_4768,val,4768.0,0,1.5782785e-12
+d1_4769,d1,1,drone+bluetooth,d1_4769,val,4769.0,0,2.0106988e-08
+d1_4770,d1,1,drone+bluetooth,d1_4770,val,4770.0,0,2.1255057e-14
+d1_4771,d1,1,drone+bluetooth,d1_4771,val,4771.0,0,1.8741649e-21
+d1_4772,d1,1,drone+bluetooth,d1_4772,val,4772.0,0,3.7209363e-13
+d1_4774,d1,1,drone+bluetooth,d1_4774,val,4774.0,0,2.1652213e-10
+d1_4775,d1,1,drone+bluetooth,d1_4775,val,4775.0,0,4.770774e-13
+d1_4776,d1,1,drone+bluetooth,d1_4776,val,4776.0,0,9.625546e-13
+d1_4777,d1,1,drone+bluetooth,d1_4777,val,4777.0,0,3.1801328e-12
+d1_4778,d1,1,drone+bluetooth,d1_4778,val,4778.0,0,8.582405e-10
+d1_4779,d1,1,drone+bluetooth,d1_4779,val,4779.0,0,6.4000983e-12
+d1_4780,d1,1,drone+bluetooth,d1_4780,val,4780.0,0,6.1771326e-15
+d1_4781,d1,1,drone+bluetooth,d1_4781,val,4781.0,0,8.920347e-16
+d1_4782,d1,1,drone+bluetooth,d1_4782,val,4782.0,0,1.4353041e-17
+d1_4783,d1,1,drone+bluetooth,d1_4783,val,4783.0,0,2.581353e-17
+d1_4784,d1,1,drone+bluetooth,d1_4784,val,4784.0,0,9.932523e-15
+d1_4785,d1,1,drone+bluetooth,d1_4785,val,4785.0,0,2.9092117e-12
+d1_4786,d1,1,drone+bluetooth,d1_4786,val,4786.0,0,9.6626056e-14
+d1_4787,d1,1,drone+bluetooth,d1_4787,val,4787.0,0,2.8547165e-16
+d1_4788,d1,1,drone+bluetooth,d1_4788,val,4788.0,0,6.396226e-17
+d1_4789,d1,1,drone+bluetooth,d1_4789,val,4789.0,0,2.2215019e-15
+d1_4790,d1,1,drone+bluetooth,d1_4790,val,4790.0,0,2.9662893e-13
+d1_4791,d1,1,drone+bluetooth,d1_4791,val,4791.0,0,3.9694664e-11
+d1_4792,d1,1,drone+bluetooth,d1_4792,val,4792.0,0,8.231656e-21
+d1_4793,d1,1,drone+bluetooth,d1_4793,val,4793.0,0,2.5530539e-15
+d1_4794,d1,1,drone+bluetooth,d1_4794,val,4794.0,0,7.6268134e-14
+d1_4795,d1,1,drone+bluetooth,d1_4795,val,4795.0,0,8.091784e-18
+d1_4796,d1,1,drone+bluetooth,d1_4796,val,4796.0,0,2.983853e-16
+d1_4797,d1,1,drone+bluetooth,d1_4797,val,4797.0,0,2.9522744e-13
+mix2_val_0,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.999961
+mix2_val_1,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.9999943
+mix2_val_2,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.9998677
+mix2_val_3,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.9999982
+mix2_val_4,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.9999944
+mix2_val_5,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.9999988
+mix2_val_6,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.9999932
+mix2_val_7,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.999997
+mix2_val_8,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.9998754
+mix2_val_9,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.9999753
+mix2_val_10,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.9999993
+mix2_val_11,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.99998844
+mix2_val_12,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.9998938
+mix2_val_13,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.99973875
+mix2_val_14,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.9999974
+mix2_val_15,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.999987
+mix2_val_16,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.99989724
+mix2_val_17,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.99997115
+mix2_val_18,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.99999523
+mix2_val_19,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.99974006
+mix2_val_20,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.9983827
+mix2_val_21,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.99998856
+mix2_val_22,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.9999975
+mix2_val_23,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.9999993
+mix2_val_24,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.9999937
+mix2_val_25,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.9994584
+mix2_val_26,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.99999857
+mix2_val_27,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.9999616
+mix2_val_28,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.9999312
+mix2_val_29,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.9999901
+mix2_val_30,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.9999832
+mix2_val_31,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.99989307
+mix2_val_32,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.99999845
+mix2_val_33,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.999984
+mix2_val_34,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.9999356
+mix2_val_35,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.9999888
+mix2_val_36,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.9999815
+mix2_val_37,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.99998796
+mix2_val_38,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.99998367
+mix2_val_39,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.9999993
+mix2_val_40,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.99998975
+mix2_val_41,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.9999727
+mix2_val_42,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.99997294
+mix2_val_43,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.99998665
+mix2_val_44,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.9999987
+mix2_val_45,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.99997485
+mix2_val_46,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.9999974
+mix2_val_47,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.99998164
+mix2_val_48,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.9970151
+mix2_val_49,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.99999785
+mix2_val_50,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.9999069
+mix2_val_51,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.9999968
+mix2_val_52,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.99999964
+mix2_val_53,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.9999913
+mix2_val_54,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.9999994
+mix2_val_55,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.9999894
+mix2_val_56,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.9999963
+mix2_val_57,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.9999995
+mix2_val_58,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.9999796
+mix2_val_59,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.99999154
+mix2_val_60,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.9998838
+mix2_val_61,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.9958835
+mix2_val_62,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.9999925
+mix2_val_63,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.99999976
+mix2_val_64,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.9999833
+mix2_val_65,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.9999918
+mix2_val_66,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.9999864
+mix2_val_67,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.9999703
+mix2_val_68,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.9957183
+mix2_val_69,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.99996865
+mix2_val_70,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.999964
+mix2_val_71,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.99993265
+mix2_val_72,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.9999988
+mix2_val_73,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.99996006
+mix2_val_74,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.99999654
+mix2_val_75,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.9999846
+mix2_val_76,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.99999905
+mix2_val_77,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.99997556
+mix2_val_78,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.99995327
+mix2_val_79,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.9999933
+mix2_val_80,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.9997888
+mix2_val_81,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.9999714
+mix2_val_82,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.9999677
+mix2_val_83,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.99993134
+mix2_val_84,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.9999914
+mix2_val_85,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.99989486
+mix2_val_86,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.99999964
+mix2_val_87,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.99999976
+mix2_val_88,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.99995863
+mix2_val_89,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.9995783
+mix2_val_90,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.99999225
+mix2_val_91,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.9999502
+mix2_val_92,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.99999464
+mix2_val_93,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.9999629
+mix2_val_94,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.9998692
+mix2_val_95,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.9999819
+mix2_val_96,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.99998474
+mix2_val_97,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.99995685
+mix2_val_98,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.99999344
+mix2_val_99,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.9999995
+mix2_val_100,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.99998415
+mix2_val_101,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.9999951
+mix2_val_102,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.9997811
+mix2_val_103,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.9999453
+mix2_val_104,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.99988365
+mix2_val_105,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.99984145
+mix2_val_106,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.99999976
+mix2_val_107,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.9999999
+mix2_val_108,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.99999726
+mix2_val_109,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.99986446
+mix2_val_110,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.99999964
+mix2_val_111,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.99999976
+mix2_val_112,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.9999995
+mix2_val_113,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.99995196
+mix2_val_114,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.99998736
+mix2_val_115,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.9999176
+mix2_val_116,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.9999987
+mix2_val_117,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.9999988
+mix2_val_118,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.99981815
+mix2_val_119,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.99994385
+mix2_val_120,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.9999801
+mix2_val_121,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.9999993
+mix2_val_122,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.9999821
+mix2_val_123,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.99994636
+mix2_val_124,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.9999976
+mix2_val_125,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.9998919
+mix2_val_126,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.999998
+mix2_val_127,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.9999869
+mix2_val_128,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.9999825
+mix2_val_129,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.9993703
+mix2_val_130,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.9999993
+mix2_val_131,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.9991804
+mix2_val_132,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.9999025
+mix2_val_133,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.9999995
+mix2_val_134,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.99997663
+mix2_val_135,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.9997389
+mix2_val_136,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.99999976
+mix2_val_137,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.9999994
+mix2_val_138,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.99999976
+mix2_val_139,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.99999905
+mix2_val_140,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.9999958
+mix2_val_141,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.9999187
+mix2_val_142,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.9998728
+mix2_val_143,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.99996877
+mix2_val_144,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.99999905
+mix2_val_145,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.99999917
+mix2_val_146,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.9999447
+mix2_val_147,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.9999857
+mix2_val_148,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.99997604
+mix2_val_149,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.99996126
+mix2_val_150,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.9999994
+mix2_val_151,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.9999919
+mix2_val_152,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.99995244
+mix2_val_153,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.9999782
+mix2_val_154,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.9999789
+mix2_val_155,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.9999838
+mix2_val_156,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.9997944
+mix2_val_157,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.999997
+mix2_val_158,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.99999964
+mix2_val_159,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.9999865
+mix2_val_160,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.9999553
+mix2_val_161,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.99998856
+mix2_val_162,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.99999774
+mix2_val_163,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.99999905
+mix2_val_164,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.9999602
+mix2_val_165,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.99992263
+mix2_val_166,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.9999993
+mix2_val_167,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.99997115
+mix2_val_168,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.99999857
+mix2_val_169,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.9999869
+mix2_val_170,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.99999964
+mix2_val_171,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.9999968
+mix2_val_172,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.99995315
+mix2_val_173,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.99994004
+mix2_val_174,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.99992204
+mix2_val_175,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.99997926
+mix2_val_176,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.9999832
+mix2_val_177,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.9999993
+mix2_val_178,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.999998
+mix2_val_179,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.99999964
+mix2_val_180,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.99999106
+mix2_val_181,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.99997056
+mix2_val_182,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.999977
+mix2_val_183,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.9999869
+mix2_val_184,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.99986994
+mix2_val_185,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.9999317
+mix2_val_186,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.999977
+mix2_val_187,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.99999785
+mix2_val_188,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.9999999
+mix2_val_189,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.99998415
+mix2_val_190,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.99999285
+mix2_val_191,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.9999976
+mix2_val_192,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.99999964
+mix2_val_193,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.9999975
+mix2_val_194,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.9999399
+mix2_val_195,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.999982
+mix2_val_196,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.9999956
+mix2_val_197,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.9999982
+mix2_val_198,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.99998724
+mix2_val_199,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.9999738
+mix2_val_200,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.99999917
+mix2_val_201,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.99999976
+mix2_val_202,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.9999628
+mix2_val_203,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.99998796
+mix2_val_204,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.99995244
+mix2_val_205,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.99999547
+mix2_val_206,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.9999851
+mix2_val_207,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.9999871
+mix2_val_208,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.99999845
+mix2_val_209,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.99996006
+mix2_val_210,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.99990296
+mix2_val_211,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.9999993
+mix2_val_212,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.99989223
+mix2_val_213,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.99999785
+mix2_val_214,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.9999846
+mix2_val_215,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.9999962
+mix2_val_216,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.99999833
+mix2_val_217,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.99998105
+mix2_val_218,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.99984
+mix2_val_219,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.9999778
+mix2_val_220,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.9999994
+mix2_val_221,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.99999976
+mix2_val_222,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.99994147
+mix2_val_223,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.9999758
+mix2_val_224,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.9999896
+mix2_val_225,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.9999908
+mix2_val_226,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.99994445
+mix2_val_227,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.9999982
+mix2_val_228,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.99999297
+mix2_val_229,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.999998
+mix2_val_230,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.99999225
+mix2_val_231,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.9999149
+mix2_val_232,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.9999957
+mix2_val_233,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.9999833
+mix2_val_234,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.9999918
+mix2_val_235,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.9999677
+mix2_val_236,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.99999976
+mix2_val_237,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.99999
+mix2_val_238,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.99998915
+mix2_val_239,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.9999981
+mix2_val_240,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.99999964
+mix2_val_241,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.9997925
+mix2_val_242,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.99999905
+mix2_val_243,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.99997485
+mix2_val_244,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.99999726
+mix2_val_245,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.9999969
+mix2_val_246,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.99992204
+mix2_val_247,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.9999813
+mix2_val_248,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.99999964
+mix2_val_249,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.99999964
+mix2_val_250,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.99994206
+mix2_val_251,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.99999464
+mix2_val_252,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.9998511
+mix2_val_253,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.9998851
+mix2_val_254,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.99997187
+mix2_val_255,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.99998474
+mix2_val_256,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.9999764
+mix2_val_257,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.9999995
+mix2_val_258,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.9999175
+mix2_val_259,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.9999919
+mix2_val_260,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.9998128
+mix2_val_261,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.99999404
+mix2_val_262,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.99999857
+mix2_val_263,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.9999995
+mix2_val_264,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.99999964
+mix2_val_265,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.99998903
+mix2_val_266,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.9999329
+mix2_val_267,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.9999771
+mix2_val_268,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.9999634
+mix2_val_269,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.9999689
+mix2_val_270,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.99999285
+mix2_val_271,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.99999905
+mix2_val_272,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.99999964
+mix2_val_273,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.99985313
+mix2_val_274,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.9999037
+mix2_val_275,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.99999845
+mix2_val_276,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.99999297
+mix2_val_277,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.99999356
+mix2_val_278,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.9999993
+mix2_val_279,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.99999857
+mix2_val_280,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.9999584
+mix2_val_281,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.9999845
+mix2_val_282,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.9999813
+mix2_val_283,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.99990356
+mix2_val_284,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.999879
+mix2_val_285,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.9999459
+mix2_val_286,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.99999094
+mix2_val_287,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.999869
+mix2_val_288,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.999974
+mix2_val_289,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.99998283
+mix2_val_290,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.9999999
+mix2_val_291,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.9999989
+mix2_val_292,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.9999684
+mix2_val_293,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.99997413
+mix2_val_294,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.99999845
+mix2_val_295,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.999433
+mix2_val_296,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.99999845
+mix2_val_297,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.9999994
+mix2_val_298,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.99994874
+mix2_val_299,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.99999535
+mix2_val_300,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.99999464
+mix2_val_301,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.9998223
+mix2_val_302,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.99999976
+mix2_val_303,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.9999639
+mix2_val_304,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.9999932
+mix2_val_305,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.99999917
+mix2_val_306,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.9999527
+mix2_val_307,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.99996006
+mix2_val_308,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.99999833
+mix2_val_309,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.99999535
+mix2_val_310,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.9998293
+mix2_val_311,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.99999547
+mix2_val_312,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.99995434
+mix2_val_313,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.99994576
+mix2_val_314,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.9999975
+mix2_val_315,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.9999995
+mix2_val_316,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.99999976
+mix2_val_317,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.99999917
+mix2_val_318,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.9999912
+mix2_val_319,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.9999989
+mix2_val_320,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.9999982
+mix2_val_321,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.99988985
+mix2_val_322,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.9999908
+mix2_val_323,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.9999883
+mix2_val_324,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.9989845
+mix2_val_325,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.9999356
+mix2_val_326,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.9999114
+mix2_val_327,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.99993193
+mix2_val_328,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.9999912
+mix2_val_329,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.99993956
+mix2_val_330,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.9999404
+mix2_val_331,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.9999238
+mix2_val_332,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.999987
+mix2_val_333,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.9999821
+mix2_val_334,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.9999008
+mix2_val_335,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.9999995
+mix2_val_336,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.99987173
+mix2_val_337,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.999931
+mix2_val_338,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.9999963
+mix2_val_339,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.9999703
+mix2_val_340,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.9999995
+mix2_val_341,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.9999819
+mix2_val_342,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.9999112
+mix2_val_343,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.9988695
+mix2_val_344,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.9999995
+mix2_val_345,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.9999976
+mix2_val_346,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.9998841
+mix2_val_347,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.9999838
+mix2_val_348,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.9999994
+mix2_val_349,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.99999166
+mix2_val_350,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.99824035
+mix2_val_351,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.9999945
+mix2_val_352,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.99999785
+mix2_val_353,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.9999763
+mix2_val_354,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.9999465
+mix2_val_355,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.9997973
+mix2_val_356,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.9999957
+mix2_val_357,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.9998741
+mix2_val_358,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.9999865
+mix2_val_359,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.99999464
+mix2_val_360,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.99940383
+mix2_val_361,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.9998554
+mix2_val_362,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.99999785
+mix2_val_363,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.99998295
+mix2_val_364,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.99998
+mix2_val_365,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.9999993
+mix2_val_366,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.99999905
+mix2_val_367,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.99879515
+mix2_val_368,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.99999213
+mix2_val_369,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.9998838
+mix2_val_370,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.9998399
+mix2_val_371,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.99999964
+mix2_val_372,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.99998283
+mix2_val_373,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.99999166
+mix2_val_374,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.99994063
+mix2_val_375,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.99999106
+mix2_val_376,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.999948
+mix2_val_377,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.9999957
+mix2_val_378,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.99999905
+mix2_val_379,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.9999993
+mix2_val_380,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.99999976
+mix2_val_381,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.99998665
+mix2_val_382,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.9999708
+mix2_val_383,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.99999285
+mix2_val_384,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.99999404
+mix2_val_385,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.99990284
+mix2_val_386,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.9997758
+mix2_val_387,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.99999535
+mix2_val_388,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.9998253
+mix2_val_389,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.99995995
+mix2_val_390,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.9999951
+mix2_val_391,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.9999434
+mix2_val_392,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.9999926
+mix2_val_393,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.9999566
+mix2_val_394,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.9999964
+mix2_val_395,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.99999523
+mix2_val_396,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.9999939
+mix2_val_397,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.99997926
+mix2_val_398,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.99998546
+mix2_val_399,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.9999982
+mix2_val_400,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.9999993
+mix2_val_401,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.9999976
+mix2_val_402,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.99999964
+mix2_val_403,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.9999975
+mix2_val_404,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.9999645
+mix2_val_405,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.99996305
+mix2_val_406,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.9999809
+mix2_val_407,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.99999404
+mix2_val_408,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.99999225
+mix2_val_409,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.9999896
+mix2_val_410,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.9999994
+mix2_val_411,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.999984
+mix2_val_412,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.99999654
+mix2_val_413,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.9991629
+mix2_val_414,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.999982
+mix2_val_415,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.99994314
+mix2_val_416,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.9999027
+mix2_val_417,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.9994837
+mix2_val_418,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.9999881
+mix2_val_419,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.999992
+mix2_val_420,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.99999285
+mix2_val_421,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.99995077
+mix2_val_422,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.99945647
+mix2_val_423,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.9998703
+mix2_val_424,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.99999905
+mix2_val_425,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.99999845
+mix2_val_426,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.99997556
+mix2_val_427,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.99995816
+mix2_val_428,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.9999933
+mix2_val_429,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.9999988
+mix2_val_430,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.99991727
+mix2_val_431,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.9999769
+mix2_val_432,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.99999964
+mix2_val_433,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.9999993
+mix2_val_434,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.9998342
+mix2_val_435,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.9999821
+mix2_val_436,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.99999976
+mix2_val_437,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.99999976
+mix2_val_438,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.99992263
+mix2_val_439,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.99999857
+mix2_val_440,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.99999905
+mix2_val_441,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.99999344
+mix2_val_442,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.999997
+mix2_val_443,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.99973553
+mix2_val_444,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.9999827
+mix2_val_445,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.99970764
+mix2_val_446,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.9999988
+mix2_val_447,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.99999225
+mix2_val_448,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.9999994
+mix2_val_449,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.9999598
+mix2_val_450,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.9999964
+mix2_val_451,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.99995923
+mix2_val_452,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.99280155
+mix2_val_453,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.9999995
+mix2_val_454,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.9999889
+mix2_val_455,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.9998894
+mix2_val_456,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.9999826
+mix2_val_457,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.99996614
+mix2_val_458,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.99999976
+mix2_val_459,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.99999964
+mix2_val_460,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.9999479
+mix2_val_461,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.9999877
+mix2_val_462,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.999998
+mix2_val_463,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.9999989
+mix2_val_464,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.99997413
+mix2_val_465,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.9999995
+mix2_val_466,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.9999659
+mix2_val_467,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.99999964
+mix2_val_468,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.99999094
+mix2_val_469,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.99988866
+mix2_val_470,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.99998224
+mix2_val_471,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.9999881
+mix2_val_472,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.9999889
+mix2_val_473,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.99999547
+mix2_val_474,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.9999652
+mix2_val_475,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.9999099
+mix2_val_476,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.9999571
+mix2_val_477,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.9999802
+mix2_val_478,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.999998
+mix2_val_479,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.99995077
+mix2_val_480,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.99997926
+mix2_val_481,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.99999976
+mix2_val_482,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.99999976
+mix2_val_483,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.99956435
+mix2_val_484,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.99999034
+mix2_val_485,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.9999889
+mix2_val_486,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.9999666
+mix2_val_487,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.99999964
+mix2_val_488,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.99996567
+mix2_val_489,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.99977964
+mix2_val_490,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.9999914
+mix2_val_491,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.99990034
+mix2_val_492,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.99986994
+mix2_val_493,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.99999964
+mix2_val_494,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.9999968
+mix2_val_495,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.9998136
+mix2_val_496,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.9999801
+mix2_val_497,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.9999721
+mix2_val_498,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.9999999
+mix2_val_499,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.999966
+mix2_val_500,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.9999602
+mix2_val_501,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.9999747
+mix2_val_502,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.99995005
+mix2_val_503,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.9999932
+mix2_val_504,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.99977905
+mix2_val_505,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.99988496
+mix2_val_506,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.99999964
+mix2_val_507,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.99999964
+mix2_val_508,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.99993205
+mix2_val_509,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.99993944
+mix2_val_510,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.9999821
+mix2_val_511,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.99999833
+mix2_val_512,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.9999566
+mix2_val_513,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.9998373
+mix2_val_514,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.9999988
+mix2_val_515,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.99999964
+mix2_val_516,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.9999975
+mix2_val_517,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.9999634
+mix2_val_518,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.99999857
+mix2_val_519,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.9998863
+mix2_val_520,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.9999716
+mix2_val_521,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.9999912
+mix2_val_522,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.9999844
+mix2_val_523,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.9999968
+mix2_val_524,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.99999833
+mix2_val_525,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.9999409
+mix2_val_526,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.9999949
+mix2_val_527,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.9999989
+mix2_val_528,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.99998486
+mix2_val_529,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.9999993
+mix2_val_530,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.99998343
+mix2_val_531,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.99980766
+mix2_val_532,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.9999924
+mix2_val_533,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.999984
+mix2_val_534,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.99999976
+mix2_val_535,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.9999945
+mix2_val_536,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.9999976
+mix2_val_537,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.9999825
+mix2_val_538,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.9999645
+mix2_val_539,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.99998224
+mix2_val_540,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.9999833
+mix2_val_541,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.9998745
+mix2_val_542,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.99999
+mix2_val_543,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.9998406
+mix2_val_544,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.9999895
+mix2_val_545,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.9999293
+mix2_val_546,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.9999869
+mix2_val_547,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.9999995
+mix2_val_548,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.99996233
+mix2_val_549,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.9999833
+mix2_val_550,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.9999981
+mix2_val_551,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.99999034
+mix2_val_552,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.99997663
+mix2_val_553,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.99998903
+mix2_val_554,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.9998677
+mix2_val_555,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.99985814
+mix2_val_556,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.9999981
+mix2_val_557,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.99999917
+mix2_val_558,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.9999604
+mix2_val_559,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.9999995
+mix2_val_560,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.999956
+mix2_val_561,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.9999976
+mix2_val_562,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.9998764
+mix2_val_563,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.99985766
+mix2_val_564,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.99997747
+mix2_val_565,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.9999871
+mix2_val_566,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.99998546
+mix2_val_567,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.9999851
+mix2_val_568,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.9999335
+mix2_val_569,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.9999994
+mix2_val_570,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.99999833
+mix2_val_571,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.9999987
+mix2_val_572,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.9993837
+mix2_val_573,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.99990094
+mix2_val_574,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.9999459
+mix2_val_575,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.99999917
+mix2_val_576,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.9996896
+mix2_val_577,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.99999654
+mix2_val_578,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.99999595
+mix2_val_579,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.9998529
+mix2_val_580,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.9999255
+mix2_val_581,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.99998796
+mix2_val_582,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.9999373
+mix2_val_583,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.99997663
+mix2_val_584,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.9999995
+mix2_val_585,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.9999703
+mix2_val_586,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.9999759
+mix2_val_587,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.9999999
+mix2_val_588,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.9999337
+mix2_val_589,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.9999126
+mix2_val_590,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.9999113
+mix2_val_591,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.9999981
+mix2_val_592,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.99996793
+mix2_val_593,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.9999511
+mix2_val_594,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.9999995
+mix2_val_595,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.99974674
+mix2_val_596,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.9999831
+mix2_val_597,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.99999964
+mix2_val_598,mix2,1,WFLY ET10,WFLY ET10,val,,1,0.99998677
+mix2_val_599,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.9999995
+mix2_val_600,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.99932146
+mix2_val_601,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.99999976
+mix2_val_602,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.9999666
+mix2_val_603,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.9999896
+mix2_val_604,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.99993265
+mix2_val_605,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.9998305
+mix2_val_606,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.9999875
+mix2_val_607,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.9895057
+mix2_val_608,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.9999875
+mix2_val_609,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.9999995
+mix2_val_610,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.99969125
+mix2_val_611,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.9999974
+mix2_val_612,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.99999976
+mix2_val_613,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.9999335
+mix2_val_614,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.9999633
+mix2_val_615,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.9996724
+mix2_val_616,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.9999982
+mix2_val_617,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.9999982
+mix2_val_618,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.99992335
+mix2_val_619,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.99999213
+mix2_val_620,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.9999174
+mix2_val_621,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.999969
+mix2_val_622,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.99997115
+mix2_val_623,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.9999913
+mix2_val_624,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.99986947
+mix2_val_625,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.9999993
+mix2_val_626,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.9905703
+mix2_val_627,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.9999945
+mix2_val_628,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.9999678
+mix2_val_629,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.99998474
+mix2_val_630,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.9999932
+mix2_val_631,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.9999999
+mix2_val_632,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.9997439
+mix2_val_633,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.99999106
+mix2_val_634,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.99851507
+mix2_val_635,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.9999981
+mix2_val_636,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.99997187
+mix2_val_637,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.9999987
+mix2_val_638,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.9996799
+mix2_val_639,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.99997437
+mix2_val_640,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.99995995
+mix2_val_641,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.99996424
+mix2_val_642,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.99998534
+mix2_val_643,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.9999732
+mix2_val_644,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.99999964
+mix2_val_645,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.9999989
+mix2_val_646,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.9999974
+mix2_val_647,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.99998844
+mix2_val_648,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.9999069
+mix2_val_649,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.9999374
+mix2_val_650,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.9997887
+mix2_val_651,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.99996793
+mix2_val_652,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.99999535
+mix2_val_653,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.9999869
+mix2_val_654,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.99997234
+mix2_val_655,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.99999976
+mix2_val_656,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.99999845
+mix2_val_657,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.99999905
+mix2_val_658,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.9999883
+mix2_val_659,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.9999827
+mix2_val_660,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.9998841
+mix2_val_661,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.9999943
+mix2_val_662,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.9999608
+mix2_val_663,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.99986494
+mix2_val_664,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.9999198
+mix2_val_665,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.99999475
+mix2_val_666,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.999987
+mix2_val_667,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.99999976
+mix2_val_668,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.99999905
+mix2_val_669,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.99991345
+mix2_val_670,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.99949706
+mix2_val_671,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.99620736
+mix2_val_672,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.9997328
+mix2_val_673,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.99999964
+mix2_val_674,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.99999976
+mix2_val_675,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.9997173
+mix2_val_676,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.9998616
+mix2_val_677,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.9999902
+mix2_val_678,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.9999739
+mix2_val_679,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.9999809
+mix2_val_680,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.9999502
+mix2_val_681,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.99859184
+mix2_val_682,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.99999976
+mix2_val_683,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.9999844
+mix2_val_684,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.99999964
+mix2_val_685,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.9998553
+mix2_val_686,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.99999774
+mix2_val_687,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.99999857
+mix2_val_688,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.9999882
+mix2_val_689,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.99986887
+mix2_val_690,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.9999094
+mix2_val_691,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.99989367
+mix2_val_692,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.99999917
+mix2_val_693,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.99991333
+mix2_val_694,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.99989855
+mix2_val_695,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.9999813
+mix2_val_696,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.9999094
+mix2_val_697,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.9999893
+mix2_val_698,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.9999994
+mix2_val_699,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.99998045
+mix2_val_700,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.99995875
+mix2_val_701,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.99999666
+mix2_val_702,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.9999989
+mix2_val_703,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.9999845
+mix2_val_704,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.999987
+mix2_val_705,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.999954
+mix2_val_706,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.99999356
+mix2_val_707,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.99995303
+mix2_val_708,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.9994791
+mix2_val_709,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.9999995
+mix2_val_710,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.9999938
+mix2_val_711,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.99990785
+mix2_val_712,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.9999869
+mix2_val_713,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.9999993
+mix2_val_714,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.9997358
+mix2_val_715,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.999959
+mix2_val_716,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.99998295
+mix2_val_717,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.999987
+mix2_val_718,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.9999995
+mix2_val_719,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.99998367
+mix2_val_720,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.9999993
+mix2_val_721,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.9999132
+mix2_val_722,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.9999893
+mix2_val_723,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.99999547
+mix2_val_724,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.9999503
+mix2_val_725,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.9999988
+mix2_val_726,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.999997
+mix2_val_727,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.9999665
+mix2_val_728,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.99999404
+mix2_val_729,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.9999777
+mix2_val_730,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.9999229
+mix2_val_731,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.99999857
+mix2_val_732,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.99965084
+mix2_val_733,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.9999409
+mix2_val_734,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.998147
+mix2_val_735,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.9999982
+mix2_val_736,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.99995565
+mix2_val_737,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.99999523
+mix2_val_738,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.99997973
+mix2_val_739,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.9991001
+mix2_val_740,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.99915457
+mix2_val_741,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.99999607
+mix2_val_742,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.9999119
+mix2_val_743,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.99949074
+mix2_val_744,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.9995665
+mix2_val_745,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.99998546
+mix2_val_746,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.99996686
+mix2_val_747,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.9998715
+mix2_val_748,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.9999708
+mix2_val_749,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.99998474
+mix2_val_750,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.99991167
+mix2_val_751,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.9999895
+mix2_val_752,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.9999887
+mix2_val_753,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.99998736
+mix2_val_754,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.9999994
+mix2_val_755,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.9999794
+mix2_val_756,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.99996483
+mix2_val_757,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.99999833
+mix2_val_758,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.9999795
+mix2_val_759,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.99999964
+mix2_val_760,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.99996746
+mix2_val_761,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.9997216
+mix2_val_762,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.9999994
+mix2_val_763,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.9999995
+mix2_val_764,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.99999917
+mix2_val_765,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.9999999
+mix2_val_766,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.9999099
+mix2_val_767,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.999998
+mix2_val_768,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.99999726
+mix2_val_769,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.99999595
+mix2_val_770,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.9999981
+mix2_val_771,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.9999994
+mix2_val_772,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.9998104
+mix2_val_773,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.99999976
+mix2_val_774,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.9999912
+mix2_val_775,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.99986887
+mix2_val_776,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.9999999
+mix2_val_777,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.99983907
+mix2_val_778,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.9998952
+mix2_val_779,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.999998
+mix2_val_780,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.99999726
+mix2_val_781,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.9999994
+mix2_val_782,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.99995327
+mix2_val_783,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.99995816
+mix2_val_784,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.999683
+mix2_val_785,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.9986297
+mix2_val_786,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.99995804
+mix2_val_787,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.99998987
+mix2_val_788,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.99998987
+mix2_val_789,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.9997869
+mix2_val_790,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.9999082
+mix2_val_791,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.9999821
+mix2_val_792,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.9999974
+mix2_val_793,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.99997234
+mix2_val_794,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.9999113
+mix2_val_795,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.99997175
+mix2_val_796,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.9999882
+mix2_val_797,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.9999852
+mix2_val_798,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.99976677
+mix2_val_799,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.9999771
+mix2_val_800,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.99997413
+mix2_val_801,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.9999957
+mix2_val_802,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.99999404
+mix2_val_803,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.99998665
+mix2_val_804,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.9997919
+mix2_val_805,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.999979
+mix2_val_806,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.9999995
+mix2_val_807,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.99999905
+mix2_val_808,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.99999857
+mix2_val_809,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.9999995
+mix2_val_810,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.9999926
+mix2_val_811,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.99999833
+mix2_val_812,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.99987876
+mix2_val_813,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.99999
+mix2_val_814,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.99995375
+mix2_val_815,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.99999964
+mix2_val_816,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.99994934
+mix2_val_817,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.9999995
+mix2_val_818,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.9999883
+mix2_val_819,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.99984
+mix2_val_820,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.99999213
+mix2_val_821,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.9999995
+mix2_val_822,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.9998858
+mix2_val_823,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.9999995
+mix2_val_824,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.99985695
+mix2_val_825,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.9998437
+mix2_val_826,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.9999988
+mix2_val_827,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.9999894
+mix2_val_828,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.99999094
+mix2_val_829,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.99999833
+mix2_val_830,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.99965346
+mix2_val_831,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.9998678
+mix2_val_832,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.99942386
+mix2_val_833,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.9999943
+mix2_val_834,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.99974436
+mix2_val_835,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.99999535
+mix2_val_836,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.99996984
+mix2_val_837,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.9994848
+mix2_val_838,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.99999046
+mix2_val_839,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.99998605
+mix2_val_840,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.99999976
+mix2_val_841,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.9999858
+mix2_val_842,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.99994683
+mix2_val_843,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.999992
+mix2_val_844,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.99999213
+mix2_val_845,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.9999994
+mix2_val_846,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.9999989
+mix2_val_847,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.99839634
+mix2_val_848,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.99998343
+mix2_val_849,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.9999993
+mix2_val_850,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.99999976
+mix2_val_851,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.99999964
+mix2_val_852,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.9999728
+mix2_val_853,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.9999007
+mix2_val_854,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.9999528
+mix2_val_855,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.999998
+mix2_val_856,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.9999993
+mix2_val_857,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.99981004
+mix2_val_858,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.9999311
+mix2_val_859,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.99999905
+mix2_val_860,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.9999758
+mix2_val_861,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.9999827
+mix2_val_862,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.9998745
+mix2_val_863,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.99992764
+mix2_val_864,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.9999927
+mix2_val_865,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.9976405
+mix2_val_866,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.9999995
+mix2_val_867,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.9999871
+mix2_val_868,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.9999982
+mix2_val_869,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.99996483
+mix2_val_870,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.9999789
+mix2_val_871,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.99999034
+mix2_val_872,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.9999988
+mix2_val_873,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.9999958
+mix2_val_874,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.99999857
+mix2_val_875,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.9999994
+mix2_val_876,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.9999826
+mix2_val_877,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.9999356
+mix2_val_878,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.99998593
+mix2_val_879,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.9995741
+mix2_val_880,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.99999964
+mix2_val_881,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.9999682
+mix2_val_882,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.99993825
+mix2_val_883,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.9999963
+mix2_val_884,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.99990726
+mix2_val_885,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.9999323
+mix2_val_886,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.9996407
+mix2_val_887,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.99995434
+mix2_val_888,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.99998856
+mix2_val_889,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.9999579
+mix2_val_890,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.9995964
+mix2_val_891,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.99999857
+mix2_val_892,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.9999893
+mix2_val_893,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.9997063
+mix2_val_894,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.9999957
+mix2_val_895,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.99997413
+mix2_val_896,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.9999994
+mix2_val_897,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.9999428
+mix2_val_898,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.9999342
+mix2_val_899,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.99999297
+mix2_val_900,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.9999546
+mix2_val_901,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.99991405
+mix2_val_902,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.9999989
+mix2_val_903,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.999985
+mix2_val_904,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.9999999
+mix2_val_905,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.99992144
+mix2_val_906,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.9999994
+mix2_val_907,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.9997558
+mix2_val_908,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.9999993
+mix2_val_909,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.9993716
+mix2_val_910,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.9999994
+mix2_val_911,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.99987686
+mix2_val_912,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.99999976
+mix2_val_913,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.9999894
+mix2_val_914,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.99504673
+mix2_val_915,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.99998975
+mix2_val_916,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.9999298
+mix2_val_917,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.9999987
+mix2_val_918,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.99999976
+mix2_val_919,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.99991095
+mix2_val_920,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.99999976
+mix2_val_921,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.99996257
+mix2_val_922,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.9997973
+mix2_val_923,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.9999988
+mix2_val_924,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.9998852
+mix2_val_925,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.99999845
+mix2_val_926,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.99996376
+mix2_val_927,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.99999976
+mix2_val_928,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.99994767
+mix2_val_929,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.9999764
+mix2_val_930,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.999998
+mix2_val_931,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.9999988
+mix2_val_932,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.99989474
+mix2_val_933,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.99997854
+mix2_val_934,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.99996257
+mix2_val_935,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.99998283
+mix2_val_936,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.9996152
+mix2_val_937,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.9999478
+mix2_val_938,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.999871
+mix2_val_939,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.99989414
+mix2_val_940,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.9999746
+mix2_val_941,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.99999714
+mix2_val_942,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.99999964
+mix2_val_943,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.9997688
+mix2_val_944,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.9964001
+mix2_val_945,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.9999435
+mix2_val_946,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.9999695
+mix2_val_947,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.9999504
+mix2_val_948,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.9999944
+mix2_val_949,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.99994886
+mix2_val_950,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.9999969
+mix2_val_951,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.99998367
+mix2_val_952,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.99999976
+mix2_val_953,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.9997304
+mix2_val_954,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.99996555
+mix2_val_955,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.9999758
+mix2_val_956,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.99987674
+mix2_val_957,mix2,1,FRSKY-X20R,FRSKY-X20R,val,,1,0.99998355
+mix2_val_958,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.9999751
+mix2_val_959,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.9999976
+mix2_val_960,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.9999995
+mix2_val_961,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.9999417
+mix2_val_962,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.99995697
+mix2_val_963,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.99996364
+mix2_val_964,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.99991834
+mix2_val_965,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.99994576
+mix2_val_966,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.9999995
+mix2_val_967,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.99999976
+mix2_val_968,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.99951494
+mix2_val_969,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.99958485
+mix2_val_970,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.99999845
+mix2_val_971,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.999997
+mix2_val_972,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.9999802
+mix2_val_973,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.9999752
+mix2_val_974,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.99989283
+mix2_val_975,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.9999789
+mix2_val_976,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.99997246
+mix2_val_977,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.99996686
+mix2_val_978,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.9999957
+mix2_val_979,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.99997854
+mix2_val_980,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.99970055
+mix2_val_981,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.9999682
+mix2_val_982,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.9999641
+mix2_val_983,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.99997675
+mix2_val_984,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.99997187
+mix2_val_985,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.9999881
+mix2_val_986,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.9991738
+mix2_val_987,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.99986064
+mix2_val_988,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.9999932
+mix2_val_989,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.99999905
+mix2_val_990,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.99988854
+mix2_val_991,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.9998852
+mix2_val_992,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.999974
+mix2_val_993,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.99999857
+mix2_val_994,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.9999994
+mix2_val_995,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.99992394
+mix2_val_996,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.999925
+mix2_val_997,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.99999964
+mix2_val_998,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.99990547
+mix2_val_999,mix2,1,JUMPER-T14,JUMPER-T14,val,,1,0.9999553

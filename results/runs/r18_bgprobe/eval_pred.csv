@@ -1,0 +1,861 @@
+id,source,label,subtype,group,split,num,y_true,p_pos
+d1_1231,d1,0,wifi+bluetooth,d1_1231,test,1231.0,0,2.859895e-06
+d1_1232,d1,0,wifi,d1_1232,test,1232.0,0,1.8656212e-05
+d1_1233,d1,0,bluetooth,d1_1233,test,1233.0,0,3.8672133e-06
+d1_1234,d1,0,bluetooth,d1_1234,test,1234.0,0,1.3856593e-06
+d1_1235,d1,0,wifi+bluetooth,d1_1235,test,1235.0,0,1.701786e-06
+d1_1236,d1,0,bluetooth,d1_1236,test,1236.0,0,5.6437607e-06
+d1_1237,d1,0,wifi+bluetooth,d1_1237,test,1237.0,0,1.6762156e-06
+d1_1238,d1,0,wifi+bluetooth,d1_1238,test,1238.0,0,1.8647977e-06
+d1_1239,d1,0,bluetooth,d1_1239,test,1239.0,0,7.842716e-06
+d1_1240,d1,0,bluetooth,d1_1240,test,1240.0,0,7.988449e-06
+d1_1241,d1,0,wifi+bluetooth,d1_1241,test,1241.0,0,1.096282e-06
+d1_1242,d1,0,wifi+bluetooth,d1_1242,test,1242.0,0,1.0423073e-06
+d1_1243,d1,0,bluetooth,d1_1243,test,1243.0,0,1.820072e-07
+d1_1244,d1,0,wifi+bluetooth,d1_1244,test,1244.0,0,2.4487942e-06
+d1_1245,d1,0,wifi+bluetooth,d1_1245,test,1245.0,0,1.1191543e-06
+d1_1246,d1,0,bluetooth,d1_1246,test,1246.0,0,6.078058e-07
+d1_1247,d1,0,bluetooth,d1_1247,test,1247.0,0,6.069358e-07
+d1_1248,d1,0,bluetooth,d1_1248,test,1248.0,0,2.1174283e-05
+d1_1249,d1,0,bluetooth,d1_1249,test,1249.0,0,3.0192566e-06
+d1_1250,d1,0,wifi+bluetooth,d1_1250,test,1250.0,0,1.0464287e-06
+d1_1251,d1,0,wifi+bluetooth,d1_1251,test,1251.0,0,7.5282526e-07
+d1_1252,d1,0,bluetooth,d1_1252,test,1252.0,0,3.460725e-06
+d1_1253,d1,0,bluetooth,d1_1253,test,1253.0,0,5.3742083e-06
+d1_1254,d1,0,wifi+bluetooth,d1_1254,test,1254.0,0,9.615538e-07
+d1_1255,d1,0,bluetooth,d1_1255,test,1255.0,0,1.08690465e-05
+d1_1256,d1,0,wifi+bluetooth,d1_1256,test,1256.0,0,4.9516902e-06
+d1_1257,d1,0,wifi+bluetooth,d1_1257,test,1257.0,0,2.6983266e-06
+d1_1258,d1,0,bluetooth,d1_1258,test,1258.0,0,7.947643e-07
+d1_1259,d1,0,bluetooth,d1_1259,test,1259.0,0,2.0438179e-06
+d1_1260,d1,0,wifi+bluetooth,d1_1260,test,1260.0,0,8.7579957e-07
+d1_1261,d1,0,bluetooth,d1_1261,test,1261.0,0,1.8786355e-07
+d1_1262,d1,0,wifi+bluetooth,d1_1262,test,1262.0,0,3.6207304e-05
+d1_1263,d1,0,bluetooth,d1_1263,test,1263.0,0,7.537084e-06
+d1_1264,d1,0,bluetooth,d1_1264,test,1264.0,0,4.7445837e-06
+d1_1265,d1,0,bluetooth,d1_1265,test,1265.0,0,1.208362e-06
+d1_1266,d1,0,bluetooth,d1_1266,test,1266.0,0,2.9798082e-07
+d1_1267,d1,0,bluetooth,d1_1267,test,1267.0,0,4.3206333e-06
+d1_1268,d1,0,bluetooth,d1_1268,test,1268.0,0,1.8113964e-06
+d1_1269,d1,0,wifi+bluetooth,d1_1269,test,1269.0,0,2.4619214e-06
+d1_1270,d1,0,bluetooth,d1_1270,test,1270.0,0,4.990762e-07
+d1_1271,d1,0,bluetooth,d1_1271,test,1271.0,0,8.297288e-06
+d1_1272,d1,0,bluetooth,d1_1272,test,1272.0,0,1.9898048e-06
+d1_1273,d1,0,wifi+bluetooth,d1_1273,test,1273.0,0,1.3940425e-07
+d1_1274,d1,0,wifi+bluetooth,d1_1274,test,1274.0,0,8.779104e-06
+d1_1275,d1,0,bluetooth,d1_1275,test,1275.0,0,1.2776485e-06
+d1_1276,d1,0,wifi+bluetooth,d1_1276,test,1276.0,0,2.8731375e-07
+d1_1277,d1,0,bluetooth,d1_1277,test,1277.0,0,1.4468748e-05
+d1_1278,d1,0,bluetooth,d1_1278,test,1278.0,0,4.2899023e-06
+d1_1279,d1,0,bluetooth,d1_1279,test,1279.0,0,4.2664055e-06
+d1_1280,d1,0,wifi+bluetooth,d1_1280,test,1280.0,0,4.689859e-06
+d1_1281,d1,0,wifi+bluetooth,d1_1281,test,1281.0,0,2.0809418e-07
+d1_1282,d1,0,wifi+bluetooth,d1_1282,test,1282.0,0,8.178163e-07
+d1_1283,d1,0,bluetooth,d1_1283,test,1283.0,0,1.0585825e-07
+d1_1284,d1,0,bluetooth,d1_1284,test,1284.0,0,3.4500277e-07
+d1_1285,d1,0,bluetooth,d1_1285,test,1285.0,0,1.5534979e-06
+d1_1286,d1,0,wifi+bluetooth,d1_1286,test,1286.0,0,5.558561e-07
+d1_1287,d1,0,bluetooth,d1_1287,test,1287.0,0,2.2998418e-06
+d1_1288,d1,0,wifi+bluetooth,d1_1288,test,1288.0,0,3.9115827e-07
+d1_1289,d1,0,wifi+bluetooth,d1_1289,test,1289.0,0,8.0362133e-07
+d1_1290,d1,0,wifi+bluetooth,d1_1290,test,1290.0,0,5.648045e-07
+d1_1291,d1,0,bluetooth,d1_1291,test,1291.0,0,1.4294795e-07
+d1_1292,d1,0,wifi+bluetooth,d1_1292,test,1292.0,0,9.314607e-07
+d1_1293,d1,0,wifi,d1_1293,test,1293.0,0,7.4557274e-06
+d1_1294,d1,0,bluetooth,d1_1294,test,1294.0,0,1.1179573e-06
+d1_1295,d1,0,bluetooth,d1_1295,test,1295.0,0,2.0570758e-06
+d1_1296,d1,0,wifi+bluetooth,d1_1296,test,1296.0,0,1.865125e-06
+d1_1297,d1,0,bluetooth,d1_1297,test,1297.0,0,8.897577e-07
+d1_1298,d1,0,bluetooth,d1_1298,test,1298.0,0,5.7521213e-08
+d1_1299,d1,0,bluetooth,d1_1299,test,1299.0,0,3.476723e-06
+d1_1300,d1,0,wifi+bluetooth,d1_1300,test,1300.0,0,1.3115168e-06
+d1_1301,d1,0,bluetooth,d1_1301,test,1301.0,0,3.0255381e-07
+d1_1302,d1,0,bluetooth,d1_1302,test,1302.0,0,8.488278e-06
+d1_1303,d1,0,bluetooth,d1_1303,test,1303.0,0,3.5196575e-07
+d1_1304,d1,0,wifi+bluetooth,d1_1304,test,1304.0,0,4.2306064e-07
+d1_1305,d1,0,bluetooth,d1_1305,test,1305.0,0,5.176071e-06
+d1_1306,d1,0,wifi+bluetooth,d1_1306,test,1306.0,0,1.522203e-07
+d1_1307,d1,0,bluetooth,d1_1307,test,1307.0,0,5.847135e-06
+d1_1308,d1,0,wifi+bluetooth,d1_1308,test,1308.0,0,5.6586574e-05
+d1_1309,d1,0,bluetooth,d1_1309,test,1309.0,0,6.4763253e-07
+d1_1310,d1,0,wifi+bluetooth,d1_1310,test,1310.0,0,0.00012635392
+d1_1311,d1,0,bluetooth,d1_1311,test,1311.0,0,4.731611e-06
+d1_1312,d1,0,wifi+bluetooth,d1_1312,test,1312.0,0,5.3918575e-06
+d1_1313,d1,0,bluetooth,d1_1313,test,1313.0,0,6.957491e-08
+d1_1314,d1,0,wifi+bluetooth,d1_1314,test,1314.0,0,1.5135479e-06
+d1_1315,d1,0,bluetooth,d1_1315,test,1315.0,0,8.2289444e-07
+d1_1316,d1,0,wifi+bluetooth,d1_1316,test,1316.0,0,6.6543635e-07
+d1_1317,d1,0,wifi+bluetooth,d1_1317,test,1317.0,0,1.8950637e-06
+d1_1318,d1,0,wifi+bluetooth,d1_1318,test,1318.0,0,1.0618564e-07
+d1_1319,d1,0,wifi+bluetooth,d1_1319,test,1319.0,0,3.5011712e-07
+d1_1320,d1,0,wifi+bluetooth,d1_1320,test,1320.0,0,3.1124905e-06
+d1_1321,d1,0,wifi+bluetooth,d1_1321,test,1321.0,0,9.566365e-07
+d1_1322,d1,0,wifi+bluetooth,d1_1322,test,1322.0,0,3.906859e-07
+d1_1323,d1,0,bluetooth,d1_1323,test,1323.0,0,7.949052e-07
+d1_1324,d1,0,bluetooth,d1_1324,test,1324.0,0,7.4475025e-07
+d1_1325,d1,0,wifi+bluetooth,d1_1325,test,1325.0,0,4.3814853e-05
+d1_1326,d1,0,wifi+bluetooth,d1_1326,test,1326.0,0,1.0854479e-06
+d1_1327,d1,0,wifi+bluetooth,d1_1327,test,1327.0,0,1.1235023e-06
+d1_1328,d1,0,wifi+bluetooth,d1_1328,test,1328.0,0,3.3250052e-07
+d1_1329,d1,0,wifi+bluetooth,d1_1329,test,1329.0,0,7.4240015e-05
+d1_1330,d1,0,wifi+bluetooth,d1_1330,test,1330.0,0,3.2340834e-06
+d1_1331,d1,0,wifi+bluetooth,d1_1331,test,1331.0,0,2.2552601e-06
+d1_1332,d1,0,wifi+bluetooth,d1_1332,test,1332.0,0,1.4520546e-06
+d1_1333,d1,0,bluetooth,d1_1333,test,1333.0,0,8.5257425e-06
+d1_1334,d1,0,bluetooth,d1_1334,test,1334.0,0,3.5183888e-07
+d1_1335,d1,0,bluetooth,d1_1335,test,1335.0,0,6.970248e-07
+d1_1336,d1,0,bluetooth,d1_1336,test,1336.0,0,2.1201318e-05
+d1_1337,d1,0,wifi+bluetooth,d1_1337,test,1337.0,0,3.1363047e-07
+d1_1338,d1,0,bluetooth,d1_1338,test,1338.0,0,4.2260044e-06
+d1_1339,d1,0,bluetooth,d1_1339,test,1339.0,0,2.2203824e-06
+d1_1340,d1,0,bluetooth,d1_1340,test,1340.0,0,8.4030326e-05
+d1_1341,d1,0,wifi+bluetooth,d1_1341,test,1341.0,0,1.0236584e-05
+d1_1342,d1,0,bluetooth,d1_1342,test,1342.0,0,1.1497265e-06
+d1_1343,d1,0,wifi+bluetooth,d1_1343,test,1343.0,0,6.3963907e-06
+d1_1344,d1,0,bluetooth,d1_1344,test,1344.0,0,1.8321144e-07
+d1_1345,d1,0,bluetooth,d1_1345,test,1345.0,0,2.317809e-06
+d1_1346,d1,0,bluetooth,d1_1346,test,1346.0,0,3.0028143e-06
+d1_1347,d1,0,bluetooth,d1_1347,test,1347.0,0,4.7876966e-07
+d1_1348,d1,0,bluetooth,d1_1348,test,1348.0,0,6.227811e-07
+d1_1349,d1,0,bluetooth,d1_1349,test,1349.0,0,7.5898873e-07
+d1_1350,d1,0,wifi+bluetooth,d1_1350,test,1350.0,0,3.8223047e-06
+d1_1351,d1,0,wifi+bluetooth,d1_1351,test,1351.0,0,1.8442151e-06
+d1_1352,d1,0,wifi+bluetooth,d1_1352,test,1352.0,0,1.2241634e-05
+d1_1353,d1,0,wifi+bluetooth,d1_1353,test,1353.0,0,9.888568e-07
+d1_1354,d1,0,wifi,d1_1354,test,1354.0,0,2.882768e-06
+d1_1355,d1,0,wifi,d1_1355,test,1355.0,0,1.894603e-06
+d1_1356,d1,0,wifi+bluetooth,d1_1356,test,1356.0,0,1.5566775e-06
+d1_1357,d1,0,wifi+bluetooth,d1_1357,test,1357.0,0,1.5670234e-06
+d1_1358,d1,0,wifi+bluetooth,d1_1358,test,1358.0,0,5.28251e-06
+d1_1359,d1,0,wifi+bluetooth,d1_1359,test,1359.0,0,5.2259884e-06
+d1_1360,d1,0,wifi+bluetooth,d1_1360,test,1360.0,0,7.6374766e-07
+d1_1361,d1,0,bluetooth,d1_1361,test,1361.0,0,3.3435245e-07
+d1_1362,d1,0,bluetooth,d1_1362,test,1362.0,0,6.365317e-07
+d1_1363,d1,0,bluetooth,d1_1363,test,1363.0,0,2.5959457e-07
+d1_1364,d1,0,bluetooth,d1_1364,test,1364.0,0,2.1220424e-06
+d1_1365,d1,0,bluetooth,d1_1365,test,1365.0,0,3.0485076e-06
+d1_1366,d1,0,wifi+bluetooth,d1_1366,test,1366.0,0,3.3530189e-06
+d1_1367,d1,0,bluetooth,d1_1367,test,1367.0,0,2.8822654e-07
+d1_1368,d1,0,wifi+bluetooth,d1_1368,test,1368.0,0,3.493154e-06
+d1_1369,d1,0,wifi+bluetooth,d1_1369,test,1369.0,0,1.6015663e-05
+d1_1370,d1,0,wifi,d1_1370,test,1370.0,0,4.989642e-06
+d1_1371,d1,0,wifi,d1_1371,test,1371.0,0,2.9368817e-05
+d1_1372,d1,0,wifi+bluetooth,d1_1372,test,1372.0,0,4.808975e-06
+d1_1373,d1,0,wifi+bluetooth,d1_1373,test,1373.0,0,1.3052734e-05
+d1_1374,d1,0,wifi+bluetooth,d1_1374,test,1374.0,0,5.055253e-07
+d1_1375,d1,0,wifi,d1_1375,test,1375.0,0,1.1144435e-05
+d1_1376,d1,0,bluetooth,d1_1376,test,1376.0,0,1.3934212e-05
+d1_1377,d1,0,bluetooth,d1_1377,test,1377.0,0,2.2366201e-05
+d1_1378,d1,0,bluetooth,d1_1378,test,1378.0,0,3.695642e-05
+d1_1379,d1,0,bluetooth,d1_1379,test,1379.0,0,1.7414432e-06
+d1_1380,d1,0,wifi+bluetooth,d1_1380,test,1380.0,0,4.2685297e-06
+d1_1381,d1,0,bluetooth,d1_1381,test,1381.0,0,1.439322e-05
+d1_1382,d1,0,bluetooth,d1_1382,test,1382.0,0,1.4612899e-06
+d1_1383,d1,0,bluetooth,d1_1383,test,1383.0,0,6.830839e-06
+d1_1384,d1,0,wifi+bluetooth,d1_1384,test,1384.0,0,1.6668823e-06
+d1_1385,d1,0,wifi+bluetooth,d1_1385,test,1385.0,0,0.00012334551
+d1_1386,d1,0,wifi+bluetooth,d1_1386,test,1386.0,0,2.3482655e-06
+d1_1387,d1,0,wifi+bluetooth,d1_1387,test,1387.0,0,2.7995347e-05
+d1_1388,d1,0,wifi+bluetooth,d1_1388,test,1388.0,0,1.7411045e-06
+d1_1389,d1,0,wifi+bluetooth,d1_1389,test,1389.0,0,1.1648971e-05
+d1_1390,d1,0,wifi+bluetooth,d1_1390,test,1390.0,0,1.0415688e-05
+d1_1391,d1,0,wifi+bluetooth,d1_1391,test,1391.0,0,2.0072397e-05
+d1_1392,d1,0,wifi+bluetooth,d1_1392,test,1392.0,0,4.33982e-06
+d1_1393,d1,0,bluetooth,d1_1393,test,1393.0,0,8.3775785e-06
+d1_1394,d1,0,bluetooth,d1_1394,test,1394.0,0,3.6265074e-06
+d1_1395,d1,0,bluetooth,d1_1395,test,1395.0,0,8.70821e-06
+d1_1396,d1,0,wifi+bluetooth,d1_1396,test,1396.0,0,9.034505e-06
+d1_1397,d1,0,bluetooth,d1_1397,test,1397.0,0,4.949387e-06
+d1_1398,d1,0,bluetooth,d1_1398,test,1398.0,0,3.0156539e-06
+d1_1399,d1,0,bluetooth,d1_1399,test,1399.0,0,7.297848e-06
+d1_1400,d1,0,wifi+bluetooth,d1_1400,test,1400.0,0,7.674496e-06
+d1_1401,d1,0,wifi+bluetooth,d1_1401,test,1401.0,0,9.872579e-06
+d1_1402,d1,0,bluetooth,d1_1402,test,1402.0,0,1.7108124e-06
+d1_1403,d1,0,wifi,d1_1403,test,1403.0,0,4.2264232e-06
+d1_1404,d1,0,bluetooth,d1_1404,test,1404.0,0,2.1329195e-06
+d1_1405,d1,0,wifi+bluetooth,d1_1405,test,1405.0,0,6.2775816e-06
+d1_1406,d1,0,bluetooth,d1_1406,test,1406.0,0,2.130062e-05
+d1_1407,d1,0,bluetooth,d1_1407,test,1407.0,0,9.29372e-07
+d1_1408,d1,0,bluetooth,d1_1408,test,1408.0,0,3.4248857e-05
+d1_1409,d1,0,wifi+bluetooth,d1_1409,test,1409.0,0,6.393211e-07
+d1_1410,d1,0,wifi,d1_1410,test,1410.0,0,0.00016142263
+d1_1411,d1,0,bluetooth,d1_1411,test,1411.0,0,2.9354876e-06
+d1_1412,d1,0,wifi+bluetooth,d1_1412,test,1412.0,0,8.456434e-05
+d1_1413,d1,0,bluetooth,d1_1413,test,1413.0,0,2.795874e-06
+d1_1414,d1,0,bluetooth,d1_1414,test,1414.0,0,2.9687249e-06
+d1_1415,d1,0,bluetooth,d1_1415,test,1415.0,0,6.3922784e-07
+d1_1416,d1,0,bluetooth,d1_1416,test,1416.0,0,1.9347592e-05
+d1_1417,d1,0,bluetooth,d1_1417,test,1417.0,0,3.199926e-05
+d1_1418,d1,0,wifi+bluetooth,d1_1418,test,1418.0,0,8.34685e-05
+d1_1419,d1,0,wifi+bluetooth,d1_1419,test,1419.0,0,2.145014e-06
+d1_1420,d1,0,wifi+bluetooth,d1_1420,test,1420.0,0,4.2233974e-06
+d1_1421,d1,0,wifi+bluetooth,d1_1421,test,1421.0,0,2.7358524e-07
+d1_1422,d1,0,wifi+bluetooth,d1_1422,test,1422.0,0,6.3566577e-06
+d1_1423,d1,0,bluetooth,d1_1423,test,1423.0,0,0.00012824766
+d1_1424,d1,0,wifi+bluetooth,d1_1424,test,1424.0,0,4.139751e-06
+d1_1425,d1,0,bluetooth,d1_1425,test,1425.0,0,1.507765e-06
+d1_1426,d1,0,bluetooth,d1_1426,test,1426.0,0,1.107958e-06
+d1_1427,d1,0,bluetooth,d1_1427,test,1427.0,0,4.8140733e-05
+d1_1428,d1,0,bluetooth,d1_1428,test,1428.0,0,1.2696657e-06
+d1_1429,d1,0,wifi+bluetooth,d1_1429,test,1429.0,0,4.6027903e-06
+d1_1430,d1,0,bluetooth,d1_1430,test,1430.0,0,7.1734985e-06
+d1_1431,d1,0,wifi+bluetooth,d1_1431,test,1431.0,0,5.040002e-06
+d1_1432,d1,0,wifi+bluetooth,d1_1432,test,1432.0,0,5.6537065e-05
+d1_1433,d1,0,bluetooth,d1_1433,test,1433.0,0,1.6782678e-06
+d1_1434,d1,0,bluetooth,d1_1434,test,1434.0,0,0.00011793023
+d1_1435,d1,0,bluetooth,d1_1435,test,1435.0,0,3.4175894e-06
+d1_1436,d1,0,bluetooth,d1_1436,test,1436.0,0,3.2220848e-07
+d1_1437,d1,0,bluetooth,d1_1437,test,1437.0,0,3.406636e-06
+d1_1438,d1,0,wifi+bluetooth,d1_1438,test,1438.0,0,1.4534535e-05
+d1_1439,d1,0,bluetooth,d1_1439,test,1439.0,0,2.6607577e-06
+d1_1440,d1,0,bluetooth,d1_1440,test,1440.0,0,9.0785525e-06
+d1_1441,d1,0,bluetooth,d1_1441,test,1441.0,0,1.8145023e-05
+d1_1442,d1,0,bluetooth,d1_1442,test,1442.0,0,3.0234e-06
+d1_1443,d1,0,wifi+bluetooth,d1_1443,test,1443.0,0,5.602774e-06
+d1_1444,d1,0,bluetooth,d1_1444,test,1444.0,0,4.762607e-05
+d1_1445,d1,0,wifi+bluetooth,d1_1445,test,1445.0,0,1.3660312e-05
+d1_1446,d1,0,wifi+bluetooth,d1_1446,test,1446.0,0,3.3672943e-05
+d1_1447,d1,0,wifi+bluetooth,d1_1447,test,1447.0,0,6.9660027e-06
+d1_1448,d1,0,bluetooth,d1_1448,test,1448.0,0,9.1767066e-07
+d1_1449,d1,0,wifi+bluetooth,d1_1449,test,1449.0,0,8.845959e-06
+d1_1450,d1,0,bluetooth,d1_1450,test,1450.0,0,3.8969265e-06
+d1_1451,d1,0,bluetooth,d1_1451,test,1451.0,0,4.313297e-06
+d1_1452,d1,0,bluetooth,d1_1452,test,1452.0,0,3.1526115e-06
+d1_1453,d1,0,wifi+bluetooth,d1_1453,test,1453.0,0,2.8864384e-05
+d1_1454,d1,0,bluetooth,d1_1454,test,1454.0,0,3.7477957e-06
+d1_1455,d1,0,bluetooth,d1_1455,test,1455.0,0,2.1159005e-05
+d1_1456,d1,0,bluetooth,d1_1456,test,1456.0,0,2.0366344e-06
+d1_1457,d1,0,bluetooth,d1_1457,test,1457.0,0,2.2023912e-06
+d1_1458,d1,0,bluetooth,d1_1458,test,1458.0,0,1.7621167e-05
+d1_1459,d1,0,wifi+bluetooth,d1_1459,test,1459.0,0,3.0307847e-06
+d1_1460,d1,0,bluetooth,d1_1460,test,1460.0,0,8.229752e-06
+d1_1461,d1,0,wifi+bluetooth,d1_1461,test,1461.0,0,1.0334257e-05
+d1_1462,d1,0,bluetooth,d1_1462,test,1462.0,0,8.8292614e-07
+d1_1463,d1,0,bluetooth,d1_1463,test,1463.0,0,4.400847e-07
+d1_1464,d1,0,bluetooth,d1_1464,test,1464.0,0,1.7354783e-07
+d1_1465,d1,0,bluetooth,d1_1465,test,1465.0,0,2.016219e-06
+d1_1466,d1,0,bluetooth,d1_1466,test,1466.0,0,2.4396059e-06
+d1_1467,d1,0,wifi+bluetooth,d1_1467,test,1467.0,0,1.8007812e-06
+d1_1468,d1,0,wifi+bluetooth,d1_1468,test,1468.0,0,9.00609e-06
+d1_1469,d1,0,wifi+bluetooth,d1_1469,test,1469.0,0,1.4959566e-05
+d1_1470,d1,0,bluetooth,d1_1470,test,1470.0,0,3.6628849e-06
+d1_1471,d1,0,bluetooth,d1_1471,test,1471.0,0,3.9695897e-06
+d1_1472,d1,0,bluetooth,d1_1472,test,1472.0,0,9.782214e-06
+d1_1473,d1,0,bluetooth,d1_1473,test,1473.0,0,1.6570269e-06
+d1_1474,d1,0,bluetooth,d1_1474,test,1474.0,0,1.7987988e-06
+d1_1475,d1,0,bluetooth,d1_1475,test,1475.0,0,6.203192e-06
+d1_1476,d1,0,bluetooth,d1_1476,test,1476.0,0,4.496938e-07
+d1_1477,d1,0,wifi+bluetooth,d1_1477,test,1477.0,0,3.4091095e-06
+d1_1478,d1,0,bluetooth,d1_1478,test,1478.0,0,1.3558068e-05
+d1_1479,d1,0,bluetooth,d1_1479,test,1479.0,0,7.019956e-05
+d1_1480,d1,0,wifi+bluetooth,d1_1480,test,1480.0,0,3.5606436e-07
+d1_1481,d1,0,bluetooth,d1_1481,test,1481.0,0,1.304562e-07
+d1_1482,d1,0,bluetooth,d1_1482,test,1482.0,0,1.0705731e-06
+d1_1483,d1,0,bluetooth,d1_1483,test,1483.0,0,2.422664e-05
+d1_1484,d1,0,bluetooth,d1_1484,test,1484.0,0,7.003611e-06
+d1_1485,d1,0,wifi+bluetooth,d1_1485,test,1485.0,0,2.5259891e-05
+d1_1486,d1,0,bluetooth,d1_1486,test,1486.0,0,4.4008806e-07
+d1_1487,d1,0,wifi+bluetooth,d1_1487,test,1487.0,0,1.0619587e-05
+d1_1488,d1,0,wifi+bluetooth,d1_1488,test,1488.0,0,2.4238732e-06
+d1_1489,d1,0,bluetooth,d1_1489,test,1489.0,0,2.324596e-06
+d1_1490,d1,0,bluetooth,d1_1490,test,1490.0,0,6.5257814e-07
+d1_1491,d1,0,bluetooth,d1_1491,test,1491.0,0,9.743157e-08
+d1_1492,d1,0,wifi+bluetooth,d1_1492,test,1492.0,0,7.825815e-06
+d1_1493,d1,0,bluetooth,d1_1493,test,1493.0,0,1.6666311e-06
+d1_1494,d1,0,bluetooth,d1_1494,test,1494.0,0,1.9484626e-06
+d1_1495,d1,0,bluetooth,d1_1495,test,1495.0,0,3.0212476e-07
+d1_1496,d1,0,bluetooth,d1_1496,test,1496.0,0,6.9535963e-07
+d1_1497,d1,0,wifi+bluetooth,d1_1497,test,1497.0,0,8.1879625e-06
+d1_1498,d1,0,bluetooth,d1_1498,test,1498.0,0,5.912748e-06
+d1_1499,d1,0,wifi+bluetooth,d1_1499,test,1499.0,0,1.9242358e-05
+d1_1500,d1,0,bluetooth,d1_1500,test,1500.0,0,5.324126e-07
+d1_1501,d1,0,bluetooth,d1_1501,test,1501.0,0,1.4217777e-06
+d1_1502,d1,0,wifi+bluetooth,d1_1502,test,1502.0,0,1.5526803e-06
+d1_1503,d1,0,bluetooth,d1_1503,test,1503.0,0,2.0811851e-06
+d1_1504,d1,0,wifi+bluetooth,d1_1504,test,1504.0,0,7.047456e-07
+d1_1505,d1,0,wifi+bluetooth,d1_1505,test,1505.0,0,4.2240176e-06
+d1_1506,d1,0,bluetooth,d1_1506,test,1506.0,0,1.2049259e-06
+d1_1507,d1,0,wifi+bluetooth,d1_1507,test,1507.0,0,2.7522603e-06
+d1_1508,d1,0,bluetooth,d1_1508,test,1508.0,0,7.5261664e-06
+d1_1509,d1,0,bluetooth,d1_1509,test,1509.0,0,2.2498207e-06
+d1_1510,d1,0,wifi+bluetooth,d1_1510,test,1510.0,0,1.0689826e-06
+d1_1511,d1,0,wifi+bluetooth,d1_1511,test,1511.0,0,4.249675e-06
+d1_1512,d1,0,wifi+bluetooth,d1_1512,test,1512.0,0,9.633996e-09
+d1_1513,d1,0,bluetooth,d1_1513,test,1513.0,0,2.56266e-07
+d1_1514,d1,0,bluetooth,d1_1514,test,1514.0,0,3.0741057e-06
+d1_1515,d1,0,bluetooth,d1_1515,test,1515.0,0,1.2114787e-05
+d1_1516,d1,0,bluetooth,d1_1516,test,1516.0,0,9.40788e-06
+d1_1517,d1,0,bluetooth,d1_1517,test,1517.0,0,2.3631358e-06
+d1_1518,d1,0,bluetooth,d1_1518,test,1518.0,0,4.738059e-06
+d1_1519,d1,0,wifi+bluetooth,d1_1519,test,1519.0,0,3.8878955e-08
+d1_1520,d1,0,wifi+bluetooth,d1_1520,test,1520.0,0,1.366282e-06
+d1_1521,d1,0,wifi+bluetooth,d1_1521,test,1521.0,0,3.757311e-06
+d1_1522,d1,0,wifi+bluetooth,d1_1522,test,1522.0,0,5.108396e-06
+d1_1523,d1,0,wifi+bluetooth,d1_1523,test,1523.0,0,1.0924487e-05
+d1_1524,d1,0,wifi+bluetooth,d1_1524,test,1524.0,0,2.3146076e-05
+d1_1525,d1,0,bluetooth,d1_1525,test,1525.0,0,6.467258e-07
+d1_1526,d1,0,wifi+bluetooth,d1_1526,test,1526.0,0,5.361922e-06
+d1_1527,d1,0,wifi+bluetooth,d1_1527,test,1527.0,0,5.7223984e-05
+d1_1528,d1,0,bluetooth,d1_1528,test,1528.0,0,6.2606523e-07
+d1_1529,d1,0,bluetooth,d1_1529,test,1529.0,0,9.716505e-07
+d1_1530,d1,0,wifi+bluetooth,d1_1530,test,1530.0,0,8.348841e-06
+d1_1531,d1,0,bluetooth,d1_1531,test,1531.0,0,8.954936e-06
+d1_1532,d1,0,wifi+bluetooth,d1_1532,test,1532.0,0,5.8474366e-06
+d1_1533,d1,0,wifi+bluetooth,d1_1533,test,1533.0,0,6.348788e-06
+d1_1534,d1,0,bluetooth,d1_1534,test,1534.0,0,2.327761e-05
+d1_1535,d1,0,bluetooth,d1_1535,test,1535.0,0,1.42338e-06
+d1_1536,d1,0,wifi+bluetooth,d1_1536,test,1536.0,0,6.606988e-07
+d1_1537,d1,0,bluetooth,d1_1537,test,1537.0,0,1.44166015e-05
+d1_1538,d1,0,bluetooth,d1_1538,test,1538.0,0,3.563157e-07
+d1_1539,d1,0,bluetooth,d1_1539,test,1539.0,0,1.4877527e-06
+d1_1540,d1,0,bluetooth,d1_1540,test,1540.0,0,1.1390061e-06
+d1_1541,d1,0,bluetooth,d1_1541,test,1541.0,0,4.0612076e-06
+d1_1542,d1,0,wifi+bluetooth,d1_1542,test,1542.0,0,2.345677e-05
+d1_1543,d1,0,wifi+bluetooth,d1_1543,test,1543.0,0,5.628598e-06
+d1_1544,d1,0,bluetooth,d1_1544,test,1544.0,0,1.0800993e-05
+d1_1545,d1,0,bluetooth,d1_1545,test,1545.0,0,2.7815074e-06
+d1_1546,d1,0,wifi+bluetooth,d1_1546,test,1546.0,0,3.619598e-05
+d1_1547,d1,0,wifi+bluetooth,d1_1547,test,1547.0,0,5.840745e-05
+d1_1548,d1,0,bluetooth,d1_1548,test,1548.0,0,5.286746e-07
+d1_1549,d1,0,bluetooth,d1_1549,test,1549.0,0,7.897092e-06
+d1_1550,d1,0,wifi+bluetooth,d1_1550,test,1550.0,0,3.4424368e-06
+d1_1551,d1,0,bluetooth,d1_1551,test,1551.0,0,1.8717606e-06
+d1_1552,d1,0,bluetooth,d1_1552,test,1552.0,0,4.3209033e-07
+d1_1553,d1,0,bluetooth,d1_1553,test,1553.0,0,4.0705999e-07
+d1_1554,d1,0,bluetooth,d1_1554,test,1554.0,0,3.187652e-05
+d1_1555,d1,0,wifi+bluetooth,d1_1555,test,1555.0,0,1.4381997e-05
+d1_1556,d1,0,bluetooth,d1_1556,test,1556.0,0,2.4037354e-06
+d1_1557,d1,0,wifi+bluetooth,d1_1557,test,1557.0,0,4.1050057e-06
+d1_1558,d1,0,wifi+bluetooth,d1_1558,test,1558.0,0,5.308902e-06
+d1_1559,d1,0,bluetooth,d1_1559,test,1559.0,0,4.0154505e-06
+d1_1560,d1,0,bluetooth,d1_1560,test,1560.0,0,3.2216792e-07
+d1_1561,d1,0,bluetooth,d1_1561,test,1561.0,0,1.3849022e-06
+d1_1562,d1,0,bluetooth,d1_1562,test,1562.0,0,3.0336532e-06
+d1_1563,d1,0,bluetooth,d1_1563,test,1563.0,0,5.0287194e-06
+d1_1564,d1,0,bluetooth,d1_1564,test,1564.0,0,2.2788192e-06
+d1_1565,d1,0,bluetooth,d1_1565,test,1565.0,0,1.7805806e-06
+d1_1566,d1,0,wifi+bluetooth,d1_1566,test,1566.0,0,2.4151143e-06
+d1_1567,d1,0,bluetooth,d1_1567,test,1567.0,0,4.5596e-06
+d1_1568,d1,0,bluetooth,d1_1568,test,1568.0,0,3.66894e-06
+d1_1569,d1,0,wifi+bluetooth,d1_1569,test,1569.0,0,1.7900505e-06
+d1_1570,d1,0,bluetooth,d1_1570,test,1570.0,0,2.0731072e-06
+d1_1571,d1,0,wifi+bluetooth,d1_1571,test,1571.0,0,4.42658e-06
+d1_1572,d1,0,bluetooth,d1_1572,test,1572.0,0,1.4027312e-06
+d1_1573,d1,0,wifi+bluetooth,d1_1573,test,1573.0,0,6.610047e-06
+d1_1574,d1,0,wifi+bluetooth,d1_1574,test,1574.0,0,3.0097613e-06
+d1_1575,d1,0,bluetooth,d1_1575,test,1575.0,0,1.6249962e-05
+d1_1576,d1,0,wifi+bluetooth,d1_1576,test,1576.0,0,2.1206717e-05
+d1_1577,d1,0,wifi+bluetooth,d1_1577,test,1577.0,0,6.8974114e-06
+d1_1578,d1,0,bluetooth,d1_1578,test,1578.0,0,3.653016e-07
+d1_1579,d1,0,bluetooth,d1_1579,test,1579.0,0,1.74301e-06
+d1_1580,d1,0,bluetooth,d1_1580,test,1580.0,0,9.491842e-06
+d1_1581,d1,0,bluetooth,d1_1581,test,1581.0,0,1.9580968e-06
+d1_1582,d1,0,bluetooth,d1_1582,test,1582.0,0,5.6187623e-06
+d1_1583,d1,0,bluetooth,d1_1583,test,1583.0,0,1.8873084e-06
+d1_1584,d1,0,bluetooth,d1_1584,test,1584.0,0,9.543085e-07
+d1_1585,d1,0,bluetooth,d1_1585,test,1585.0,0,6.847001e-06
+d1_1586,d1,0,bluetooth,d1_1586,test,1586.0,0,2.9997292e-07
+d1_1587,d1,0,wifi+bluetooth,d1_1587,test,1587.0,0,3.221279e-05
+d1_1588,d1,0,bluetooth,d1_1588,test,1588.0,0,6.001944e-07
+d1_1589,d1,0,wifi+bluetooth,d1_1589,test,1589.0,0,5.055388e-07
+d1_1590,d1,0,bluetooth,d1_1590,test,1590.0,0,2.5280184e-05
+noise_rf_0,rfuav_noise,0,rfnoise,FUTABA-T14SG,test,,1,0.9999435
+noise_rf_1,rfuav_noise,0,rfnoise,RadioMaster BOXER,test,,1,0.99998724
+noise_rf_2,rfuav_noise,0,rfnoise,RadioMaster BOXER,test,,1,0.99997866
+noise_rf_3,rfuav_noise,0,rfnoise,FUTABA-T14SG,test,,1,0.9995435
+noise_rf_4,rfuav_noise,0,rfnoise,FUTABA-T14SG,test,,1,0.99999905
+noise_rf_5,rfuav_noise,0,rfnoise,FLYSKY NV 14,test,,1,1.0
+noise_rf_6,rfuav_noise,0,rfnoise,FLYSKY NV 14,test,,1,1.0
+noise_rf_7,rfuav_noise,0,rfnoise,YunZhuo-H30,test,,1,0.9999933
+noise_rf_8,rfuav_noise,0,rfnoise,YunZhuo-H30,test,,1,0.9999987
+noise_rf_9,rfuav_noise,0,rfnoise,FUTABA-T14SG,test,,1,0.9999634
+noise_rf_10,rfuav_noise,0,rfnoise,FUTABA-T14SG,test,,1,0.9999913
+noise_rf_11,rfuav_noise,0,rfnoise,RadioMaster BOXER,test,,1,0.9999969
+noise_rf_12,rfuav_noise,0,rfnoise,FUTABA-T14SG,test,,1,0.9999429
+noise_rf_13,rfuav_noise,0,rfnoise,YunZhuo-H30,test,,1,0.99999607
+noise_rf_14,rfuav_noise,0,rfnoise,FUTABA-T14SG,test,,1,0.99997604
+noise_rf_15,rfuav_noise,0,rfnoise,RadioMaster BOXER,test,,1,0.9999894
+noise_rf_16,rfuav_noise,0,rfnoise,YunZhuo-H30,test,,1,0.99993336
+noise_rf_17,rfuav_noise,0,rfnoise,FUTABA-T14SG,test,,1,0.99999523
+noise_rf_18,rfuav_noise,0,rfnoise,FUTABA-T14SG,test,,1,0.9999324
+noise_rf_19,rfuav_noise,0,rfnoise,FLYSKY NV 14,test,,1,1.0
+noise_rf_20,rfuav_noise,0,rfnoise,YunZhuo-H30,test,,1,0.99993765
+noise_rf_21,rfuav_noise,0,rfnoise,FLYSKY NV 14,test,,1,1.0
+noise_rf_22,rfuav_noise,0,rfnoise,YunZhuo-H30,test,,1,0.99998784
+noise_rf_23,rfuav_noise,0,rfnoise,FUTABA-T14SG,test,,1,0.99999964
+noise_rf_24,rfuav_noise,0,rfnoise,FUTABA-T14SG,test,,1,0.99999297
+noise_rf_25,rfuav_noise,0,rfnoise,FUTABA-T14SG,test,,1,0.9999999
+noise_rf_26,rfuav_noise,0,rfnoise,YunZhuo-H30,test,,1,0.9999869
+noise_rf_27,rfuav_noise,0,rfnoise,FLYSKY NV 14,test,,1,0.9999999
+noise_rf_28,rfuav_noise,0,rfnoise,RadioMaster BOXER,test,,1,0.9999964
+noise_rf_29,rfuav_noise,0,rfnoise,FUTABA-T14SG,test,,1,0.99999976
+noise_rf_30,rfuav_noise,0,rfnoise,YunZhuo-H30,test,,1,0.9999399
+noise_rf_31,rfuav_noise,0,rfnoise,YunZhuo-H30,test,,1,0.9999864
+noise_rf_32,rfuav_noise,0,rfnoise,YunZhuo-H30,test,,1,0.9998723
+noise_rf_33,rfuav_noise,0,rfnoise,YunZhuo-H30,test,,1,0.99999964
+noise_rf_34,rfuav_noise,0,rfnoise,FLYSKY NV 14,test,,1,1.0
+noise_rf_35,rfuav_noise,0,rfnoise,YunZhuo-H30,test,,1,0.99994063
+noise_rf_36,rfuav_noise,0,rfnoise,FLYSKY NV 14,test,,1,1.0
+noise_rf_37,rfuav_noise,0,rfnoise,FUTABA-T14SG,test,,1,0.99999845
+noise_rf_38,rfuav_noise,0,rfnoise,FUTABA-T14SG,test,,1,0.9999999
+noise_rf_39,rfuav_noise,0,rfnoise,YunZhuo-H30,test,,1,0.99999857
+noise_rf_40,rfuav_noise,0,rfnoise,FLYSKY NV 14,test,,1,1.0
+noise_rf_41,rfuav_noise,0,rfnoise,FLYSKY NV 14,test,,1,1.0
+noise_rf_42,rfuav_noise,0,rfnoise,FUTABA-T14SG,test,,1,0.999998
+noise_rf_43,rfuav_noise,0,rfnoise,FUTABA-T14SG,test,,1,0.99839044
+noise_rf_44,rfuav_noise,0,rfnoise,FUTABA-T14SG,test,,1,0.9999335
+noise_rf_45,rfuav_noise,0,rfnoise,FUTABA-T14SG,test,,1,0.9996331
+noise_rf_46,rfuav_noise,0,rfnoise,RadioMaster BOXER,test,,1,0.99999833
+noise_rf_47,rfuav_noise,0,rfnoise,FUTABA-T14SG,test,,1,0.9999894
+noise_rf_48,rfuav_noise,0,rfnoise,FLYSKY NV 14,test,,1,1.0
+noise_rf_49,rfuav_noise,0,rfnoise,FUTABA-T14SG,test,,1,0.9999522
+noise_rf_50,rfuav_noise,0,rfnoise,FUTABA-T14SG,test,,1,0.99999976
+noise_rf_51,rfuav_noise,0,rfnoise,FLYSKY NV 14,test,,1,0.9999995
+noise_rf_52,rfuav_noise,0,rfnoise,FUTABA-T14SG,test,,1,0.99918276
+noise_rf_53,rfuav_noise,0,rfnoise,FUTABA-T14SG,test,,1,0.9999825
+noise_rf_54,rfuav_noise,0,rfnoise,FLYSKY NV 14,test,,1,1.0
+noise_rf_55,rfuav_noise,0,rfnoise,RadioMaster BOXER,test,,1,0.9999802
+noise_rf_56,rfuav_noise,0,rfnoise,FUTABA-T14SG,test,,1,0.99999976
+noise_rf_57,rfuav_noise,0,rfnoise,YunZhuo-H30,test,,1,0.99992895
+noise_rf_58,rfuav_noise,0,rfnoise,YunZhuo-H30,test,,1,0.9999827
+noise_rf_59,rfuav_noise,0,rfnoise,FUTABA-T14SG,test,,1,0.99999416
+noise_rf_60,rfuav_noise,0,rfnoise,YunZhuo-H30,test,,1,0.9999999
+noise_rf_61,rfuav_noise,0,rfnoise,RadioMaster BOXER,test,,1,0.9999027
+noise_rf_62,rfuav_noise,0,rfnoise,YunZhuo-H30,test,,1,0.999556
+noise_rf_63,rfuav_noise,0,rfnoise,FUTABA-T14SG,test,,1,0.9999919
+noise_rf_64,rfuav_noise,0,rfnoise,FUTABA-T14SG,test,,1,0.99999905
+noise_rf_65,rfuav_noise,0,rfnoise,FUTABA-T14SG,test,,1,0.99989593
+noise_rf_66,rfuav_noise,0,rfnoise,FUTABA-T14SG,test,,1,0.9999918
+noise_rf_67,rfuav_noise,0,rfnoise,RadioMaster BOXER,test,,1,0.99996305
+noise_rf_68,rfuav_noise,0,rfnoise,RadioMaster BOXER,test,,1,0.99993026
+noise_rf_69,rfuav_noise,0,rfnoise,YunZhuo-H30,test,,1,0.99998295
+noise_rf_70,rfuav_noise,0,rfnoise,RadioMaster BOXER,test,,1,0.9999999
+noise_rf_71,rfuav_noise,0,rfnoise,FUTABA-T14SG,test,,1,0.9992575
+noise_rf_72,rfuav_noise,0,rfnoise,YunZhuo-H30,test,,1,0.99999917
+noise_rf_73,rfuav_noise,0,rfnoise,YunZhuo-H30,test,,1,0.99998236
+noise_rf_74,rfuav_noise,0,rfnoise,YunZhuo-H30,test,,1,0.9999964
+noise_rf_75,rfuav_noise,0,rfnoise,FLYSKY NV 14,test,,1,0.9999999
+noise_rf_76,rfuav_noise,0,rfnoise,RadioMaster BOXER,test,,1,0.9999318
+noise_rf_77,rfuav_noise,0,rfnoise,FLYSKY NV 14,test,,1,1.0
+noise_rf_78,rfuav_noise,0,rfnoise,YunZhuo-H30,test,,1,0.99998736
+noise_rf_79,rfuav_noise,0,rfnoise,FLYSKY NV 14,test,,1,1.0
+noise_rf_80,rfuav_noise,0,rfnoise,FLYSKY NV 14,test,,1,1.0
+noise_rf_81,rfuav_noise,0,rfnoise,FLYSKY NV 14,test,,1,0.9999999
+noise_rf_82,rfuav_noise,0,rfnoise,YunZhuo-H30,test,,1,0.99965227
+noise_rf_83,rfuav_noise,0,rfnoise,FLYSKY NV 14,test,,1,1.0
+noise_rf_84,rfuav_noise,0,rfnoise,FUTABA-T14SG,test,,1,0.9999932
+noise_rf_85,rfuav_noise,0,rfnoise,FLYSKY NV 14,test,,1,1.0
+noise_rf_86,rfuav_noise,0,rfnoise,YunZhuo-H30,test,,1,0.99999976
+noise_rf_87,rfuav_noise,0,rfnoise,FUTABA-T14SG,test,,1,0.9994261
+noise_rf_88,rfuav_noise,0,rfnoise,YunZhuo-H30,test,,1,0.9999995
+noise_rf_89,rfuav_noise,0,rfnoise,FUTABA-T14SG,test,,1,0.99997556
+noise_rf_90,rfuav_noise,0,rfnoise,FUTABA-T14SG,test,,1,1.0
+noise_rf_91,rfuav_noise,0,rfnoise,YunZhuo-H30,test,,1,0.9999989
+noise_rf_92,rfuav_noise,0,rfnoise,FUTABA-T14SG,test,,1,0.9999596
+noise_rf_93,rfuav_noise,0,rfnoise,FLYSKY NV 14,test,,1,1.0
+noise_rf_94,rfuav_noise,0,rfnoise,FUTABA-T14SG,test,,1,0.99996936
+noise_rf_95,rfuav_noise,0,rfnoise,FUTABA-T14SG,test,,1,0.9986615
+noise_rf_96,rfuav_noise,0,rfnoise,YunZhuo-H30,test,,1,0.9999988
+noise_rf_97,rfuav_noise,0,rfnoise,FLYSKY NV 14,test,,1,1.0
+noise_rf_98,rfuav_noise,0,rfnoise,YunZhuo-H30,test,,1,0.99991393
+noise_rf_99,rfuav_noise,0,rfnoise,YunZhuo-H30,test,,1,0.9999312
+noise_rf_100,rfuav_noise,0,rfnoise,YunZhuo-H30,test,,1,0.99999785
+noise_rf_101,rfuav_noise,0,rfnoise,FUTABA-T14SG,test,,1,0.99975425
+noise_rf_102,rfuav_noise,0,rfnoise,FUTABA-T14SG,test,,1,0.9999989
+noise_rf_103,rfuav_noise,0,rfnoise,FUTABA-T14SG,test,,1,0.9999931
+noise_rf_104,rfuav_noise,0,rfnoise,FUTABA-T14SG,test,,1,0.9999982
+noise_rf_105,rfuav_noise,0,rfnoise,RadioMaster BOXER,test,,1,0.9999976
+noise_rf_106,rfuav_noise,0,rfnoise,YunZhuo-H30,test,,1,0.9999976
+noise_rf_107,rfuav_noise,0,rfnoise,FUTABA-T14SG,test,,1,0.99999833
+noise_rf_108,rfuav_noise,0,rfnoise,FLYSKY NV 14,test,,1,1.0
+noise_rf_109,rfuav_noise,0,rfnoise,RadioMaster BOXER,test,,1,0.9999999
+noise_rf_110,rfuav_noise,0,rfnoise,FUTABA-T14SG,test,,1,0.9997416
+noise_rf_111,rfuav_noise,0,rfnoise,FLYSKY NV 14,test,,1,1.0
+noise_rf_112,rfuav_noise,0,rfnoise,FUTABA-T14SG,test,,1,0.9999763
+noise_rf_113,rfuav_noise,0,rfnoise,FUTABA-T14SG,test,,1,0.9999987
+noise_rf_114,rfuav_noise,0,rfnoise,YunZhuo-H30,test,,1,0.9999964
+noise_rf_115,rfuav_noise,0,rfnoise,FUTABA-T14SG,test,,1,0.9999989
+noise_rf_116,rfuav_noise,0,rfnoise,FUTABA-T14SG,test,,1,0.99999976
+noise_rf_117,rfuav_noise,0,rfnoise,FUTABA-T14SG,test,,1,0.998635
+noise_rf_118,rfuav_noise,0,rfnoise,FUTABA-T14SG,test,,1,0.999997
+noise_rf_119,rfuav_noise,0,rfnoise,YunZhuo-H30,test,,1,0.9999784
+noise_rf_120,rfuav_noise,0,rfnoise,FUTABA-T14SG,test,,1,0.9999982
+noise_rf_121,rfuav_noise,0,rfnoise,YunZhuo-H30,test,,1,0.9999995
+noise_rf_122,rfuav_noise,0,rfnoise,FUTABA-T14SG,test,,1,0.9998802
+noise_rf_123,rfuav_noise,0,rfnoise,FLYSKY NV 14,test,,1,0.9999999
+noise_rf_124,rfuav_noise,0,rfnoise,YunZhuo-H30,test,,1,0.99999166
+noise_rf_125,rfuav_noise,0,rfnoise,FUTABA-T14SG,test,,1,0.9999999
+noise_rf_126,rfuav_noise,0,rfnoise,YunZhuo-H30,test,,1,0.99999976
+noise_rf_127,rfuav_noise,0,rfnoise,YunZhuo-H30,test,,1,0.9999857
+noise_rf_128,rfuav_noise,0,rfnoise,YunZhuo-H30,test,,1,0.99999857
+noise_rf_129,rfuav_noise,0,rfnoise,YunZhuo-H30,test,,1,0.99996114
+noise_rf_130,rfuav_noise,0,rfnoise,FUTABA-T14SG,test,,1,0.99985063
+noise_rf_131,rfuav_noise,0,rfnoise,RadioMaster BOXER,test,,1,0.9999906
+noise_rf_132,rfuav_noise,0,rfnoise,RadioMaster BOXER,test,,1,0.99996483
+noise_rf_133,rfuav_noise,0,rfnoise,FUTABA-T14SG,test,,1,1.0
+noise_rf_134,rfuav_noise,0,rfnoise,RadioMaster BOXER,test,,1,0.99972266
+noise_rf_135,rfuav_noise,0,rfnoise,FLYSKY NV 14,test,,1,0.9999999
+noise_rf_136,rfuav_noise,0,rfnoise,FUTABA-T14SG,test,,1,0.99993193
+noise_rf_137,rfuav_noise,0,rfnoise,FUTABA-T14SG,test,,1,0.99999976
+noise_rf_138,rfuav_noise,0,rfnoise,FLYSKY NV 14,test,,1,1.0
+noise_rf_139,rfuav_noise,0,rfnoise,FUTABA-T14SG,test,,1,0.99996936
+noise_rf_140,rfuav_noise,0,rfnoise,FUTABA-T14SG,test,,1,0.998544
+noise_rf_141,rfuav_noise,0,rfnoise,FLYSKY NV 14,test,,1,0.99999976
+noise_rf_142,rfuav_noise,0,rfnoise,YunZhuo-H30,test,,1,0.9999994
+noise_rf_143,rfuav_noise,0,rfnoise,FUTABA-T14SG,test,,1,0.99999917
+noise_rf_144,rfuav_noise,0,rfnoise,RadioMaster BOXER,test,,1,0.9999968
+noise_rf_145,rfuav_noise,0,rfnoise,FLYSKY NV 14,test,,1,1.0
+noise_rf_146,rfuav_noise,0,rfnoise,FLYSKY NV 14,test,,1,1.0
+noise_rf_147,rfuav_noise,0,rfnoise,FUTABA-T14SG,test,,1,0.9999995
+noise_rf_148,rfuav_noise,0,rfnoise,FUTABA-T14SG,test,,1,0.9999863
+noise_rf_149,rfuav_noise,0,rfnoise,RadioMaster BOXER,test,,1,1.0
+noise_rf_150,rfuav_noise,0,rfnoise,FUTABA-T14SG,test,,1,0.9999975
+noise_rf_151,rfuav_noise,0,rfnoise,FLYSKY NV 14,test,,1,1.0
+noise_rf_152,rfuav_noise,0,rfnoise,YunZhuo-H30,test,,1,0.9999988
+noise_rf_153,rfuav_noise,0,rfnoise,FLYSKY NV 14,test,,1,1.0
+noise_rf_154,rfuav_noise,0,rfnoise,FUTABA-T14SG,test,,1,0.9999964
+noise_rf_155,rfuav_noise,0,rfnoise,FUTABA-T14SG,test,,1,0.99984026
+noise_rf_156,rfuav_noise,0,rfnoise,FUTABA-T14SG,test,,1,0.9999397
+noise_rf_157,rfuav_noise,0,rfnoise,YunZhuo-H30,test,,1,0.99999356
+noise_rf_158,rfuav_noise,0,rfnoise,RadioMaster BOXER,test,,1,1.0
+noise_rf_159,rfuav_noise,0,rfnoise,RadioMaster BOXER,test,,1,1.0
+noise_rf_160,rfuav_noise,0,rfnoise,FLYSKY NV 14,test,,1,1.0
+noise_rf_161,rfuav_noise,0,rfnoise,FUTABA-T14SG,test,,1,0.9999951
+noise_rf_162,rfuav_noise,0,rfnoise,YunZhuo-H30,test,,1,0.9999684
+noise_rf_163,rfuav_noise,0,rfnoise,FUTABA-T14SG,test,,1,0.9998491
+noise_rf_164,rfuav_noise,0,rfnoise,YunZhuo-H30,test,,1,0.9999896
+noise_rf_165,rfuav_noise,0,rfnoise,FUTABA-T14SG,test,,1,0.999992
+noise_rf_166,rfuav_noise,0,rfnoise,FUTABA-T14SG,test,,1,0.9999982
+noise_rf_167,rfuav_noise,0,rfnoise,FLYSKY NV 14,test,,1,1.0
+noise_rf_168,rfuav_noise,0,rfnoise,YunZhuo-H30,test,,1,0.99999964
+noise_rf_169,rfuav_noise,0,rfnoise,RadioMaster BOXER,test,,1,0.9999275
+noise_rf_170,rfuav_noise,0,rfnoise,RadioMaster BOXER,test,,1,0.9999999
+noise_rf_171,rfuav_noise,0,rfnoise,FUTABA-T14SG,test,,1,0.9999424
+noise_rf_172,rfuav_noise,0,rfnoise,FUTABA-T14SG,test,,1,0.9999993
+noise_rf_173,rfuav_noise,0,rfnoise,YunZhuo-H30,test,,1,0.99997914
+noise_rf_174,rfuav_noise,0,rfnoise,FUTABA-T14SG,test,,1,0.9998379
+noise_rf_175,rfuav_noise,0,rfnoise,FUTABA-T14SG,test,,1,0.99999034
+noise_rf_176,rfuav_noise,0,rfnoise,FLYSKY NV 14,test,,1,1.0
+noise_rf_177,rfuav_noise,0,rfnoise,FUTABA-T14SG,test,,1,0.9996536
+noise_rf_178,rfuav_noise,0,rfnoise,FLYSKY NV 14,test,,1,1.0
+noise_rf_179,rfuav_noise,0,rfnoise,FUTABA-T14SG,test,,1,0.9981489
+noise_rf_180,rfuav_noise,0,rfnoise,YunZhuo-H30,test,,1,0.99999917
+noise_rf_181,rfuav_noise,0,rfnoise,FUTABA-T14SG,test,,1,0.999998
+noise_rf_182,rfuav_noise,0,rfnoise,FUTABA-T14SG,test,,1,0.9992236
+noise_rf_183,rfuav_noise,0,rfnoise,FUTABA-T14SG,test,,1,0.9998217
+noise_rf_184,rfuav_noise,0,rfnoise,YunZhuo-H30,test,,1,0.99998546
+noise_rf_185,rfuav_noise,0,rfnoise,FUTABA-T14SG,test,,1,0.9999932
+noise_rf_186,rfuav_noise,0,rfnoise,FUTABA-T14SG,test,,1,0.99982363
+noise_rf_187,rfuav_noise,0,rfnoise,YunZhuo-H30,test,,1,0.9999956
+noise_rf_188,rfuav_noise,0,rfnoise,FLYSKY NV 14,test,,1,1.0
+noise_rf_189,rfuav_noise,0,rfnoise,YunZhuo-H30,test,,1,0.9999653
+noise_rf_190,rfuav_noise,0,rfnoise,RadioMaster BOXER,test,,1,1.0
+noise_rf_191,rfuav_noise,0,rfnoise,YunZhuo-H30,test,,1,0.9998851
+noise_rf_192,rfuav_noise,0,rfnoise,YunZhuo-H30,test,,1,0.9999218
+noise_rf_193,rfuav_noise,0,rfnoise,YunZhuo-H30,test,,1,0.99999523
+noise_rf_194,rfuav_noise,0,rfnoise,RadioMaster BOXER,test,,1,0.9999943
+noise_rf_195,rfuav_noise,0,rfnoise,FUTABA-T14SG,test,,1,0.9999888
+noise_rf_196,rfuav_noise,0,rfnoise,FUTABA-T14SG,test,,1,0.9950276
+noise_rf_197,rfuav_noise,0,rfnoise,FLYSKY NV 14,test,,1,1.0
+noise_rf_198,rfuav_noise,0,rfnoise,FUTABA-T14SG,test,,1,0.99999917
+noise_rf_199,rfuav_noise,0,rfnoise,FUTABA-T14SG,test,,1,0.9999995
+noise_rf_200,rfuav_noise,0,rfnoise,FUTABA-T14SG,test,,1,0.9999814
+noise_rf_201,rfuav_noise,0,rfnoise,FUTABA-T14SG,test,,1,0.9999989
+noise_rf_202,rfuav_noise,0,rfnoise,FLYSKY NV 14,test,,1,1.0
+noise_rf_203,rfuav_noise,0,rfnoise,YunZhuo-H30,test,,1,0.99993896
+noise_rf_204,rfuav_noise,0,rfnoise,RadioMaster BOXER,test,,1,0.9999995
+noise_rf_205,rfuav_noise,0,rfnoise,RadioMaster BOXER,test,,1,0.9999962
+noise_rf_206,rfuav_noise,0,rfnoise,FUTABA-T14SG,test,,1,0.9999523
+noise_rf_207,rfuav_noise,0,rfnoise,FUTABA-T14SG,test,,1,0.9997696
+noise_rf_208,rfuav_noise,0,rfnoise,YunZhuo-H30,test,,1,0.9999933
+noise_rf_209,rfuav_noise,0,rfnoise,RadioMaster BOXER,test,,1,0.99999547
+noise_rf_210,rfuav_noise,0,rfnoise,FUTABA-T14SG,test,,1,0.9999839
+noise_rf_211,rfuav_noise,0,rfnoise,FUTABA-T14SG,test,,1,0.99775934
+noise_rf_212,rfuav_noise,0,rfnoise,YunZhuo-H30,test,,1,1.0
+noise_rf_213,rfuav_noise,0,rfnoise,FUTABA-T14SG,test,,1,1.0
+noise_rf_214,rfuav_noise,0,rfnoise,FLYSKY NV 14,test,,1,0.9999999
+noise_rf_215,rfuav_noise,0,rfnoise,FUTABA-T14SG,test,,1,0.9999958
+noise_rf_216,rfuav_noise,0,rfnoise,RadioMaster BOXER,test,,1,0.9999485
+noise_rf_217,rfuav_noise,0,rfnoise,FUTABA-T14SG,test,,1,0.9998271
+noise_rf_218,rfuav_noise,0,rfnoise,YunZhuo-H30,test,,1,0.99999845
+noise_rf_219,rfuav_noise,0,rfnoise,FLYSKY NV 14,test,,1,1.0
+noise_rf_220,rfuav_noise,0,rfnoise,RadioMaster BOXER,test,,1,0.9999056
+noise_rf_221,rfuav_noise,0,rfnoise,FUTABA-T14SG,test,,1,0.9999994
+noise_rf_222,rfuav_noise,0,rfnoise,RadioMaster BOXER,test,,1,1.0
+noise_rf_223,rfuav_noise,0,rfnoise,YunZhuo-H30,test,,1,0.9999999
+noise_rf_224,rfuav_noise,0,rfnoise,YunZhuo-H30,test,,1,0.9999993
+noise_rf_225,rfuav_noise,0,rfnoise,YunZhuo-H30,test,,1,0.9997968
+noise_rf_226,rfuav_noise,0,rfnoise,FUTABA-T14SG,test,,1,0.9998603
+noise_rf_227,rfuav_noise,0,rfnoise,FUTABA-T14SG,test,,1,0.9999964
+noise_rf_228,rfuav_noise,0,rfnoise,YunZhuo-H30,test,,1,0.9999957
+noise_rf_229,rfuav_noise,0,rfnoise,FUTABA-T14SG,test,,1,0.99997425
+noise_rf_230,rfuav_noise,0,rfnoise,FUTABA-T14SG,test,,1,0.99999964
+noise_rf_231,rfuav_noise,0,rfnoise,RadioMaster BOXER,test,,1,0.99994516
+noise_rf_232,rfuav_noise,0,rfnoise,FLYSKY NV 14,test,,1,1.0
+noise_rf_233,rfuav_noise,0,rfnoise,FLYSKY NV 14,test,,1,1.0
+noise_rf_234,rfuav_noise,0,rfnoise,FUTABA-T14SG,test,,1,0.99989593
+noise_rf_235,rfuav_noise,0,rfnoise,FLYSKY NV 14,test,,1,1.0
+noise_rf_236,rfuav_noise,0,rfnoise,RadioMaster BOXER,test,,1,0.9999994
+noise_rf_237,rfuav_noise,0,rfnoise,FLYSKY NV 14,test,,1,0.99999976
+noise_rf_238,rfuav_noise,0,rfnoise,YunZhuo-H30,test,,1,0.9999958
+noise_rf_239,rfuav_noise,0,rfnoise,YunZhuo-H30,test,,1,0.9999989
+noise_rf_240,rfuav_noise,0,rfnoise,YunZhuo-H30,test,,1,0.9999969
+noise_rf_241,rfuav_noise,0,rfnoise,FLYSKY NV 14,test,,1,0.9999999
+noise_rf_242,rfuav_noise,0,rfnoise,FUTABA-T14SG,test,,1,0.999225
+noise_rf_243,rfuav_noise,0,rfnoise,FLYSKY NV 14,test,,1,1.0
+noise_rf_244,rfuav_noise,0,rfnoise,YunZhuo-H30,test,,1,0.9999989
+noise_rf_245,rfuav_noise,0,rfnoise,FLYSKY NV 14,test,,1,1.0
+noise_rf_246,rfuav_noise,0,rfnoise,FUTABA-T14SG,test,,1,0.9935422
+noise_rf_247,rfuav_noise,0,rfnoise,RadioMaster BOXER,test,,1,0.9999989
+noise_rf_248,rfuav_noise,0,rfnoise,FLYSKY NV 14,test,,1,0.9999999
+noise_rf_249,rfuav_noise,0,rfnoise,FUTABA-T14SG,test,,1,0.9999995
+noise_rf_250,rfuav_noise,0,rfnoise,FUTABA-T14SG,test,,1,0.99994004
+noise_rf_251,rfuav_noise,0,rfnoise,RadioMaster BOXER,test,,1,0.9999932
+noise_rf_252,rfuav_noise,0,rfnoise,RadioMaster BOXER,test,,1,0.9999974
+noise_rf_253,rfuav_noise,0,rfnoise,RadioMaster BOXER,test,,1,0.9999492
+noise_rf_254,rfuav_noise,0,rfnoise,FUTABA-T14SG,test,,1,0.9999994
+noise_rf_255,rfuav_noise,0,rfnoise,FUTABA-T14SG,test,,1,0.99999404
+noise_rf_256,rfuav_noise,0,rfnoise,YunZhuo-H30,test,,1,0.99999976
+noise_rf_257,rfuav_noise,0,rfnoise,FUTABA-T14SG,test,,1,1.0
+noise_rf_258,rfuav_noise,0,rfnoise,FUTABA-T14SG,test,,1,0.9999949
+noise_rf_259,rfuav_noise,0,rfnoise,FUTABA-T14SG,test,,1,0.99998295
+noise_rf_260,rfuav_noise,0,rfnoise,RadioMaster BOXER,test,,1,0.99999297
+noise_rf_261,rfuav_noise,0,rfnoise,FUTABA-T14SG,test,,1,0.99996984
+noise_rf_262,rfuav_noise,0,rfnoise,FUTABA-T14SG,test,,1,0.9999865
+noise_rf_263,rfuav_noise,0,rfnoise,FLYSKY NV 14,test,,1,0.9999999
+noise_rf_264,rfuav_noise,0,rfnoise,FUTABA-T14SG,test,,1,0.9999975
+noise_rf_265,rfuav_noise,0,rfnoise,YunZhuo-H30,test,,1,0.9999987
+noise_rf_266,rfuav_noise,0,rfnoise,FLYSKY NV 14,test,,1,0.999984
+noise_rf_267,rfuav_noise,0,rfnoise,FLYSKY NV 14,test,,1,1.0
+noise_rf_268,rfuav_noise,0,rfnoise,FUTABA-T14SG,test,,1,0.999951
+noise_rf_269,rfuav_noise,0,rfnoise,RadioMaster BOXER,test,,1,0.9999995
+noise_rf_270,rfuav_noise,0,rfnoise,FLYSKY NV 14,test,,1,1.0
+noise_rf_271,rfuav_noise,0,rfnoise,YunZhuo-H30,test,,1,0.9999497
+noise_rf_272,rfuav_noise,0,rfnoise,YunZhuo-H30,test,,1,0.99998856
+noise_rf_273,rfuav_noise,0,rfnoise,YunZhuo-H30,test,,1,0.9999951
+noise_rf_274,rfuav_noise,0,rfnoise,FUTABA-T14SG,test,,1,0.99998045
+noise_rf_275,rfuav_noise,0,rfnoise,FUTABA-T14SG,test,,1,0.9999659
+noise_rf_276,rfuav_noise,0,rfnoise,YunZhuo-H30,test,,1,0.9999964
+noise_rf_277,rfuav_noise,0,rfnoise,FUTABA-T14SG,test,,1,0.99999917
+noise_rf_278,rfuav_noise,0,rfnoise,RadioMaster BOXER,test,,1,0.99999976
+noise_rf_279,rfuav_noise,0,rfnoise,FUTABA-T14SG,test,,1,0.9999602
+noise_rf_280,rfuav_noise,0,rfnoise,FUTABA-T14SG,test,,1,1.0
+noise_rf_281,rfuav_noise,0,rfnoise,FUTABA-T14SG,test,,1,0.9999901
+noise_rf_282,rfuav_noise,0,rfnoise,FLYSKY NV 14,test,,1,1.0
+noise_rf_283,rfuav_noise,0,rfnoise,FUTABA-T14SG,test,,1,0.9999007
+noise_rf_284,rfuav_noise,0,rfnoise,RadioMaster BOXER,test,,1,0.99998915
+noise_rf_285,rfuav_noise,0,rfnoise,FUTABA-T14SG,test,,1,0.9985201
+noise_rf_286,rfuav_noise,0,rfnoise,FLYSKY NV 14,test,,1,1.0
+noise_rf_287,rfuav_noise,0,rfnoise,RadioMaster BOXER,test,,1,0.999998
+noise_rf_288,rfuav_noise,0,rfnoise,FUTABA-T14SG,test,,1,0.9997305
+noise_rf_289,rfuav_noise,0,rfnoise,FUTABA-T14SG,test,,1,0.99988794
+noise_rf_290,rfuav_noise,0,rfnoise,YunZhuo-H30,test,,1,0.99999964
+noise_rf_291,rfuav_noise,0,rfnoise,YunZhuo-H30,test,,1,0.999997
+noise_rf_292,rfuav_noise,0,rfnoise,FLYSKY NV 14,test,,1,1.0
+noise_rf_293,rfuav_noise,0,rfnoise,YunZhuo-H30,test,,1,0.99999416
+noise_rf_294,rfuav_noise,0,rfnoise,YunZhuo-H30,test,,1,0.99999166
+noise_rf_295,rfuav_noise,0,rfnoise,YunZhuo-H30,test,,1,0.9999087
+noise_rf_296,rfuav_noise,0,rfnoise,FUTABA-T14SG,test,,1,0.99999976
+noise_rf_297,rfuav_noise,0,rfnoise,FUTABA-T14SG,test,,1,0.99998474
+noise_rf_298,rfuav_noise,0,rfnoise,RadioMaster BOXER,test,,1,0.9999535
+noise_rf_299,rfuav_noise,0,rfnoise,RadioMaster BOXER,test,,1,0.99999547
+noise_rf_300,rfuav_noise,0,rfnoise,YunZhuo-H30,test,,1,1.0
+noise_rf_301,rfuav_noise,0,rfnoise,FUTABA-T14SG,test,,1,0.9999995
+noise_rf_302,rfuav_noise,0,rfnoise,FLYSKY NV 14,test,,1,1.0
+noise_rf_303,rfuav_noise,0,rfnoise,FUTABA-T14SG,test,,1,0.9998411
+noise_rf_304,rfuav_noise,0,rfnoise,YunZhuo-H30,test,,1,0.999948
+noise_rf_305,rfuav_noise,0,rfnoise,YunZhuo-H30,test,,1,0.99999964
+noise_rf_306,rfuav_noise,0,rfnoise,FUTABA-T14SG,test,,1,0.99999833
+noise_rf_307,rfuav_noise,0,rfnoise,YunZhuo-H30,test,,1,0.9999796
+noise_rf_308,rfuav_noise,0,rfnoise,FUTABA-T14SG,test,,1,0.99984944
+noise_rf_309,rfuav_noise,0,rfnoise,FLYSKY NV 14,test,,1,1.0
+noise_rf_310,rfuav_noise,0,rfnoise,FUTABA-T14SG,test,,1,0.9999999
+noise_rf_311,rfuav_noise,0,rfnoise,FUTABA-T14SG,test,,1,0.99999523
+noise_rf_312,rfuav_noise,0,rfnoise,FLYSKY NV 14,test,,1,1.0
+noise_rf_313,rfuav_noise,0,rfnoise,FLYSKY NV 14,test,,1,1.0
+noise_rf_314,rfuav_noise,0,rfnoise,RadioMaster BOXER,test,,1,0.9999522
+noise_rf_315,rfuav_noise,0,rfnoise,FUTABA-T14SG,test,,1,0.99999785
+noise_rf_316,rfuav_noise,0,rfnoise,FLYSKY NV 14,test,,1,1.0
+noise_rf_317,rfuav_noise,0,rfnoise,YunZhuo-H30,test,,1,0.99998343
+noise_rf_318,rfuav_noise,0,rfnoise,RadioMaster BOXER,test,,1,0.99999964
+noise_rf_319,rfuav_noise,0,rfnoise,FUTABA-T14SG,test,,1,0.9999763
+noise_rf_320,rfuav_noise,0,rfnoise,YunZhuo-H30,test,,1,0.99999976
+noise_rf_321,rfuav_noise,0,rfnoise,YunZhuo-H30,test,,1,0.9999999
+noise_rf_322,rfuav_noise,0,rfnoise,FUTABA-T14SG,test,,1,0.9999989
+noise_rf_323,rfuav_noise,0,rfnoise,FUTABA-T14SG,test,,1,0.9999379
+noise_rf_324,rfuav_noise,0,rfnoise,YunZhuo-H30,test,,1,0.9999989
+noise_rf_325,rfuav_noise,0,rfnoise,FUTABA-T14SG,test,,1,0.99999917
+noise_rf_326,rfuav_noise,0,rfnoise,YunZhuo-H30,test,,1,0.99999106
+noise_rf_327,rfuav_noise,0,rfnoise,WFLY ET16S,test,,1,0.9999964
+noise_rf_328,rfuav_noise,0,rfnoise,RadioMaster BOXER,test,,1,0.9999932
+noise_rf_329,rfuav_noise,0,rfnoise,FLYSKY NV 14,test,,1,1.0
+noise_rf_330,rfuav_noise,0,rfnoise,FLYSKY NV 14,test,,1,1.0
+noise_rf_331,rfuav_noise,0,rfnoise,FUTABA-T14SG,test,,1,0.9999676
+noise_rf_332,rfuav_noise,0,rfnoise,FLYSKY NV 14,test,,1,0.9999999
+noise_rf_333,rfuav_noise,0,rfnoise,YunZhuo-H30,test,,1,1.0
+noise_rf_334,rfuav_noise,0,rfnoise,FUTABA-T14SG,test,,1,0.99998784
+noise_rf_335,rfuav_noise,0,rfnoise,YunZhuo-H30,test,,1,0.9999993
+noise_rf_336,rfuav_noise,0,rfnoise,FUTABA-T14SG,test,,1,0.9998167
+noise_rf_337,rfuav_noise,0,rfnoise,FLYSKY NV 14,test,,1,1.0
+noise_rf_338,rfuav_noise,0,rfnoise,FLYSKY NV 14,test,,1,1.0
+noise_rf_339,rfuav_noise,0,rfnoise,YunZhuo-H30,test,,1,0.9999825
+noise_rf_340,rfuav_noise,0,rfnoise,FUTABA-T14SG,test,,1,0.9996939
+noise_rf_341,rfuav_noise,0,rfnoise,YunZhuo-H30,test,,1,0.9999864
+noise_rf_342,rfuav_noise,0,rfnoise,FLYSKY NV 14,test,,1,1.0
+noise_rf_343,rfuav_noise,0,rfnoise,FLYSKY NV 14,test,,1,1.0
+noise_rf_344,rfuav_noise,0,rfnoise,FUTABA-T14SG,test,,1,0.99968326
+noise_rf_345,rfuav_noise,0,rfnoise,YunZhuo-H30,test,,1,0.99999917
+noise_rf_346,rfuav_noise,0,rfnoise,RadioMaster BOXER,test,,1,0.99999976
+noise_rf_347,rfuav_noise,0,rfnoise,FUTABA-T14SG,test,,1,0.99984694
+noise_rf_348,rfuav_noise,0,rfnoise,FUTABA-T14SG,test,,1,0.9997938
+noise_rf_349,rfuav_noise,0,rfnoise,YunZhuo-H30,test,,1,0.9999999
+noise_rf_350,rfuav_noise,0,rfnoise,FUTABA-T14SG,test,,1,0.99999726
+noise_rf_351,rfuav_noise,0,rfnoise,FUTABA-T14SG,test,,1,0.9998777
+noise_rf_352,rfuav_noise,0,rfnoise,YunZhuo-H30,test,,1,0.9999938
+noise_rf_353,rfuav_noise,0,rfnoise,FLYSKY NV 14,test,,1,1.0
+noise_rf_354,rfuav_noise,0,rfnoise,FUTABA-T14SG,test,,1,0.9997657
+noise_rf_355,rfuav_noise,0,rfnoise,FUTABA-T14SG,test,,1,0.9999994
+noise_rf_356,rfuav_noise,0,rfnoise,FUTABA-T14SG,test,,1,0.9999926
+noise_rf_357,rfuav_noise,0,rfnoise,FUTABA-T14SG,test,,1,0.99993134
+noise_rf_358,rfuav_noise,0,rfnoise,FUTABA-T14SG,test,,1,0.99999857
+noise_rf_359,rfuav_noise,0,rfnoise,FLYSKY NV 14,test,,1,0.99999976
+noise_rf_360,rfuav_noise,0,rfnoise,RadioMaster BOXER,test,,1,0.9999987
+noise_rf_361,rfuav_noise,0,rfnoise,FUTABA-T14SG,test,,1,0.9999902
+noise_rf_362,rfuav_noise,0,rfnoise,YunZhuo-H30,test,,1,0.99998915
+noise_rf_363,rfuav_noise,0,rfnoise,FLYSKY NV 14,test,,1,1.0
+noise_rf_364,rfuav_noise,0,rfnoise,FUTABA-T14SG,test,,1,0.9999298
+noise_rf_365,rfuav_noise,0,rfnoise,YunZhuo-H30,test,,1,0.99998856
+noise_rf_366,rfuav_noise,0,rfnoise,FUTABA-T14SG,test,,1,0.99982566
+noise_rf_367,rfuav_noise,0,rfnoise,YunZhuo-H30,test,,1,0.9999995
+noise_rf_368,rfuav_noise,0,rfnoise,FLYSKY NV 14,test,,1,1.0
+noise_rf_369,rfuav_noise,0,rfnoise,FUTABA-T14SG,test,,1,0.99999917
+noise_rf_370,rfuav_noise,0,rfnoise,RadioMaster BOXER,test,,1,0.999956
+noise_rf_371,rfuav_noise,0,rfnoise,RadioMaster BOXER,test,,1,0.99999905
+noise_rf_372,rfuav_noise,0,rfnoise,FLYSKY NV 14,test,,1,1.0
+noise_rf_373,rfuav_noise,0,rfnoise,FUTABA-T14SG,test,,1,0.999997
+noise_rf_374,rfuav_noise,0,rfnoise,FUTABA-T14SG,test,,1,1.0
+noise_rf_375,rfuav_noise,0,rfnoise,FUTABA-T14SG,test,,1,0.99909735
+noise_rf_376,rfuav_noise,0,rfnoise,YunZhuo-H30,test,,1,0.99998736
+noise_rf_377,rfuav_noise,0,rfnoise,FLYSKY NV 14,test,,1,0.9999999
+noise_rf_378,rfuav_noise,0,rfnoise,FUTABA-T14SG,test,,1,0.9989215
+noise_rf_379,rfuav_noise,0,rfnoise,RadioMaster BOXER,test,,1,0.9999995
+noise_rf_380,rfuav_noise,0,rfnoise,RadioMaster BOXER,test,,1,0.9999857
+noise_rf_381,rfuav_noise,0,rfnoise,RadioMaster BOXER,test,,1,0.9999974
+noise_rf_382,rfuav_noise,0,rfnoise,FLYSKY NV 14,test,,1,0.9999999
+noise_rf_383,rfuav_noise,0,rfnoise,FUTABA-T14SG,test,,1,0.9999964
+noise_rf_384,rfuav_noise,0,rfnoise,FUTABA-T14SG,test,,1,0.9999999
+noise_rf_385,rfuav_noise,0,rfnoise,RadioMaster BOXER,test,,1,0.9999567
+noise_rf_386,rfuav_noise,0,rfnoise,FUTABA-T14SG,test,,1,0.9999918
+noise_rf_387,rfuav_noise,0,rfnoise,FUTABA-T14SG,test,,1,0.9999994
+noise_rf_388,rfuav_noise,0,rfnoise,FUTABA-T14SG,test,,1,1.0
+noise_rf_389,rfuav_noise,0,rfnoise,FUTABA-T14SG,test,,1,0.9999751
+noise_rf_390,rfuav_noise,0,rfnoise,FUTABA-T14SG,test,,1,0.9999949
+noise_rf_391,rfuav_noise,0,rfnoise,YunZhuo-H30,test,,1,0.9999999
+noise_rf_392,rfuav_noise,0,rfnoise,FUTABA-T14SG,test,,1,0.99284405
+noise_rf_393,rfuav_noise,0,rfnoise,YunZhuo-H30,test,,1,0.9999739
+noise_rf_394,rfuav_noise,0,rfnoise,FLYSKY NV 14,test,,1,1.0
+noise_rf_395,rfuav_noise,0,rfnoise,FUTABA-T14SG,test,,1,1.0
+noise_rf_396,rfuav_noise,0,rfnoise,FUTABA-T14SG,test,,1,0.9999993
+noise_rf_397,rfuav_noise,0,rfnoise,RadioMaster BOXER,test,,1,0.9998561
+noise_rf_398,rfuav_noise,0,rfnoise,FUTABA-T14SG,test,,1,0.99993324
+noise_rf_399,rfuav_noise,0,rfnoise,FUTABA-T14SG,test,,1,0.99999416
+noise_rf_400,rfuav_noise,0,rfnoise,FUTABA-T14SG,test,,1,0.99999976
+noise_rf_401,rfuav_noise,0,rfnoise,FUTABA-T14SG,test,,1,0.9997023
+noise_rf_402,rfuav_noise,0,rfnoise,RadioMaster BOXER,test,,1,0.9999994
+noise_rf_403,rfuav_noise,0,rfnoise,FUTABA-T14SG,test,,1,0.99999046
+noise_rf_404,rfuav_noise,0,rfnoise,YunZhuo-H30,test,,1,0.99999833
+noise_rf_405,rfuav_noise,0,rfnoise,FLYSKY NV 14,test,,1,1.0
+noise_rf_406,rfuav_noise,0,rfnoise,YunZhuo-H30,test,,1,0.99999964
+noise_rf_407,rfuav_noise,0,rfnoise,FLYSKY NV 14,test,,1,1.0
+noise_rf_408,rfuav_noise,0,rfnoise,FUTABA-T14SG,test,,1,0.9997247
+noise_rf_409,rfuav_noise,0,rfnoise,YunZhuo-H30,test,,1,0.99995077
+noise_rf_410,rfuav_noise,0,rfnoise,FLYSKY NV 14,test,,1,1.0
+noise_rf_411,rfuav_noise,0,rfnoise,FUTABA-T14SG,test,,1,0.9999875
+noise_rf_412,rfuav_noise,0,rfnoise,YunZhuo-H30,test,,1,0.9999995
+noise_rf_413,rfuav_noise,0,rfnoise,RadioMaster BOXER,test,,1,0.99997795
+noise_rf_414,rfuav_noise,0,rfnoise,RadioMaster BOXER,test,,1,0.9999999
+noise_rf_415,rfuav_noise,0,rfnoise,FUTABA-T14SG,test,,1,0.9992786
+noise_rf_416,rfuav_noise,0,rfnoise,YunZhuo-H30,test,,1,0.9999869
+noise_rf_417,rfuav_noise,0,rfnoise,RadioMaster BOXER,test,,1,0.9999713
+noise_rf_418,rfuav_noise,0,rfnoise,YunZhuo-H30,test,,1,0.9999424
+noise_rf_419,rfuav_noise,0,rfnoise,FLYSKY NV 14,test,,1,1.0
+noise_rf_420,rfuav_noise,0,rfnoise,FUTABA-T14SG,test,,1,0.9998921
+noise_rf_421,rfuav_noise,0,rfnoise,FUTABA-T14SG,test,,1,0.99991727
+noise_rf_422,rfuav_noise,0,rfnoise,FUTABA-T14SG,test,,1,1.0
+noise_rf_423,rfuav_noise,0,rfnoise,FUTABA-T14SG,test,,1,0.99931395
+noise_rf_424,rfuav_noise,0,rfnoise,FUTABA-T14SG,test,,1,0.99999464
+noise_rf_425,rfuav_noise,0,rfnoise,FUTABA-T14SG,test,,1,0.9996892
+noise_rf_426,rfuav_noise,0,rfnoise,YunZhuo-H30,test,,1,0.99998534
+noise_rf_427,rfuav_noise,0,rfnoise,YunZhuo-H30,test,,1,0.99999964
+noise_rf_428,rfuav_noise,0,rfnoise,FUTABA-T14SG,test,,1,0.9999882
+noise_rf_429,rfuav_noise,0,rfnoise,RadioMaster BOXER,test,,1,0.9999769
+noise_rf_430,rfuav_noise,0,rfnoise,YunZhuo-H30,test,,1,0.9999993
+noise_rf_431,rfuav_noise,0,rfnoise,FUTABA-T14SG,test,,1,0.99992955
+noise_rf_432,rfuav_noise,0,rfnoise,FUTABA-T14SG,test,,1,0.99986553
+noise_rf_433,rfuav_noise,0,rfnoise,FLYSKY NV 14,test,,1,1.0
+noise_rf_434,rfuav_noise,0,rfnoise,YunZhuo-H30,test,,1,0.99999
+noise_rf_435,rfuav_noise,0,rfnoise,RadioMaster BOXER,test,,1,0.99990237
+noise_rf_436,rfuav_noise,0,rfnoise,YunZhuo-H30,test,,1,0.9999975
+noise_rf_437,rfuav_noise,0,rfnoise,YunZhuo-H30,test,,1,0.9998977
+noise_rf_438,rfuav_noise,0,rfnoise,FLYSKY NV 14,test,,1,1.0
+noise_rf_439,rfuav_noise,0,rfnoise,FUTABA-T14SG,test,,1,0.9999999
+noise_rf_440,rfuav_noise,0,rfnoise,FUTABA-T14SG,test,,1,0.9999969
+noise_rf_441,rfuav_noise,0,rfnoise,FUTABA-T14SG,test,,1,0.99998236
+noise_rf_442,rfuav_noise,0,rfnoise,FLYSKY NV 14,test,,1,1.0
+noise_rf_443,rfuav_noise,0,rfnoise,RadioMaster BOXER,test,,1,0.9999987
+noise_rf_444,rfuav_noise,0,rfnoise,FLYSKY NV 14,test,,1,1.0
+noise_rf_445,rfuav_noise,0,rfnoise,FUTABA-T14SG,test,,1,0.9999982
+noise_rf_446,rfuav_noise,0,rfnoise,RadioMaster BOXER,test,,1,0.99998116
+noise_rf_447,rfuav_noise,0,rfnoise,YunZhuo-H30,test,,1,0.9999989
+noise_rf_448,rfuav_noise,0,rfnoise,FUTABA-T14SG,test,,1,0.9999918
+noise_rf_449,rfuav_noise,0,rfnoise,FUTABA-T14SG,test,,1,0.9967141
+noise_rf_450,rfuav_noise,0,rfnoise,YunZhuo-H30,test,,1,0.999326
+noise_rf_451,rfuav_noise,0,rfnoise,FUTABA-T14SG,test,,1,0.9999907
+noise_rf_452,rfuav_noise,0,rfnoise,FUTABA-T14SG,test,,1,0.99985194
+noise_rf_453,rfuav_noise,0,rfnoise,FUTABA-T14SG,test,,1,0.999998
+noise_rf_454,rfuav_noise,0,rfnoise,FUTABA-T14SG,test,,1,0.99996555
+noise_rf_455,rfuav_noise,0,rfnoise,YunZhuo-H30,test,,1,0.99999976
+noise_rf_456,rfuav_noise,0,rfnoise,FUTABA-T14SG,test,,1,0.99999523
+noise_rf_457,rfuav_noise,0,rfnoise,FLYSKY NV 14,test,,1,1.0
+noise_rf_458,rfuav_noise,0,rfnoise,FUTABA-T14SG,test,,1,0.99999964
+noise_rf_459,rfuav_noise,0,rfnoise,FUTABA-T14SG,test,,1,0.9999982
+noise_rf_460,rfuav_noise,0,rfnoise,FLYSKY NV 14,test,,1,1.0
+noise_rf_461,rfuav_noise,0,rfnoise,FUTABA-T14SG,test,,1,1.0
+noise_rf_462,rfuav_noise,0,rfnoise,FUTABA-T14SG,test,,1,0.9983304
+noise_rf_463,rfuav_noise,0,rfnoise,FUTABA-T14SG,test,,1,0.9999844
+noise_rf_464,rfuav_noise,0,rfnoise,FUTABA-T14SG,test,,1,1.0
+noise_rf_465,rfuav_noise,0,rfnoise,RadioMaster BOXER,test,,1,0.99999976
+noise_rf_466,rfuav_noise,0,rfnoise,FUTABA-T14SG,test,,1,0.9999554
+noise_rf_467,rfuav_noise,0,rfnoise,RadioMaster BOXER,test,,1,0.99999297
+noise_rf_468,rfuav_noise,0,rfnoise,FUTABA-T14SG,test,,1,1.0
+noise_rf_469,rfuav_noise,0,rfnoise,YunZhuo-H30,test,,1,0.99999917
+noise_rf_470,rfuav_noise,0,rfnoise,RadioMaster BOXER,test,,1,0.99998605
+noise_rf_471,rfuav_noise,0,rfnoise,FLYSKY NV 14,test,,1,1.0
+noise_rf_472,rfuav_noise,0,rfnoise,FUTABA-T14SG,test,,1,0.9999945
+noise_rf_473,rfuav_noise,0,rfnoise,FLYSKY NV 14,test,,1,1.0
+noise_rf_474,rfuav_noise,0,rfnoise,YunZhuo-H30,test,,1,1.0
+noise_rf_475,rfuav_noise,0,rfnoise,YunZhuo-H30,test,,1,1.0
+noise_rf_476,rfuav_noise,0,rfnoise,FUTABA-T14SG,test,,1,1.0
+noise_rf_477,rfuav_noise,0,rfnoise,YunZhuo-H30,test,,1,0.99978787
+noise_rf_478,rfuav_noise,0,rfnoise,YunZhuo-H30,test,,1,0.9999784
+noise_rf_479,rfuav_noise,0,rfnoise,FUTABA-T14SG,test,,1,0.9999907
+noise_rf_480,rfuav_noise,0,rfnoise,FUTABA-T14SG,test,,1,0.9999944
+noise_rf_481,rfuav_noise,0,rfnoise,YunZhuo-H30,test,,1,0.99981695
+noise_rf_482,rfuav_noise,0,rfnoise,YunZhuo-H30,test,,1,0.99999905
+noise_rf_483,rfuav_noise,0,rfnoise,FLYSKY NV 14,test,,1,0.9999999
+noise_rf_484,rfuav_noise,0,rfnoise,FUTABA-T14SG,test,,1,0.9999994
+noise_rf_485,rfuav_noise,0,rfnoise,FUTABA-T14SG,test,,1,0.99999475
+noise_rf_486,rfuav_noise,0,rfnoise,RadioMaster BOXER,test,,1,0.9999765
+noise_rf_487,rfuav_noise,0,rfnoise,FUTABA-T14SG,test,,1,0.9999999
+noise_rf_488,rfuav_noise,0,rfnoise,FUTABA-T14SG,test,,1,0.9999962
+noise_rf_489,rfuav_noise,0,rfnoise,FUTABA-T14SG,test,,1,0.9999777
+noise_rf_490,rfuav_noise,0,rfnoise,YunZhuo-H30,test,,1,0.99759114
+noise_rf_491,rfuav_noise,0,rfnoise,FLYSKY NV 14,test,,1,1.0
+noise_rf_492,rfuav_noise,0,rfnoise,FLYSKY NV 14,test,,1,1.0
+noise_rf_493,rfuav_noise,0,rfnoise,FUTABA-T14SG,test,,1,0.9999769
+noise_rf_494,rfuav_noise,0,rfnoise,FUTABA-T14SG,test,,1,0.9999993
+noise_rf_495,rfuav_noise,0,rfnoise,FUTABA-T14SG,test,,1,0.99999595
+noise_rf_496,rfuav_noise,0,rfnoise,FUTABA-T14SG,test,,1,0.99997294
+noise_rf_497,rfuav_noise,0,rfnoise,YunZhuo-H30,test,,1,0.99999595
+noise_rf_498,rfuav_noise,0,rfnoise,RadioMaster BOXER,test,,1,0.9999913
+noise_rf_499,rfuav_noise,0,rfnoise,FUTABA-T14SG,test,,1,0.9949536

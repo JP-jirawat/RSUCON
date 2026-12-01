@@ -1,0 +1,17 @@
+{
+ "exp": "mnv3_bgprobe",
+ "arch": "mobilenet_v3_small",
+ "target": "source",
+ "train_sources": [
+  "d1",
+  "rfuav_noise"
+ ],
+ "seed": 1,
+ "best_val_f1": 1.0,
+ "span": "wb",
+ "repr": "harm",
+ "input": "zscore",
+ "norm_stats": null,
+ "mask_dc": false,
+ "test_acc": 1.0
+}

@@ -1,0 +1,37 @@
+{
+ "arch": "mobilenet_v3_small",
+ "exp": "mnv3_mix2_s2",
+ "span": "wb",
+ "splits": null,
+ "train_sources": [
+  "d1",
+  "mix2",
+  "paste2",
+  "rfneg"
+ ],
+ "target": "label",
+ "only_label": null,
+ "max_per_source": null,
+ "init": null,
+ "seed": 2,
+ "epochs": null,
+ "lr": null,
+ "batch_size": null,
+ "workers": 4,
+ "device": "cuda",
+ "no_pretrained": false,
+ "files": [
+  "data/splits_wb.csv",
+  "data/mixsplits_wb.csv",
+  "data/mixsplits2_wb.csv"
+ ],
+ "classes": [
+  "0",
+  "1"
+ ],
+ "epochs_used": 15,
+ "lr_used": 0.0003,
+ "n_train": 14565,
+ "n_val": 2349,
+ "train_counts": "{('d1', 0): 2064, ('d1', 1): 2001, ('mix2', 1): 6000, ('paste2', 0): 3000, ('rfneg', 0): 1500}"
+}

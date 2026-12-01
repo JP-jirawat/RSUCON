@@ -1,0 +1,15 @@
+{
+ "exp": "mnv3_mix_s3",
+ "arch": "mobilenet_v3_small",
+ "target": "label",
+ "train_sources": [
+  "d1",
+  "mix",
+  "paste"
+ ],
+ "seed": 3,
+ "best_val_f1": 0.9866141732283464,
+ "span": "wb",
+ "repr": "harm",
+ "input": "zscore"
+}

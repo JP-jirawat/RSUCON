@@ -1,0 +1,3001 @@
+id,source,label,group,p_pos
+mix2_test_0,mix2,1,FUTABA-T14SG,1.0
+mix2_test_1,mix2,1,YunZhuo-H30,0.9071334
+mix2_test_2,mix2,1,FLYSKY NV 14,0.9999995
+mix2_test_3,mix2,1,WFLY ET16S,1.0
+mix2_test_4,mix2,1,YunZhuo-H30,0.97714126
+mix2_test_5,mix2,1,FUTABA-T14SG,0.9999993
+mix2_test_6,mix2,1,FLYSKY NV 14,0.99999857
+mix2_test_7,mix2,1,FLYSKY NV 14,0.9111274
+mix2_test_8,mix2,1,FLYSKY NV 14,1.0
+mix2_test_9,mix2,1,FUTABA-T14SG,0.9800412
+mix2_test_10,mix2,1,FUTABA-T14SG,1.0
+mix2_test_11,mix2,1,FUTABA-T14SG,1.0
+mix2_test_12,mix2,1,YunZhuo-H30,1.0
+mix2_test_13,mix2,1,FUTABA-T14SG,1.0
+mix2_test_14,mix2,1,WFLY ET16S,0.9999627
+mix2_test_15,mix2,1,YunZhuo-H30,1.0
+mix2_test_16,mix2,1,FUTABA-T14SG,1.0
+mix2_test_17,mix2,1,YunZhuo-H30,1.0
+mix2_test_18,mix2,1,WFLY ET16S,0.9999988
+mix2_test_19,mix2,1,FUTABA-T14SG,1.0
+mix2_test_20,mix2,1,FLYSKY NV 14,0.99998736
+mix2_test_21,mix2,1,YunZhuo-H30,0.9999242
+mix2_test_22,mix2,1,YunZhuo-H30,0.9999511
+mix2_test_23,mix2,1,FUTABA-T14SG,1.0
+mix2_test_24,mix2,1,FLYSKY NV 14,1.0
+mix2_test_25,mix2,1,FLYSKY NV 14,1.0
+mix2_test_26,mix2,1,FLYSKY NV 14,0.9999529
+mix2_test_27,mix2,1,YunZhuo-H30,0.9997931
+mix2_test_28,mix2,1,FUTABA-T14SG,0.9999933
+mix2_test_29,mix2,1,FLYSKY NV 14,0.9999999
+mix2_test_30,mix2,1,FUTABA-T14SG,1.0
+mix2_test_31,mix2,1,FUTABA-T14SG,0.896496
+mix2_test_32,mix2,1,YunZhuo-H30,1.0
+mix2_test_33,mix2,1,YunZhuo-H30,0.9963741
+mix2_test_34,mix2,1,WFLY ET16S,0.99999917
+mix2_test_35,mix2,1,WFLY ET16S,1.0
+mix2_test_36,mix2,1,FUTABA-T14SG,0.9996737
+mix2_test_37,mix2,1,FUTABA-T14SG,0.926024
+mix2_test_38,mix2,1,FUTABA-T14SG,0.9997414
+mix2_test_39,mix2,1,YunZhuo-H30,1.0
+mix2_test_40,mix2,1,FUTABA-T14SG,1.0
+mix2_test_41,mix2,1,FUTABA-T14SG,1.0
+mix2_test_42,mix2,1,FUTABA-T14SG,0.99999976
+mix2_test_43,mix2,1,FLYSKY NV 14,0.9990388
+mix2_test_44,mix2,1,YunZhuo-H30,0.98911345
+mix2_test_45,mix2,1,YunZhuo-H30,1.0
+mix2_test_46,mix2,1,RadioMaster BOXER,1.0
+mix2_test_47,mix2,1,FUTABA-T14SG,1.0
+mix2_test_48,mix2,1,RadioMaster BOXER,1.0
+mix2_test_49,mix2,1,FLYSKY NV 14,0.7931014
+mix2_test_50,mix2,1,FUTABA-T14SG,1.0
+mix2_test_51,mix2,1,FUTABA-T14SG,1.0
+mix2_test_52,mix2,1,FUTABA-T14SG,1.0
+mix2_test_53,mix2,1,WFLY ET16S,0.99999785
+mix2_test_54,mix2,1,RadioMaster BOXER,1.0
+mix2_test_55,mix2,1,YunZhuo-H30,0.999276
+mix2_test_56,mix2,1,RadioMaster BOXER,0.012952842
+mix2_test_57,mix2,1,RadioMaster BOXER,1.0
+mix2_test_58,mix2,1,RadioMaster BOXER,1.0
+mix2_test_59,mix2,1,YunZhuo-H30,0.9999999
+mix2_test_60,mix2,1,YunZhuo-H30,1.0
+mix2_test_61,mix2,1,FLYSKY NV 14,1.0
+mix2_test_62,mix2,1,FUTABA-T14SG,1.0
+mix2_test_63,mix2,1,FUTABA-T14SG,1.0
+mix2_test_64,mix2,1,FUTABA-T14SG,1.0
+mix2_test_65,mix2,1,FUTABA-T14SG,0.999481
+mix2_test_66,mix2,1,FUTABA-T14SG,0.99141955
+mix2_test_67,mix2,1,FUTABA-T14SG,0.99984014
+mix2_test_68,mix2,1,WFLY ET16S,0.99999964
+mix2_test_69,mix2,1,YunZhuo-H30,1.0
+mix2_test_70,mix2,1,FLYSKY NV 14,0.99999535
+mix2_test_71,mix2,1,YunZhuo-H30,0.99999976
+mix2_test_72,mix2,1,YunZhuo-H30,1.0
+mix2_test_73,mix2,1,RadioMaster BOXER,1.0
+mix2_test_74,mix2,1,FLYSKY NV 14,1.0
+mix2_test_75,mix2,1,FLYSKY NV 14,0.9999999
+mix2_test_76,mix2,1,FUTABA-T14SG,0.96722645
+mix2_test_77,mix2,1,FLYSKY NV 14,0.99998844
+mix2_test_78,mix2,1,WFLY ET16S,0.9956656
+mix2_test_79,mix2,1,FUTABA-T14SG,0.99999964
+mix2_test_80,mix2,1,FUTABA-T14SG,0.99999976
+mix2_test_81,mix2,1,YunZhuo-H30,1.0
+mix2_test_82,mix2,1,YunZhuo-H30,0.99999964
+mix2_test_83,mix2,1,FLYSKY NV 14,0.9999988
+mix2_test_84,mix2,1,RadioMaster BOXER,1.0
+mix2_test_85,mix2,1,YunZhuo-H30,0.99997234
+mix2_test_86,mix2,1,YunZhuo-H30,1.0
+mix2_test_87,mix2,1,FLYSKY NV 14,0.99997044
+mix2_test_88,mix2,1,WFLY ET16S,1.0
+mix2_test_89,mix2,1,RadioMaster BOXER,1.0
+mix2_test_90,mix2,1,WFLY ET16S,0.9757101
+mix2_test_91,mix2,1,FLYSKY NV 14,0.99990904
+mix2_test_92,mix2,1,FLYSKY NV 14,0.9999988
+mix2_test_93,mix2,1,YunZhuo-H30,0.99999976
+mix2_test_94,mix2,1,FUTABA-T14SG,1.0
+mix2_test_95,mix2,1,RadioMaster BOXER,1.0
+mix2_test_96,mix2,1,YunZhuo-H30,1.0
+mix2_test_97,mix2,1,FLYSKY NV 14,0.85354275
+mix2_test_98,mix2,1,FUTABA-T14SG,0.9975464
+mix2_test_99,mix2,1,RadioMaster BOXER,1.0
+mix2_test_100,mix2,1,YunZhuo-H30,0.9997904
+mix2_test_101,mix2,1,FUTABA-T14SG,0.9999999
+mix2_test_102,mix2,1,FUTABA-T14SG,0.99943966
+mix2_test_103,mix2,1,FUTABA-T14SG,0.9999994
+mix2_test_104,mix2,1,YunZhuo-H30,0.96823376
+mix2_test_105,mix2,1,FUTABA-T14SG,1.0
+mix2_test_106,mix2,1,RadioMaster BOXER,1.0
+mix2_test_107,mix2,1,RadioMaster BOXER,1.0
+mix2_test_108,mix2,1,YunZhuo-H30,1.0
+mix2_test_109,mix2,1,WFLY ET16S,1.0
+mix2_test_110,mix2,1,FLYSKY NV 14,0.99999857
+mix2_test_111,mix2,1,FLYSKY NV 14,0.99998
+mix2_test_112,mix2,1,RadioMaster BOXER,1.0
+mix2_test_113,mix2,1,FUTABA-T14SG,1.0
+mix2_test_114,mix2,1,FLYSKY NV 14,0.9999478
+mix2_test_115,mix2,1,WFLY ET16S,0.9999918
+mix2_test_116,mix2,1,FUTABA-T14SG,1.0
+mix2_test_117,mix2,1,FUTABA-T14SG,1.0
+mix2_test_118,mix2,1,FUTABA-T14SG,1.0
+mix2_test_119,mix2,1,YunZhuo-H30,0.9999573
+mix2_test_120,mix2,1,FUTABA-T14SG,1.0
+mix2_test_121,mix2,1,WFLY ET16S,0.9999299
+mix2_test_122,mix2,1,WFLY ET16S,1.0
+mix2_test_123,mix2,1,FUTABA-T14SG,0.9999995
+mix2_test_124,mix2,1,FUTABA-T14SG,1.0
+mix2_test_125,mix2,1,YunZhuo-H30,1.0
+mix2_test_126,mix2,1,FUTABA-T14SG,0.9999999
+mix2_test_127,mix2,1,FUTABA-T14SG,0.99993503
+mix2_test_128,mix2,1,RadioMaster BOXER,1.0
+mix2_test_129,mix2,1,WFLY ET16S,1.0
+mix2_test_130,mix2,1,FUTABA-T14SG,0.99999964
+mix2_test_131,mix2,1,FLYSKY NV 14,0.99999976
+mix2_test_132,mix2,1,FUTABA-T14SG,0.99999845
+mix2_test_133,mix2,1,YunZhuo-H30,0.40828487
+mix2_test_134,mix2,1,WFLY ET16S,0.9999989
+mix2_test_135,mix2,1,YunZhuo-H30,0.9982956
+mix2_test_136,mix2,1,YunZhuo-H30,0.940658
+mix2_test_137,mix2,1,FUTABA-T14SG,0.9999999
+mix2_test_138,mix2,1,RadioMaster BOXER,1.0
+mix2_test_139,mix2,1,WFLY ET16S,0.99956936
+mix2_test_140,mix2,1,YunZhuo-H30,0.99999964
+mix2_test_141,mix2,1,YunZhuo-H30,1.0
+mix2_test_142,mix2,1,FLYSKY NV 14,0.969317
+mix2_test_143,mix2,1,YunZhuo-H30,1.0
+mix2_test_144,mix2,1,RadioMaster BOXER,1.0
+mix2_test_145,mix2,1,WFLY ET16S,1.0
+mix2_test_146,mix2,1,YunZhuo-H30,1.0
+mix2_test_147,mix2,1,FUTABA-T14SG,1.0
+mix2_test_148,mix2,1,FUTABA-T14SG,0.037826147
+mix2_test_149,mix2,1,FUTABA-T14SG,1.0
+mix2_test_150,mix2,1,YunZhuo-H30,1.0
+mix2_test_151,mix2,1,WFLY ET16S,0.99885964
+mix2_test_152,mix2,1,FUTABA-T14SG,1.0
+mix2_test_153,mix2,1,YunZhuo-H30,0.9999989
+mix2_test_154,mix2,1,FLYSKY NV 14,0.99999857
+mix2_test_155,mix2,1,RadioMaster BOXER,1.0
+mix2_test_156,mix2,1,YunZhuo-H30,1.0
+mix2_test_157,mix2,1,YunZhuo-H30,1.0
+mix2_test_158,mix2,1,YunZhuo-H30,0.99999964
+mix2_test_159,mix2,1,FUTABA-T14SG,0.9999994
+mix2_test_160,mix2,1,YunZhuo-H30,0.8611434
+mix2_test_161,mix2,1,FUTABA-T14SG,0.99993825
+mix2_test_162,mix2,1,FUTABA-T14SG,1.0
+mix2_test_163,mix2,1,WFLY ET16S,1.0
+mix2_test_164,mix2,1,FUTABA-T14SG,1.0
+mix2_test_165,mix2,1,RadioMaster BOXER,1.0
+mix2_test_166,mix2,1,FUTABA-T14SG,0.99929774
+mix2_test_167,mix2,1,YunZhuo-H30,0.99989414
+mix2_test_168,mix2,1,YunZhuo-H30,0.9999988
+mix2_test_169,mix2,1,FLYSKY NV 14,1.0
+mix2_test_170,mix2,1,RadioMaster BOXER,1.0
+mix2_test_171,mix2,1,YunZhuo-H30,1.0
+mix2_test_172,mix2,1,YunZhuo-H30,1.0
+mix2_test_173,mix2,1,RadioMaster BOXER,0.99993944
+mix2_test_174,mix2,1,YunZhuo-H30,0.99936527
+mix2_test_175,mix2,1,WFLY ET16S,1.0
+mix2_test_176,mix2,1,FLYSKY NV 14,0.99999833
+mix2_test_177,mix2,1,YunZhuo-H30,0.99999726
+mix2_test_178,mix2,1,FLYSKY NV 14,0.9999999
+mix2_test_179,mix2,1,FUTABA-T14SG,1.0
+mix2_test_180,mix2,1,YunZhuo-H30,0.99997187
+mix2_test_181,mix2,1,YunZhuo-H30,0.9999969
+mix2_test_182,mix2,1,FLYSKY NV 14,1.0
+mix2_test_183,mix2,1,WFLY ET16S,0.99979764
+mix2_test_184,mix2,1,WFLY ET16S,1.0
+mix2_test_185,mix2,1,WFLY ET16S,1.0
+mix2_test_186,mix2,1,FUTABA-T14SG,0.88356364
+mix2_test_187,mix2,1,YunZhuo-H30,0.99970406
+mix2_test_188,mix2,1,WFLY ET16S,0.9965623
+mix2_test_189,mix2,1,FUTABA-T14SG,0.9962057
+mix2_test_190,mix2,1,WFLY ET16S,0.89179575
+mix2_test_191,mix2,1,WFLY ET16S,1.0
+mix2_test_192,mix2,1,FUTABA-T14SG,0.999998
+mix2_test_193,mix2,1,FUTABA-T14SG,1.0
+mix2_test_194,mix2,1,WFLY ET16S,0.9999895
+mix2_test_195,mix2,1,FLYSKY NV 14,0.99961555
+mix2_test_196,mix2,1,FLYSKY NV 14,1.0
+mix2_test_197,mix2,1,WFLY ET16S,0.99999964
+mix2_test_198,mix2,1,WFLY ET16S,1.0
+mix2_test_199,mix2,1,FUTABA-T14SG,0.9962443
+mix2_test_200,mix2,1,WFLY ET16S,0.95966583
+mix2_test_201,mix2,1,YunZhuo-H30,1.0
+mix2_test_202,mix2,1,FUTABA-T14SG,0.9999938
+mix2_test_203,mix2,1,FUTABA-T14SG,1.0
+mix2_test_204,mix2,1,FLYSKY NV 14,0.9999968
+mix2_test_205,mix2,1,YunZhuo-H30,1.0
+mix2_test_206,mix2,1,FUTABA-T14SG,1.0
+mix2_test_207,mix2,1,FUTABA-T14SG,0.23247103
+mix2_test_208,mix2,1,FLYSKY NV 14,0.9999999
+mix2_test_209,mix2,1,YunZhuo-H30,1.0
+mix2_test_210,mix2,1,YunZhuo-H30,0.99987483
+mix2_test_211,mix2,1,FLYSKY NV 14,0.99999976
+mix2_test_212,mix2,1,FUTABA-T14SG,1.0
+mix2_test_213,mix2,1,FUTABA-T14SG,1.0
+mix2_test_214,mix2,1,WFLY ET16S,0.99999404
+mix2_test_215,mix2,1,FUTABA-T14SG,1.0
+mix2_test_216,mix2,1,FLYSKY NV 14,1.0
+mix2_test_217,mix2,1,YunZhuo-H30,0.99941254
+mix2_test_218,mix2,1,WFLY ET16S,0.9999989
+mix2_test_219,mix2,1,RadioMaster BOXER,1.0
+mix2_test_220,mix2,1,WFLY ET16S,0.99999964
+mix2_test_221,mix2,1,FUTABA-T14SG,1.0
+mix2_test_222,mix2,1,FLYSKY NV 14,0.9999988
+mix2_test_223,mix2,1,FUTABA-T14SG,1.0
+mix2_test_224,mix2,1,YunZhuo-H30,0.9999976
+mix2_test_225,mix2,1,FUTABA-T14SG,0.9999999
+mix2_test_226,mix2,1,FLYSKY NV 14,0.9999298
+mix2_test_227,mix2,1,RadioMaster BOXER,1.0
+mix2_test_228,mix2,1,FUTABA-T14SG,1.0
+mix2_test_229,mix2,1,FLYSKY NV 14,1.0
+mix2_test_230,mix2,1,FUTABA-T14SG,0.9999999
+mix2_test_231,mix2,1,FUTABA-T14SG,1.0
+mix2_test_232,mix2,1,FUTABA-T14SG,0.9999403
+mix2_test_233,mix2,1,FLYSKY NV 14,1.0
+mix2_test_234,mix2,1,RadioMaster BOXER,1.0
+mix2_test_235,mix2,1,RadioMaster BOXER,1.0
+mix2_test_236,mix2,1,YunZhuo-H30,0.8367375
+mix2_test_237,mix2,1,FLYSKY NV 14,1.0
+mix2_test_238,mix2,1,FUTABA-T14SG,0.99999964
+mix2_test_239,mix2,1,YunZhuo-H30,1.0
+mix2_test_240,mix2,1,YunZhuo-H30,0.99997497
+mix2_test_241,mix2,1,FUTABA-T14SG,0.99999595
+mix2_test_242,mix2,1,FLYSKY NV 14,1.0
+mix2_test_243,mix2,1,YunZhuo-H30,0.9999999
+mix2_test_244,mix2,1,YunZhuo-H30,0.9999765
+mix2_test_245,mix2,1,FUTABA-T14SG,1.0
+mix2_test_246,mix2,1,YunZhuo-H30,1.0
+mix2_test_247,mix2,1,FUTABA-T14SG,1.0
+mix2_test_248,mix2,1,FUTABA-T14SG,1.0
+mix2_test_249,mix2,1,FUTABA-T14SG,0.99999857
+mix2_test_250,mix2,1,FLYSKY NV 14,0.99999976
+mix2_test_251,mix2,1,FUTABA-T14SG,1.0
+mix2_test_252,mix2,1,FLYSKY NV 14,0.9999902
+mix2_test_253,mix2,1,RadioMaster BOXER,1.0
+mix2_test_254,mix2,1,FUTABA-T14SG,1.0
+mix2_test_255,mix2,1,FLYSKY NV 14,0.9828046
+mix2_test_256,mix2,1,RadioMaster BOXER,1.0
+mix2_test_257,mix2,1,YunZhuo-H30,0.9999745
+mix2_test_258,mix2,1,FLYSKY NV 14,0.9994462
+mix2_test_259,mix2,1,FLYSKY NV 14,0.9999826
+mix2_test_260,mix2,1,FUTABA-T14SG,0.99999976
+mix2_test_261,mix2,1,FUTABA-T14SG,0.99948406
+mix2_test_262,mix2,1,YunZhuo-H30,0.99999774
+mix2_test_263,mix2,1,WFLY ET16S,0.99999917
+mix2_test_264,mix2,1,FLYSKY NV 14,1.0
+mix2_test_265,mix2,1,FUTABA-T14SG,0.9398052
+mix2_test_266,mix2,1,RadioMaster BOXER,1.0
+mix2_test_267,mix2,1,YunZhuo-H30,0.999595
+mix2_test_268,mix2,1,YunZhuo-H30,0.99996805
+mix2_test_269,mix2,1,RadioMaster BOXER,1.0
+mix2_test_270,mix2,1,RadioMaster BOXER,1.0
+mix2_test_271,mix2,1,WFLY ET16S,0.9999927
+mix2_test_272,mix2,1,WFLY ET16S,0.99999297
+mix2_test_273,mix2,1,RadioMaster BOXER,0.17202987
+mix2_test_274,mix2,1,YunZhuo-H30,1.0
+mix2_test_275,mix2,1,RadioMaster BOXER,1.0
+mix2_test_276,mix2,1,FUTABA-T14SG,1.0
+mix2_test_277,mix2,1,YunZhuo-H30,1.0
+mix2_test_278,mix2,1,FUTABA-T14SG,0.99993014
+mix2_test_279,mix2,1,FLYSKY NV 14,0.9999733
+mix2_test_280,mix2,1,FUTABA-T14SG,1.0
+mix2_test_281,mix2,1,FUTABA-T14SG,1.0
+mix2_test_282,mix2,1,FUTABA-T14SG,1.0
+mix2_test_283,mix2,1,FUTABA-T14SG,0.99999976
+mix2_test_284,mix2,1,YunZhuo-H30,0.99999976
+mix2_test_285,mix2,1,WFLY ET16S,1.0
+mix2_test_286,mix2,1,FUTABA-T14SG,0.21876422
+mix2_test_287,mix2,1,RadioMaster BOXER,1.0
+mix2_test_288,mix2,1,WFLY ET16S,1.0
+mix2_test_289,mix2,1,RadioMaster BOXER,1.0
+mix2_test_290,mix2,1,YunZhuo-H30,0.99998724
+mix2_test_291,mix2,1,WFLY ET16S,0.99892884
+mix2_test_292,mix2,1,FUTABA-T14SG,1.0
+mix2_test_293,mix2,1,FUTABA-T14SG,0.9999974
+mix2_test_294,mix2,1,YunZhuo-H30,1.0
+mix2_test_295,mix2,1,WFLY ET16S,0.9999832
+mix2_test_296,mix2,1,WFLY ET16S,0.9999989
+mix2_test_297,mix2,1,FUTABA-T14SG,1.0
+mix2_test_298,mix2,1,RadioMaster BOXER,1.0
+mix2_test_299,mix2,1,RadioMaster BOXER,1.0
+mix2_test_300,mix2,1,YunZhuo-H30,0.9999999
+mix2_test_301,mix2,1,WFLY ET16S,0.99998987
+mix2_test_302,mix2,1,YunZhuo-H30,1.0
+mix2_test_303,mix2,1,FLYSKY NV 14,1.0
+mix2_test_304,mix2,1,FLYSKY NV 14,0.9998529
+mix2_test_305,mix2,1,FUTABA-T14SG,1.0
+mix2_test_306,mix2,1,RadioMaster BOXER,1.0
+mix2_test_307,mix2,1,YunZhuo-H30,1.0
+mix2_test_308,mix2,1,RadioMaster BOXER,1.0
+mix2_test_309,mix2,1,WFLY ET16S,0.22948599
+mix2_test_310,mix2,1,FLYSKY NV 14,1.0
+mix2_test_311,mix2,1,YunZhuo-H30,1.0
+mix2_test_312,mix2,1,RadioMaster BOXER,1.0
+mix2_test_313,mix2,1,YunZhuo-H30,1.0
+mix2_test_314,mix2,1,YunZhuo-H30,1.0
+mix2_test_315,mix2,1,FUTABA-T14SG,1.0
+mix2_test_316,mix2,1,FUTABA-T14SG,1.0
+mix2_test_317,mix2,1,FUTABA-T14SG,1.0
+mix2_test_318,mix2,1,WFLY ET16S,1.0
+mix2_test_319,mix2,1,FUTABA-T14SG,0.99999607
+mix2_test_320,mix2,1,RadioMaster BOXER,1.0
+mix2_test_321,mix2,1,FLYSKY NV 14,0.99999547
+mix2_test_322,mix2,1,YunZhuo-H30,0.9999989
+mix2_test_323,mix2,1,WFLY ET16S,0.99999976
+mix2_test_324,mix2,1,YunZhuo-H30,0.99999976
+mix2_test_325,mix2,1,YunZhuo-H30,0.9999968
+mix2_test_326,mix2,1,FUTABA-T14SG,1.0
+mix2_test_327,mix2,1,WFLY ET16S,0.9999018
+mix2_test_328,mix2,1,FUTABA-T14SG,0.99998116
+mix2_test_329,mix2,1,RadioMaster BOXER,1.0
+mix2_test_330,mix2,1,FUTABA-T14SG,0.9999373
+mix2_test_331,mix2,1,FLYSKY NV 14,1.0
+mix2_test_332,mix2,1,WFLY ET16S,1.0
+mix2_test_333,mix2,1,FUTABA-T14SG,0.9985279
+mix2_test_334,mix2,1,YunZhuo-H30,1.0
+mix2_test_335,mix2,1,FUTABA-T14SG,1.0
+mix2_test_336,mix2,1,WFLY ET16S,0.99997663
+mix2_test_337,mix2,1,RadioMaster BOXER,1.0
+mix2_test_338,mix2,1,FUTABA-T14SG,1.0
+mix2_test_339,mix2,1,FUTABA-T14SG,1.0
+mix2_test_340,mix2,1,FLYSKY NV 14,0.99989915
+mix2_test_341,mix2,1,FUTABA-T14SG,0.99999833
+mix2_test_342,mix2,1,FLYSKY NV 14,0.999998
+mix2_test_343,mix2,1,FUTABA-T14SG,1.0
+mix2_test_344,mix2,1,FLYSKY NV 14,0.9986713
+mix2_test_345,mix2,1,FUTABA-T14SG,1.0
+mix2_test_346,mix2,1,WFLY ET16S,1.0
+mix2_test_347,mix2,1,YunZhuo-H30,1.0
+mix2_test_348,mix2,1,FUTABA-T14SG,1.0
+mix2_test_349,mix2,1,FUTABA-T14SG,0.017159492
+mix2_test_350,mix2,1,FUTABA-T14SG,1.0
+mix2_test_351,mix2,1,FUTABA-T14SG,0.9999999
+mix2_test_352,mix2,1,YunZhuo-H30,1.0
+mix2_test_353,mix2,1,WFLY ET16S,0.99874
+mix2_test_354,mix2,1,YunZhuo-H30,1.0
+mix2_test_355,mix2,1,RadioMaster BOXER,1.0
+mix2_test_356,mix2,1,FUTABA-T14SG,0.9999354
+mix2_test_357,mix2,1,FUTABA-T14SG,0.9999993
+mix2_test_358,mix2,1,FUTABA-T14SG,0.99999964
+mix2_test_359,mix2,1,FLYSKY NV 14,0.9999999
+mix2_test_360,mix2,1,FLYSKY NV 14,1.0
+mix2_test_361,mix2,1,FUTABA-T14SG,0.99999964
+mix2_test_362,mix2,1,FLYSKY NV 14,0.99995816
+mix2_test_363,mix2,1,YunZhuo-H30,0.99999833
+mix2_test_364,mix2,1,YunZhuo-H30,0.99999225
+mix2_test_365,mix2,1,FUTABA-T14SG,1.0
+mix2_test_366,mix2,1,FUTABA-T14SG,0.9987966
+mix2_test_367,mix2,1,YunZhuo-H30,1.0
+mix2_test_368,mix2,1,FUTABA-T14SG,0.9975878
+mix2_test_369,mix2,1,FUTABA-T14SG,0.9958203
+mix2_test_370,mix2,1,FUTABA-T14SG,1.0
+mix2_test_371,mix2,1,FUTABA-T14SG,1.0
+mix2_test_372,mix2,1,FUTABA-T14SG,0.99999976
+mix2_test_373,mix2,1,FUTABA-T14SG,1.0
+mix2_test_374,mix2,1,WFLY ET16S,0.9999993
+mix2_test_375,mix2,1,YunZhuo-H30,1.0
+mix2_test_376,mix2,1,RadioMaster BOXER,1.0
+mix2_test_377,mix2,1,YunZhuo-H30,0.99996483
+mix2_test_378,mix2,1,FUTABA-T14SG,1.0
+mix2_test_379,mix2,1,FLYSKY NV 14,1.0
+mix2_test_380,mix2,1,WFLY ET16S,0.9999932
+mix2_test_381,mix2,1,FUTABA-T14SG,1.0
+mix2_test_382,mix2,1,YunZhuo-H30,0.9999981
+mix2_test_383,mix2,1,YunZhuo-H30,1.0
+mix2_test_384,mix2,1,FLYSKY NV 14,1.0
+mix2_test_385,mix2,1,YunZhuo-H30,0.9969748
+mix2_test_386,mix2,1,FLYSKY NV 14,0.99999976
+mix2_test_387,mix2,1,FLYSKY NV 14,1.0
+mix2_test_388,mix2,1,FUTABA-T14SG,0.99999964
+mix2_test_389,mix2,1,FUTABA-T14SG,1.0
+mix2_test_390,mix2,1,RadioMaster BOXER,0.9999999
+mix2_test_391,mix2,1,FLYSKY NV 14,0.9999974
+mix2_test_392,mix2,1,FUTABA-T14SG,0.99996054
+mix2_test_393,mix2,1,WFLY ET16S,0.5264791
+mix2_test_394,mix2,1,WFLY ET16S,0.9999999
+mix2_test_395,mix2,1,YunZhuo-H30,0.99999917
+mix2_test_396,mix2,1,FUTABA-T14SG,0.9999306
+mix2_test_397,mix2,1,YunZhuo-H30,1.0
+mix2_test_398,mix2,1,YunZhuo-H30,1.0
+mix2_test_399,mix2,1,FUTABA-T14SG,1.0
+mix2_test_400,mix2,1,YunZhuo-H30,0.9999999
+mix2_test_401,mix2,1,WFLY ET16S,0.99982977
+mix2_test_402,mix2,1,FUTABA-T14SG,1.0
+mix2_test_403,mix2,1,FLYSKY NV 14,1.0
+mix2_test_404,mix2,1,FUTABA-T14SG,0.9999999
+mix2_test_405,mix2,1,YunZhuo-H30,1.0
+mix2_test_406,mix2,1,FLYSKY NV 14,1.0
+mix2_test_407,mix2,1,YunZhuo-H30,1.0
+mix2_test_408,mix2,1,RadioMaster BOXER,0.002076806
+mix2_test_409,mix2,1,YunZhuo-H30,1.0
+mix2_test_410,mix2,1,YunZhuo-H30,0.99969745
+mix2_test_411,mix2,1,FUTABA-T14SG,0.9999974
+mix2_test_412,mix2,1,YunZhuo-H30,0.99990356
+mix2_test_413,mix2,1,YunZhuo-H30,1.0
+mix2_test_414,mix2,1,YunZhuo-H30,0.999928
+mix2_test_415,mix2,1,YunZhuo-H30,1.0
+mix2_test_416,mix2,1,RadioMaster BOXER,1.0
+mix2_test_417,mix2,1,FUTABA-T14SG,0.96200925
+mix2_test_418,mix2,1,FUTABA-T14SG,1.0
+mix2_test_419,mix2,1,WFLY ET16S,1.0
+mix2_test_420,mix2,1,FUTABA-T14SG,1.0
+mix2_test_421,mix2,1,FUTABA-T14SG,1.0
+mix2_test_422,mix2,1,YunZhuo-H30,1.0
+mix2_test_423,mix2,1,FUTABA-T14SG,0.9998635
+mix2_test_424,mix2,1,WFLY ET16S,1.0
+mix2_test_425,mix2,1,RadioMaster BOXER,1.0
+mix2_test_426,mix2,1,FLYSKY NV 14,1.0
+mix2_test_427,mix2,1,FUTABA-T14SG,1.0
+mix2_test_428,mix2,1,RadioMaster BOXER,1.0
+mix2_test_429,mix2,1,WFLY ET16S,1.0
+mix2_test_430,mix2,1,WFLY ET16S,0.9999999
+mix2_test_431,mix2,1,FUTABA-T14SG,0.99999535
+mix2_test_432,mix2,1,FUTABA-T14SG,1.0
+mix2_test_433,mix2,1,FUTABA-T14SG,0.9999981
+mix2_test_434,mix2,1,FUTABA-T14SG,1.0
+mix2_test_435,mix2,1,FUTABA-T14SG,0.985249
+mix2_test_436,mix2,1,WFLY ET16S,0.999995
+mix2_test_437,mix2,1,FUTABA-T14SG,1.0
+mix2_test_438,mix2,1,YunZhuo-H30,0.99999547
+mix2_test_439,mix2,1,YunZhuo-H30,0.9998839
+mix2_test_440,mix2,1,WFLY ET16S,0.9999653
+mix2_test_441,mix2,1,FUTABA-T14SG,0.99999845
+mix2_test_442,mix2,1,FUTABA-T14SG,1.0
+mix2_test_443,mix2,1,RadioMaster BOXER,1.0
+mix2_test_444,mix2,1,RadioMaster BOXER,1.0
+mix2_test_445,mix2,1,YunZhuo-H30,0.9993685
+mix2_test_446,mix2,1,YunZhuo-H30,0.9999999
+mix2_test_447,mix2,1,YunZhuo-H30,0.99029
+mix2_test_448,mix2,1,FLYSKY NV 14,0.9999994
+mix2_test_449,mix2,1,FLYSKY NV 14,0.9999808
+mix2_test_450,mix2,1,FUTABA-T14SG,1.0
+mix2_test_451,mix2,1,FUTABA-T14SG,0.9999999
+mix2_test_452,mix2,1,FUTABA-T14SG,1.0
+mix2_test_453,mix2,1,FUTABA-T14SG,1.0
+mix2_test_454,mix2,1,YunZhuo-H30,0.99587965
+mix2_test_455,mix2,1,FLYSKY NV 14,0.99999344
+mix2_test_456,mix2,1,WFLY ET16S,0.99766517
+mix2_test_457,mix2,1,FLYSKY NV 14,1.0
+mix2_test_458,mix2,1,FUTABA-T14SG,1.0
+mix2_test_459,mix2,1,WFLY ET16S,1.0
+mix2_test_460,mix2,1,FUTABA-T14SG,1.0
+mix2_test_461,mix2,1,FUTABA-T14SG,0.9999995
+mix2_test_462,mix2,1,FUTABA-T14SG,1.0
+mix2_test_463,mix2,1,FUTABA-T14SG,0.99999666
+mix2_test_464,mix2,1,FUTABA-T14SG,1.0
+mix2_test_465,mix2,1,FUTABA-T14SG,0.99999666
+mix2_test_466,mix2,1,WFLY ET16S,0.9999927
+mix2_test_467,mix2,1,YunZhuo-H30,1.0
+mix2_test_468,mix2,1,FUTABA-T14SG,0.9999987
+mix2_test_469,mix2,1,YunZhuo-H30,0.9999789
+mix2_test_470,mix2,1,FUTABA-T14SG,1.0
+mix2_test_471,mix2,1,WFLY ET16S,1.0
+mix2_test_472,mix2,1,YunZhuo-H30,0.9998747
+mix2_test_473,mix2,1,FUTABA-T14SG,1.0
+mix2_test_474,mix2,1,YunZhuo-H30,1.0
+mix2_test_475,mix2,1,WFLY ET16S,0.9999763
+mix2_test_476,mix2,1,FLYSKY NV 14,0.9999968
+mix2_test_477,mix2,1,YunZhuo-H30,0.99999845
+mix2_test_478,mix2,1,YunZhuo-H30,1.0
+mix2_test_479,mix2,1,FUTABA-T14SG,1.0
+mix2_test_480,mix2,1,RadioMaster BOXER,1.0
+mix2_test_481,mix2,1,WFLY ET16S,0.9999778
+mix2_test_482,mix2,1,FLYSKY NV 14,0.9999014
+mix2_test_483,mix2,1,FUTABA-T14SG,0.9973399
+mix2_test_484,mix2,1,FUTABA-T14SG,0.99996626
+mix2_test_485,mix2,1,FLYSKY NV 14,0.9999999
+mix2_test_486,mix2,1,RadioMaster BOXER,1.0
+mix2_test_487,mix2,1,YunZhuo-H30,1.0
+mix2_test_488,mix2,1,FLYSKY NV 14,1.0
+mix2_test_489,mix2,1,RadioMaster BOXER,1.0
+mix2_test_490,mix2,1,FUTABA-T14SG,1.0
+mix2_test_491,mix2,1,YunZhuo-H30,1.0
+mix2_test_492,mix2,1,RadioMaster BOXER,1.0
+mix2_test_493,mix2,1,FLYSKY NV 14,0.99999976
+mix2_test_494,mix2,1,FUTABA-T14SG,0.9998747
+mix2_test_495,mix2,1,YunZhuo-H30,0.99999976
+mix2_test_496,mix2,1,RadioMaster BOXER,1.0
+mix2_test_497,mix2,1,FLYSKY NV 14,1.0
+mix2_test_498,mix2,1,FLYSKY NV 14,1.0
+mix2_test_499,mix2,1,RadioMaster BOXER,1.0
+mix2_test_500,mix2,1,FUTABA-T14SG,1.0
+mix2_test_501,mix2,1,RadioMaster BOXER,0.99734443
+mix2_test_502,mix2,1,FLYSKY NV 14,0.99934465
+mix2_test_503,mix2,1,YunZhuo-H30,1.0
+mix2_test_504,mix2,1,YunZhuo-H30,0.99953985
+mix2_test_505,mix2,1,YunZhuo-H30,0.9999975
+mix2_test_506,mix2,1,FUTABA-T14SG,0.9995296
+mix2_test_507,mix2,1,FUTABA-T14SG,0.999985
+mix2_test_508,mix2,1,FUTABA-T14SG,0.9999999
+mix2_test_509,mix2,1,YunZhuo-H30,0.97052896
+mix2_test_510,mix2,1,YunZhuo-H30,0.9553358
+mix2_test_511,mix2,1,FLYSKY NV 14,0.9999169
+mix2_test_512,mix2,1,YunZhuo-H30,0.9999999
+mix2_test_513,mix2,1,FLYSKY NV 14,0.999456
+mix2_test_514,mix2,1,WFLY ET16S,0.98166764
+mix2_test_515,mix2,1,FLYSKY NV 14,0.99999595
+mix2_test_516,mix2,1,FLYSKY NV 14,0.99997663
+mix2_test_517,mix2,1,YunZhuo-H30,0.99999964
+mix2_test_518,mix2,1,YunZhuo-H30,0.9999999
+mix2_test_519,mix2,1,WFLY ET16S,1.0
+mix2_test_520,mix2,1,RadioMaster BOXER,1.0
+mix2_test_521,mix2,1,RadioMaster BOXER,1.0
+mix2_test_522,mix2,1,YunZhuo-H30,1.0
+mix2_test_523,mix2,1,FUTABA-T14SG,0.8786573
+mix2_test_524,mix2,1,FUTABA-T14SG,1.0
+mix2_test_525,mix2,1,WFLY ET16S,1.0
+mix2_test_526,mix2,1,FLYSKY NV 14,0.99996626
+mix2_test_527,mix2,1,FUTABA-T14SG,0.9999993
+mix2_test_528,mix2,1,YunZhuo-H30,0.99977726
+mix2_test_529,mix2,1,YunZhuo-H30,0.9999907
+mix2_test_530,mix2,1,FLYSKY NV 14,1.0
+mix2_test_531,mix2,1,FUTABA-T14SG,0.9996934
+mix2_test_532,mix2,1,YunZhuo-H30,0.9999832
+mix2_test_533,mix2,1,RadioMaster BOXER,1.0
+mix2_test_534,mix2,1,YunZhuo-H30,1.0
+mix2_test_535,mix2,1,FUTABA-T14SG,0.969945
+mix2_test_536,mix2,1,YunZhuo-H30,0.99999654
+mix2_test_537,mix2,1,RadioMaster BOXER,1.0
+mix2_test_538,mix2,1,FUTABA-T14SG,0.9999994
+mix2_test_539,mix2,1,WFLY ET16S,0.9992035
+mix2_test_540,mix2,1,YunZhuo-H30,0.92259437
+mix2_test_541,mix2,1,FLYSKY NV 14,0.9999138
+mix2_test_542,mix2,1,FUTABA-T14SG,1.0
+mix2_test_543,mix2,1,FUTABA-T14SG,1.0
+mix2_test_544,mix2,1,FUTABA-T14SG,1.0
+mix2_test_545,mix2,1,YunZhuo-H30,0.9997322
+mix2_test_546,mix2,1,YunZhuo-H30,1.0
+mix2_test_547,mix2,1,FLYSKY NV 14,1.0
+mix2_test_548,mix2,1,YunZhuo-H30,1.0
+mix2_test_549,mix2,1,FUTABA-T14SG,1.0
+mix2_test_550,mix2,1,FUTABA-T14SG,0.99999976
+mix2_test_551,mix2,1,FUTABA-T14SG,1.0
+mix2_test_552,mix2,1,YunZhuo-H30,1.0
+mix2_test_553,mix2,1,RadioMaster BOXER,1.0
+mix2_test_554,mix2,1,WFLY ET16S,0.99066204
+mix2_test_555,mix2,1,FUTABA-T14SG,1.0
+mix2_test_556,mix2,1,RadioMaster BOXER,1.0
+mix2_test_557,mix2,1,FUTABA-T14SG,0.99998295
+mix2_test_558,mix2,1,FUTABA-T14SG,1.0
+mix2_test_559,mix2,1,RadioMaster BOXER,1.0
+mix2_test_560,mix2,1,YunZhuo-H30,0.9999386
+mix2_test_561,mix2,1,YunZhuo-H30,0.9999999
+mix2_test_562,mix2,1,WFLY ET16S,0.76455635
+mix2_test_563,mix2,1,WFLY ET16S,1.0
+mix2_test_564,mix2,1,FUTABA-T14SG,1.0
+mix2_test_565,mix2,1,FLYSKY NV 14,0.99996936
+mix2_test_566,mix2,1,FUTABA-T14SG,0.999985
+mix2_test_567,mix2,1,YunZhuo-H30,0.99913615
+mix2_test_568,mix2,1,RadioMaster BOXER,1.0
+mix2_test_569,mix2,1,FLYSKY NV 14,0.9999856
+mix2_test_570,mix2,1,WFLY ET16S,0.998454
+mix2_test_571,mix2,1,FUTABA-T14SG,1.0
+mix2_test_572,mix2,1,FUTABA-T14SG,0.9997545
+mix2_test_573,mix2,1,FUTABA-T14SG,0.9968822
+mix2_test_574,mix2,1,FUTABA-T14SG,1.0
+mix2_test_575,mix2,1,YunZhuo-H30,0.9997607
+mix2_test_576,mix2,1,WFLY ET16S,0.99971014
+mix2_test_577,mix2,1,YunZhuo-H30,1.0
+mix2_test_578,mix2,1,FUTABA-T14SG,0.99999976
+mix2_test_579,mix2,1,WFLY ET16S,1.0
+mix2_test_580,mix2,1,WFLY ET16S,0.99989736
+mix2_test_581,mix2,1,YunZhuo-H30,1.0
+mix2_test_582,mix2,1,FLYSKY NV 14,0.9988747
+mix2_test_583,mix2,1,FLYSKY NV 14,0.9999968
+mix2_test_584,mix2,1,YunZhuo-H30,1.0
+mix2_test_585,mix2,1,FUTABA-T14SG,0.9999976
+mix2_test_586,mix2,1,FLYSKY NV 14,1.0
+mix2_test_587,mix2,1,FUTABA-T14SG,0.31960768
+mix2_test_588,mix2,1,RadioMaster BOXER,1.0
+mix2_test_589,mix2,1,FUTABA-T14SG,0.9990416
+mix2_test_590,mix2,1,FLYSKY NV 14,1.0
+mix2_test_591,mix2,1,WFLY ET16S,1.0
+mix2_test_592,mix2,1,FUTABA-T14SG,0.9999999
+mix2_test_593,mix2,1,WFLY ET16S,0.9999999
+mix2_test_594,mix2,1,YunZhuo-H30,1.0
+mix2_test_595,mix2,1,YunZhuo-H30,1.0
+mix2_test_596,mix2,1,YunZhuo-H30,0.99999464
+mix2_test_597,mix2,1,FUTABA-T14SG,0.9999999
+mix2_test_598,mix2,1,FUTABA-T14SG,0.99615955
+mix2_test_599,mix2,1,RadioMaster BOXER,1.0
+mix2_test_600,mix2,1,FUTABA-T14SG,0.99935955
+mix2_test_601,mix2,1,FUTABA-T14SG,0.9995227
+mix2_test_602,mix2,1,RadioMaster BOXER,1.0
+mix2_test_603,mix2,1,WFLY ET16S,0.9999944
+mix2_test_604,mix2,1,RadioMaster BOXER,1.0
+mix2_test_605,mix2,1,FUTABA-T14SG,1.0
+mix2_test_606,mix2,1,FLYSKY NV 14,0.9999914
+mix2_test_607,mix2,1,FUTABA-T14SG,0.9905352
+mix2_test_608,mix2,1,FUTABA-T14SG,0.99766433
+mix2_test_609,mix2,1,RadioMaster BOXER,1.0
+mix2_test_610,mix2,1,FUTABA-T14SG,1.0
+mix2_test_611,mix2,1,RadioMaster BOXER,1.0
+mix2_test_612,mix2,1,FUTABA-T14SG,1.0
+mix2_test_613,mix2,1,FLYSKY NV 14,0.9999982
+mix2_test_614,mix2,1,FUTABA-T14SG,0.99999905
+mix2_test_615,mix2,1,WFLY ET16S,1.0
+mix2_test_616,mix2,1,WFLY ET16S,0.9941375
+mix2_test_617,mix2,1,FUTABA-T14SG,0.041566323
+mix2_test_618,mix2,1,FUTABA-T14SG,0.99999905
+mix2_test_619,mix2,1,RadioMaster BOXER,1.0
+mix2_test_620,mix2,1,WFLY ET16S,0.9983524
+mix2_test_621,mix2,1,RadioMaster BOXER,1.0
+mix2_test_622,mix2,1,FLYSKY NV 14,0.99999845
+mix2_test_623,mix2,1,WFLY ET16S,0.9900761
+mix2_test_624,mix2,1,FUTABA-T14SG,1.0
+mix2_test_625,mix2,1,YunZhuo-H30,0.9999989
+mix2_test_626,mix2,1,WFLY ET16S,1.0
+mix2_test_627,mix2,1,FUTABA-T14SG,0.9998634
+mix2_test_628,mix2,1,WFLY ET16S,0.99999964
+mix2_test_629,mix2,1,FUTABA-T14SG,1.0
+mix2_test_630,mix2,1,WFLY ET16S,0.99996483
+mix2_test_631,mix2,1,YunZhuo-H30,1.0
+mix2_test_632,mix2,1,RadioMaster BOXER,1.0
+mix2_test_633,mix2,1,WFLY ET16S,1.0
+mix2_test_634,mix2,1,RadioMaster BOXER,1.0
+mix2_test_635,mix2,1,RadioMaster BOXER,1.0
+mix2_test_636,mix2,1,FUTABA-T14SG,0.9895047
+mix2_test_637,mix2,1,YunZhuo-H30,0.9995987
+mix2_test_638,mix2,1,FUTABA-T14SG,1.0
+mix2_test_639,mix2,1,YunZhuo-H30,0.9999987
+mix2_test_640,mix2,1,WFLY ET16S,0.9999994
+mix2_test_641,mix2,1,FUTABA-T14SG,1.0
+mix2_test_642,mix2,1,FUTABA-T14SG,0.9997789
+mix2_test_643,mix2,1,FUTABA-T14SG,1.0
+mix2_test_644,mix2,1,FUTABA-T14SG,1.0
+mix2_test_645,mix2,1,YunZhuo-H30,0.99999607
+mix2_test_646,mix2,1,FUTABA-T14SG,0.9991393
+mix2_test_647,mix2,1,FUTABA-T14SG,0.99998426
+mix2_test_648,mix2,1,WFLY ET16S,1.0
+mix2_test_649,mix2,1,YunZhuo-H30,1.0
+mix2_test_650,mix2,1,FUTABA-T14SG,1.0
+mix2_test_651,mix2,1,FUTABA-T14SG,0.9999932
+mix2_test_652,mix2,1,FUTABA-T14SG,1.0
+mix2_test_653,mix2,1,YunZhuo-H30,1.0
+mix2_test_654,mix2,1,RadioMaster BOXER,1.0
+mix2_test_655,mix2,1,YunZhuo-H30,0.99999976
+mix2_test_656,mix2,1,WFLY ET16S,0.9998023
+mix2_test_657,mix2,1,YunZhuo-H30,0.99999905
+mix2_test_658,mix2,1,RadioMaster BOXER,1.0
+mix2_test_659,mix2,1,FUTABA-T14SG,1.0
+mix2_test_660,mix2,1,FLYSKY NV 14,0.99999905
+mix2_test_661,mix2,1,FLYSKY NV 14,0.9999989
+mix2_test_662,mix2,1,RadioMaster BOXER,1.0
+mix2_test_663,mix2,1,RadioMaster BOXER,1.0
+mix2_test_664,mix2,1,YunZhuo-H30,0.999655
+mix2_test_665,mix2,1,YunZhuo-H30,1.0
+mix2_test_666,mix2,1,FLYSKY NV 14,1.0
+mix2_test_667,mix2,1,FUTABA-T14SG,0.99999106
+mix2_test_668,mix2,1,RadioMaster BOXER,1.0
+mix2_test_669,mix2,1,WFLY ET16S,0.9990113
+mix2_test_670,mix2,1,FLYSKY NV 14,0.99991214
+mix2_test_671,mix2,1,WFLY ET16S,1.0
+mix2_test_672,mix2,1,FLYSKY NV 14,0.99999344
+mix2_test_673,mix2,1,FUTABA-T14SG,1.0
+mix2_test_674,mix2,1,YunZhuo-H30,0.9999989
+mix2_test_675,mix2,1,YunZhuo-H30,0.99999976
+mix2_test_676,mix2,1,WFLY ET16S,0.9999989
+mix2_test_677,mix2,1,WFLY ET16S,0.9916712
+mix2_test_678,mix2,1,FUTABA-T14SG,0.9997372
+mix2_test_679,mix2,1,FLYSKY NV 14,1.0
+mix2_test_680,mix2,1,FLYSKY NV 14,0.99999976
+mix2_test_681,mix2,1,RadioMaster BOXER,1.0
+mix2_test_682,mix2,1,WFLY ET16S,0.9677289
+mix2_test_683,mix2,1,FLYSKY NV 14,0.9977501
+mix2_test_684,mix2,1,WFLY ET16S,1.0
+mix2_test_685,mix2,1,YunZhuo-H30,0.99790204
+mix2_test_686,mix2,1,RadioMaster BOXER,1.0
+mix2_test_687,mix2,1,FUTABA-T14SG,1.0
+mix2_test_688,mix2,1,FUTABA-T14SG,1.0
+mix2_test_689,mix2,1,WFLY ET16S,0.9999999
+mix2_test_690,mix2,1,YunZhuo-H30,0.41278136
+mix2_test_691,mix2,1,YunZhuo-H30,1.0
+mix2_test_692,mix2,1,FLYSKY NV 14,0.9999999
+mix2_test_693,mix2,1,FUTABA-T14SG,1.0
+mix2_test_694,mix2,1,FUTABA-T14SG,1.0
+mix2_test_695,mix2,1,YunZhuo-H30,0.06657261
+mix2_test_696,mix2,1,FUTABA-T14SG,0.99999857
+mix2_test_697,mix2,1,YunZhuo-H30,1.0
+mix2_test_698,mix2,1,YunZhuo-H30,0.99999416
+mix2_test_699,mix2,1,YunZhuo-H30,0.9999999
+mix2_test_700,mix2,1,FLYSKY NV 14,0.9997805
+mix2_test_701,mix2,1,RadioMaster BOXER,1.0
+mix2_test_702,mix2,1,FUTABA-T14SG,1.0
+mix2_test_703,mix2,1,FUTABA-T14SG,0.99955255
+mix2_test_704,mix2,1,FLYSKY NV 14,0.99999464
+mix2_test_705,mix2,1,YunZhuo-H30,0.99959165
+mix2_test_706,mix2,1,FUTABA-T14SG,0.99997413
+mix2_test_707,mix2,1,RadioMaster BOXER,1.0
+mix2_test_708,mix2,1,YunZhuo-H30,0.5944124
+mix2_test_709,mix2,1,FUTABA-T14SG,1.0
+mix2_test_710,mix2,1,WFLY ET16S,0.99997103
+mix2_test_711,mix2,1,YunZhuo-H30,0.99999666
+mix2_test_712,mix2,1,FUTABA-T14SG,1.0
+mix2_test_713,mix2,1,FUTABA-T14SG,0.9995863
+mix2_test_714,mix2,1,FUTABA-T14SG,0.9981273
+mix2_test_715,mix2,1,FUTABA-T14SG,1.0
+mix2_test_716,mix2,1,WFLY ET16S,0.99997854
+mix2_test_717,mix2,1,WFLY ET16S,0.9999778
+mix2_test_718,mix2,1,WFLY ET16S,1.0
+mix2_test_719,mix2,1,FLYSKY NV 14,1.0
+mix2_test_720,mix2,1,FLYSKY NV 14,0.9999968
+mix2_test_721,mix2,1,FUTABA-T14SG,0.99999774
+mix2_test_722,mix2,1,FUTABA-T14SG,1.0
+mix2_test_723,mix2,1,FLYSKY NV 14,0.99995196
+mix2_test_724,mix2,1,YunZhuo-H30,1.0
+mix2_test_725,mix2,1,RadioMaster BOXER,1.0
+mix2_test_726,mix2,1,FUTABA-T14SG,1.0
+mix2_test_727,mix2,1,RadioMaster BOXER,1.0
+mix2_test_728,mix2,1,RadioMaster BOXER,1.0
+mix2_test_729,mix2,1,YunZhuo-H30,1.0
+mix2_test_730,mix2,1,RadioMaster BOXER,1.0
+mix2_test_731,mix2,1,RadioMaster BOXER,1.0
+mix2_test_732,mix2,1,YunZhuo-H30,0.99994826
+mix2_test_733,mix2,1,FUTABA-T14SG,0.9999925
+mix2_test_734,mix2,1,FLYSKY NV 14,0.9999988
+mix2_test_735,mix2,1,FUTABA-T14SG,1.0
+mix2_test_736,mix2,1,FUTABA-T14SG,0.9999994
+mix2_test_737,mix2,1,RadioMaster BOXER,1.0
+mix2_test_738,mix2,1,FLYSKY NV 14,0.9999989
+mix2_test_739,mix2,1,YunZhuo-H30,0.99999726
+mix2_test_740,mix2,1,YunZhuo-H30,1.0
+mix2_test_741,mix2,1,FUTABA-T14SG,1.0
+mix2_test_742,mix2,1,FLYSKY NV 14,0.9999926
+mix2_test_743,mix2,1,FUTABA-T14SG,0.9997236
+mix2_test_744,mix2,1,FUTABA-T14SG,1.0
+mix2_test_745,mix2,1,YunZhuo-H30,1.0
+mix2_test_746,mix2,1,FUTABA-T14SG,0.99999905
+mix2_test_747,mix2,1,FLYSKY NV 14,1.0
+mix2_test_748,mix2,1,FUTABA-T14SG,0.99994683
+mix2_test_749,mix2,1,WFLY ET16S,0.99998355
+mix2_test_750,mix2,1,FLYSKY NV 14,1.0
+mix2_test_751,mix2,1,FUTABA-T14SG,0.9853249
+mix2_test_752,mix2,1,FUTABA-T14SG,0.9999999
+mix2_test_753,mix2,1,WFLY ET16S,0.9999087
+mix2_test_754,mix2,1,RadioMaster BOXER,1.0
+mix2_test_755,mix2,1,FLYSKY NV 14,1.0
+mix2_test_756,mix2,1,FUTABA-T14SG,0.9999999
+mix2_test_757,mix2,1,WFLY ET16S,0.99998677
+mix2_test_758,mix2,1,FUTABA-T14SG,0.9997621
+mix2_test_759,mix2,1,FUTABA-T14SG,0.9999832
+mix2_test_760,mix2,1,WFLY ET16S,1.0
+mix2_test_761,mix2,1,WFLY ET16S,0.99998987
+mix2_test_762,mix2,1,FUTABA-T14SG,0.9999999
+mix2_test_763,mix2,1,YunZhuo-H30,0.99999774
+mix2_test_764,mix2,1,WFLY ET16S,0.99995613
+mix2_test_765,mix2,1,WFLY ET16S,1.0
+mix2_test_766,mix2,1,YunZhuo-H30,0.9999982
+mix2_test_767,mix2,1,FUTABA-T14SG,0.9999509
+mix2_test_768,mix2,1,YunZhuo-H30,0.99999475
+mix2_test_769,mix2,1,WFLY ET16S,0.9999913
+mix2_test_770,mix2,1,FUTABA-T14SG,0.999967
+mix2_test_771,mix2,1,WFLY ET16S,1.0
+mix2_test_772,mix2,1,FLYSKY NV 14,0.99999917
+mix2_test_773,mix2,1,FUTABA-T14SG,0.99992657
+mix2_test_774,mix2,1,YunZhuo-H30,0.9904845
+mix2_test_775,mix2,1,WFLY ET16S,0.9999974
+mix2_test_776,mix2,1,YunZhuo-H30,0.9992532
+mix2_test_777,mix2,1,YunZhuo-H30,1.0
+mix2_test_778,mix2,1,YunZhuo-H30,0.9999999
+mix2_test_779,mix2,1,RadioMaster BOXER,1.0
+mix2_test_780,mix2,1,FUTABA-T14SG,0.99998295
+mix2_test_781,mix2,1,YunZhuo-H30,0.9999571
+mix2_test_782,mix2,1,FUTABA-T14SG,0.99999976
+mix2_test_783,mix2,1,FUTABA-T14SG,0.9999572
+mix2_test_784,mix2,1,FLYSKY NV 14,1.0
+mix2_test_785,mix2,1,FUTABA-T14SG,1.0
+mix2_test_786,mix2,1,FLYSKY NV 14,0.9999962
+mix2_test_787,mix2,1,RadioMaster BOXER,0.9999999
+mix2_test_788,mix2,1,FUTABA-T14SG,0.9998977
+mix2_test_789,mix2,1,RadioMaster BOXER,1.0
+mix2_test_790,mix2,1,RadioMaster BOXER,1.0
+mix2_test_791,mix2,1,FLYSKY NV 14,0.9999999
+mix2_test_792,mix2,1,RadioMaster BOXER,1.0
+mix2_test_793,mix2,1,FUTABA-T14SG,1.0
+mix2_test_794,mix2,1,FUTABA-T14SG,1.0
+mix2_test_795,mix2,1,WFLY ET16S,0.9999821
+mix2_test_796,mix2,1,FLYSKY NV 14,1.0
+mix2_test_797,mix2,1,FUTABA-T14SG,0.999616
+mix2_test_798,mix2,1,FLYSKY NV 14,0.99999964
+mix2_test_799,mix2,1,FUTABA-T14SG,0.9542406
+mix2_test_800,mix2,1,WFLY ET16S,1.0
+mix2_test_801,mix2,1,YunZhuo-H30,1.0
+mix2_test_802,mix2,1,WFLY ET16S,0.99999726
+mix2_test_803,mix2,1,FUTABA-T14SG,1.0
+mix2_test_804,mix2,1,FLYSKY NV 14,0.9999994
+mix2_test_805,mix2,1,FUTABA-T14SG,0.99803835
+mix2_test_806,mix2,1,YunZhuo-H30,0.93613535
+mix2_test_807,mix2,1,FUTABA-T14SG,1.0
+mix2_test_808,mix2,1,WFLY ET16S,0.9999999
+mix2_test_809,mix2,1,FUTABA-T14SG,1.0
+mix2_test_810,mix2,1,FUTABA-T14SG,1.0
+mix2_test_811,mix2,1,YunZhuo-H30,1.0
+mix2_test_812,mix2,1,FUTABA-T14SG,0.9577331
+mix2_test_813,mix2,1,FUTABA-T14SG,1.0
+mix2_test_814,mix2,1,RadioMaster BOXER,1.0
+mix2_test_815,mix2,1,FUTABA-T14SG,0.99999976
+mix2_test_816,mix2,1,FUTABA-T14SG,1.0
+mix2_test_817,mix2,1,YunZhuo-H30,0.9991456
+mix2_test_818,mix2,1,FLYSKY NV 14,0.9999994
+mix2_test_819,mix2,1,WFLY ET16S,1.0
+mix2_test_820,mix2,1,FUTABA-T14SG,0.9999987
+mix2_test_821,mix2,1,YunZhuo-H30,0.4930361
+mix2_test_822,mix2,1,YunZhuo-H30,0.9998313
+mix2_test_823,mix2,1,FLYSKY NV 14,1.0
+mix2_test_824,mix2,1,RadioMaster BOXER,1.0
+mix2_test_825,mix2,1,RadioMaster BOXER,1.0
+mix2_test_826,mix2,1,YunZhuo-H30,0.9999999
+mix2_test_827,mix2,1,FUTABA-T14SG,1.0
+mix2_test_828,mix2,1,FUTABA-T14SG,1.0
+mix2_test_829,mix2,1,FUTABA-T14SG,1.0
+mix2_test_830,mix2,1,FUTABA-T14SG,1.0
+mix2_test_831,mix2,1,WFLY ET16S,1.0
+mix2_test_832,mix2,1,WFLY ET16S,1.0
+mix2_test_833,mix2,1,WFLY ET16S,1.0
+mix2_test_834,mix2,1,WFLY ET16S,0.99992406
+mix2_test_835,mix2,1,FUTABA-T14SG,1.0
+mix2_test_836,mix2,1,FUTABA-T14SG,0.99999774
+mix2_test_837,mix2,1,YunZhuo-H30,0.9821284
+mix2_test_838,mix2,1,FLYSKY NV 14,0.99999976
+mix2_test_839,mix2,1,FUTABA-T14SG,1.0
+mix2_test_840,mix2,1,FUTABA-T14SG,0.9999939
+mix2_test_841,mix2,1,WFLY ET16S,1.0
+mix2_test_842,mix2,1,WFLY ET16S,0.98945194
+mix2_test_843,mix2,1,FUTABA-T14SG,0.9999999
+mix2_test_844,mix2,1,FUTABA-T14SG,0.99999917
+mix2_test_845,mix2,1,YunZhuo-H30,0.99999523
+mix2_test_846,mix2,1,FUTABA-T14SG,1.0
+mix2_test_847,mix2,1,WFLY ET16S,1.0
+mix2_test_848,mix2,1,YunZhuo-H30,0.999663
+mix2_test_849,mix2,1,FUTABA-T14SG,1.0
+mix2_test_850,mix2,1,FUTABA-T14SG,1.0
+mix2_test_851,mix2,1,YunZhuo-H30,0.9986519
+mix2_test_852,mix2,1,FUTABA-T14SG,1.0
+mix2_test_853,mix2,1,YunZhuo-H30,0.96323603
+mix2_test_854,mix2,1,FUTABA-T14SG,0.9999999
+mix2_test_855,mix2,1,RadioMaster BOXER,1.0
+mix2_test_856,mix2,1,WFLY ET16S,1.0
+mix2_test_857,mix2,1,FLYSKY NV 14,0.9986669
+mix2_test_858,mix2,1,FUTABA-T14SG,0.99999905
+mix2_test_859,mix2,1,YunZhuo-H30,1.0
+mix2_test_860,mix2,1,FUTABA-T14SG,1.0
+mix2_test_861,mix2,1,YunZhuo-H30,1.0
+mix2_test_862,mix2,1,FLYSKY NV 14,1.0
+mix2_test_863,mix2,1,RadioMaster BOXER,1.0
+mix2_test_864,mix2,1,FLYSKY NV 14,0.99996305
+mix2_test_865,mix2,1,FUTABA-T14SG,1.0
+mix2_test_866,mix2,1,FLYSKY NV 14,1.0
+mix2_test_867,mix2,1,FUTABA-T14SG,0.99999976
+mix2_test_868,mix2,1,YunZhuo-H30,0.99999774
+mix2_test_869,mix2,1,FLYSKY NV 14,0.9999999
+mix2_test_870,mix2,1,FLYSKY NV 14,0.9999999
+mix2_test_871,mix2,1,YunZhuo-H30,0.99844754
+mix2_test_872,mix2,1,YunZhuo-H30,1.0
+mix2_test_873,mix2,1,FUTABA-T14SG,0.97381955
+mix2_test_874,mix2,1,YunZhuo-H30,0.9999999
+mix2_test_875,mix2,1,FUTABA-T14SG,0.9999968
+mix2_test_876,mix2,1,YunZhuo-H30,1.0
+mix2_test_877,mix2,1,YunZhuo-H30,0.9999999
+mix2_test_878,mix2,1,WFLY ET16S,0.9999838
+mix2_test_879,mix2,1,FLYSKY NV 14,0.9998356
+mix2_test_880,mix2,1,FLYSKY NV 14,0.99999833
+mix2_test_881,mix2,1,FLYSKY NV 14,0.999997
+mix2_test_882,mix2,1,FUTABA-T14SG,0.9999999
+mix2_test_883,mix2,1,RadioMaster BOXER,1.0
+mix2_test_884,mix2,1,WFLY ET16S,0.9877401
+mix2_test_885,mix2,1,FLYSKY NV 14,0.99999976
+mix2_test_886,mix2,1,FLYSKY NV 14,1.0
+mix2_test_887,mix2,1,FUTABA-T14SG,1.0
+mix2_test_888,mix2,1,FUTABA-T14SG,0.999762
+mix2_test_889,mix2,1,WFLY ET16S,0.99999166
+mix2_test_890,mix2,1,FUTABA-T14SG,0.97909373
+mix2_test_891,mix2,1,FUTABA-T14SG,0.02119942
+mix2_test_892,mix2,1,WFLY ET16S,1.0
+mix2_test_893,mix2,1,FUTABA-T14SG,1.0
+mix2_test_894,mix2,1,WFLY ET16S,1.0
+mix2_test_895,mix2,1,YunZhuo-H30,1.0
+mix2_test_896,mix2,1,RadioMaster BOXER,1.0
+mix2_test_897,mix2,1,YunZhuo-H30,1.0
+mix2_test_898,mix2,1,WFLY ET16S,0.9999993
+mix2_test_899,mix2,1,WFLY ET16S,1.0
+mix2_test_900,mix2,1,YunZhuo-H30,0.9933729
+mix2_test_901,mix2,1,YunZhuo-H30,0.9999974
+mix2_test_902,mix2,1,FLYSKY NV 14,0.9999999
+mix2_test_903,mix2,1,WFLY ET16S,1.0
+mix2_test_904,mix2,1,WFLY ET16S,0.99091524
+mix2_test_905,mix2,1,FLYSKY NV 14,0.9999999
+mix2_test_906,mix2,1,FLYSKY NV 14,1.0
+mix2_test_907,mix2,1,WFLY ET16S,0.9999994
+mix2_test_908,mix2,1,WFLY ET16S,0.9999982
+mix2_test_909,mix2,1,FUTABA-T14SG,0.99994206
+mix2_test_910,mix2,1,YunZhuo-H30,0.9999739
+mix2_test_911,mix2,1,FUTABA-T14SG,0.99999976
+mix2_test_912,mix2,1,YunZhuo-H30,0.95519894
+mix2_test_913,mix2,1,WFLY ET16S,1.0
+mix2_test_914,mix2,1,WFLY ET16S,1.0
+mix2_test_915,mix2,1,FLYSKY NV 14,1.0
+mix2_test_916,mix2,1,YunZhuo-H30,0.9999945
+mix2_test_917,mix2,1,FLYSKY NV 14,0.9999976
+mix2_test_918,mix2,1,WFLY ET16S,0.9999999
+mix2_test_919,mix2,1,YunZhuo-H30,0.99999857
+mix2_test_920,mix2,1,YunZhuo-H30,0.9993018
+mix2_test_921,mix2,1,FLYSKY NV 14,0.9999999
+mix2_test_922,mix2,1,FUTABA-T14SG,1.0
+mix2_test_923,mix2,1,RadioMaster BOXER,1.0
+mix2_test_924,mix2,1,FLYSKY NV 14,1.0
+mix2_test_925,mix2,1,FUTABA-T14SG,1.0
+mix2_test_926,mix2,1,FLYSKY NV 14,1.0
+mix2_test_927,mix2,1,FUTABA-T14SG,1.0
+mix2_test_928,mix2,1,FUTABA-T14SG,1.0
+mix2_test_929,mix2,1,YunZhuo-H30,0.692985
+mix2_test_930,mix2,1,RadioMaster BOXER,1.0
+mix2_test_931,mix2,1,FUTABA-T14SG,1.0
+mix2_test_932,mix2,1,WFLY ET16S,1.0
+mix2_test_933,mix2,1,WFLY ET16S,1.0
+mix2_test_934,mix2,1,FLYSKY NV 14,1.0
+mix2_test_935,mix2,1,FUTABA-T14SG,1.0
+mix2_test_936,mix2,1,WFLY ET16S,1.0
+mix2_test_937,mix2,1,WFLY ET16S,1.0
+mix2_test_938,mix2,1,YunZhuo-H30,1.0
+mix2_test_939,mix2,1,FUTABA-T14SG,0.9999758
+mix2_test_940,mix2,1,FUTABA-T14SG,0.99999905
+mix2_test_941,mix2,1,WFLY ET16S,1.0
+mix2_test_942,mix2,1,FLYSKY NV 14,0.9999999
+mix2_test_943,mix2,1,FLYSKY NV 14,1.0
+mix2_test_944,mix2,1,YunZhuo-H30,1.0
+mix2_test_945,mix2,1,WFLY ET16S,0.99999917
+mix2_test_946,mix2,1,FUTABA-T14SG,1.0
+mix2_test_947,mix2,1,FLYSKY NV 14,1.0
+mix2_test_948,mix2,1,YunZhuo-H30,0.9999926
+mix2_test_949,mix2,1,FUTABA-T14SG,1.0
+mix2_test_950,mix2,1,YunZhuo-H30,1.0
+mix2_test_951,mix2,1,RadioMaster BOXER,1.0
+mix2_test_952,mix2,1,RadioMaster BOXER,1.0
+mix2_test_953,mix2,1,FUTABA-T14SG,0.99998903
+mix2_test_954,mix2,1,FLYSKY NV 14,0.9999993
+mix2_test_955,mix2,1,FUTABA-T14SG,0.99999845
+mix2_test_956,mix2,1,FUTABA-T14SG,1.0
+mix2_test_957,mix2,1,WFLY ET16S,0.99999416
+mix2_test_958,mix2,1,WFLY ET16S,0.999977
+mix2_test_959,mix2,1,RadioMaster BOXER,1.0
+mix2_test_960,mix2,1,RadioMaster BOXER,1.0
+mix2_test_961,mix2,1,FUTABA-T14SG,1.0
+mix2_test_962,mix2,1,FLYSKY NV 14,0.99999976
+mix2_test_963,mix2,1,WFLY ET16S,0.99918956
+mix2_test_964,mix2,1,FLYSKY NV 14,0.99999976
+mix2_test_965,mix2,1,RadioMaster BOXER,1.0
+mix2_test_966,mix2,1,FLYSKY NV 14,1.0
+mix2_test_967,mix2,1,FLYSKY NV 14,0.9999995
+mix2_test_968,mix2,1,RadioMaster BOXER,1.0
+mix2_test_969,mix2,1,WFLY ET16S,0.998536
+mix2_test_970,mix2,1,YunZhuo-H30,1.0
+mix2_test_971,mix2,1,YunZhuo-H30,1.0
+mix2_test_972,mix2,1,FUTABA-T14SG,1.0
+mix2_test_973,mix2,1,YunZhuo-H30,1.0
+mix2_test_974,mix2,1,FUTABA-T14SG,1.0
+mix2_test_975,mix2,1,FLYSKY NV 14,0.99999714
+mix2_test_976,mix2,1,FLYSKY NV 14,1.0
+mix2_test_977,mix2,1,FUTABA-T14SG,1.0
+mix2_test_978,mix2,1,FLYSKY NV 14,0.9999888
+mix2_test_979,mix2,1,FUTABA-T14SG,1.0
+mix2_test_980,mix2,1,YunZhuo-H30,1.0
+mix2_test_981,mix2,1,FUTABA-T14SG,1.0
+mix2_test_982,mix2,1,YunZhuo-H30,0.9999999
+mix2_test_983,mix2,1,FLYSKY NV 14,0.99325657
+mix2_test_984,mix2,1,FLYSKY NV 14,1.0
+mix2_test_985,mix2,1,YunZhuo-H30,0.9999988
+mix2_test_986,mix2,1,RadioMaster BOXER,1.0
+mix2_test_987,mix2,1,YunZhuo-H30,1.0
+mix2_test_988,mix2,1,RadioMaster BOXER,1.0
+mix2_test_989,mix2,1,RadioMaster BOXER,1.0
+mix2_test_990,mix2,1,WFLY ET16S,0.9999323
+mix2_test_991,mix2,1,FUTABA-T14SG,0.999161
+mix2_test_992,mix2,1,FUTABA-T14SG,1.0
+mix2_test_993,mix2,1,FLYSKY NV 14,0.9999001
+mix2_test_994,mix2,1,YunZhuo-H30,0.4273486
+mix2_test_995,mix2,1,FUTABA-T14SG,0.999987
+mix2_test_996,mix2,1,YunZhuo-H30,0.98971367
+mix2_test_997,mix2,1,FUTABA-T14SG,1.0
+mix2_test_998,mix2,1,YunZhuo-H30,0.56242126
+mix2_test_999,mix2,1,YunZhuo-H30,1.0
+mix2_test_1000,mix2,1,FUTABA-T14SG,0.99997926
+mix2_test_1001,mix2,1,FLYSKY NV 14,0.999997
+mix2_test_1002,mix2,1,WFLY ET16S,0.99987376
+mix2_test_1003,mix2,1,YunZhuo-H30,1.0
+mix2_test_1004,mix2,1,FLYSKY NV 14,1.0
+mix2_test_1005,mix2,1,FLYSKY NV 14,0.9999603
+mix2_test_1006,mix2,1,YunZhuo-H30,0.9999716
+mix2_test_1007,mix2,1,WFLY ET16S,0.9991574
+mix2_test_1008,mix2,1,RadioMaster BOXER,1.0
+mix2_test_1009,mix2,1,YunZhuo-H30,0.9999999
+mix2_test_1010,mix2,1,FLYSKY NV 14,0.99998784
+mix2_test_1011,mix2,1,FUTABA-T14SG,0.9999708
+mix2_test_1012,mix2,1,YunZhuo-H30,1.0
+mix2_test_1013,mix2,1,FUTABA-T14SG,1.0
+mix2_test_1014,mix2,1,YunZhuo-H30,0.9999999
+mix2_test_1015,mix2,1,WFLY ET16S,1.0
+mix2_test_1016,mix2,1,YunZhuo-H30,1.0
+mix2_test_1017,mix2,1,WFLY ET16S,0.8971906
+mix2_test_1018,mix2,1,FUTABA-T14SG,0.9999981
+mix2_test_1019,mix2,1,YunZhuo-H30,0.9999999
+mix2_test_1020,mix2,1,FLYSKY NV 14,0.9999999
+mix2_test_1021,mix2,1,WFLY ET16S,1.0
+mix2_test_1022,mix2,1,FUTABA-T14SG,1.0
+mix2_test_1023,mix2,1,FUTABA-T14SG,1.0
+mix2_test_1024,mix2,1,YunZhuo-H30,1.0
+mix2_test_1025,mix2,1,WFLY ET16S,1.0
+mix2_test_1026,mix2,1,YunZhuo-H30,0.9571586
+mix2_test_1027,mix2,1,FUTABA-T14SG,1.0
+mix2_test_1028,mix2,1,FUTABA-T14SG,1.0
+mix2_test_1029,mix2,1,WFLY ET16S,0.9999945
+mix2_test_1030,mix2,1,FUTABA-T14SG,0.9999999
+mix2_test_1031,mix2,1,RadioMaster BOXER,0.9999975
+mix2_test_1032,mix2,1,FUTABA-T14SG,1.0
+mix2_test_1033,mix2,1,YunZhuo-H30,1.0
+mix2_test_1034,mix2,1,FUTABA-T14SG,1.0
+mix2_test_1035,mix2,1,FLYSKY NV 14,0.999456
+mix2_test_1036,mix2,1,FUTABA-T14SG,0.9999999
+mix2_test_1037,mix2,1,WFLY ET16S,0.99999857
+mix2_test_1038,mix2,1,WFLY ET16S,0.99806184
+mix2_test_1039,mix2,1,FLYSKY NV 14,0.9999634
+mix2_test_1040,mix2,1,FUTABA-T14SG,1.0
+mix2_test_1041,mix2,1,YunZhuo-H30,0.99999917
+mix2_test_1042,mix2,1,WFLY ET16S,0.99999964
+mix2_test_1043,mix2,1,YunZhuo-H30,0.9970317
+mix2_test_1044,mix2,1,FUTABA-T14SG,0.24559852
+mix2_test_1045,mix2,1,FUTABA-T14SG,0.9999999
+mix2_test_1046,mix2,1,YunZhuo-H30,0.9999994
+mix2_test_1047,mix2,1,RadioMaster BOXER,1.0
+mix2_test_1048,mix2,1,WFLY ET16S,0.9999894
+mix2_test_1049,mix2,1,YunZhuo-H30,1.0
+mix2_test_1050,mix2,1,FLYSKY NV 14,0.9976755
+mix2_test_1051,mix2,1,FUTABA-T14SG,1.0
+mix2_test_1052,mix2,1,FUTABA-T14SG,1.0
+mix2_test_1053,mix2,1,WFLY ET16S,0.9996209
+mix2_test_1054,mix2,1,FUTABA-T14SG,0.16801852
+mix2_test_1055,mix2,1,FLYSKY NV 14,0.99999964
+mix2_test_1056,mix2,1,YunZhuo-H30,0.9999474
+mix2_test_1057,mix2,1,WFLY ET16S,0.9999993
+mix2_test_1058,mix2,1,YunZhuo-H30,1.0
+mix2_test_1059,mix2,1,RadioMaster BOXER,1.0
+mix2_test_1060,mix2,1,FUTABA-T14SG,0.99999976
+mix2_test_1061,mix2,1,FUTABA-T14SG,1.0
+mix2_test_1062,mix2,1,WFLY ET16S,1.0
+mix2_test_1063,mix2,1,FLYSKY NV 14,0.99964464
+mix2_test_1064,mix2,1,RadioMaster BOXER,1.0
+mix2_test_1065,mix2,1,FLYSKY NV 14,0.99965894
+mix2_test_1066,mix2,1,FUTABA-T14SG,1.0
+mix2_test_1067,mix2,1,YunZhuo-H30,1.0
+mix2_test_1068,mix2,1,FUTABA-T14SG,1.0
+mix2_test_1069,mix2,1,RadioMaster BOXER,1.0
+mix2_test_1070,mix2,1,YunZhuo-H30,0.9805611
+mix2_test_1071,mix2,1,WFLY ET16S,1.0
+mix2_test_1072,mix2,1,WFLY ET16S,0.99995255
+mix2_test_1073,mix2,1,WFLY ET16S,1.0
+mix2_test_1074,mix2,1,FUTABA-T14SG,1.0
+mix2_test_1075,mix2,1,RadioMaster BOXER,1.0
+mix2_test_1076,mix2,1,FUTABA-T14SG,1.0
+mix2_test_1077,mix2,1,WFLY ET16S,0.99992573
+mix2_test_1078,mix2,1,WFLY ET16S,0.9999943
+mix2_test_1079,mix2,1,FUTABA-T14SG,0.96702707
+mix2_test_1080,mix2,1,RadioMaster BOXER,1.0
+mix2_test_1081,mix2,1,RadioMaster BOXER,1.0
+mix2_test_1082,mix2,1,FLYSKY NV 14,0.99999964
+mix2_test_1083,mix2,1,WFLY ET16S,1.0
+mix2_test_1084,mix2,1,RadioMaster BOXER,1.0
+mix2_test_1085,mix2,1,YunZhuo-H30,1.0
+mix2_test_1086,mix2,1,YunZhuo-H30,0.95635253
+mix2_test_1087,mix2,1,RadioMaster BOXER,1.0
+mix2_test_1088,mix2,1,WFLY ET16S,1.0
+mix2_test_1089,mix2,1,YunZhuo-H30,1.0
+mix2_test_1090,mix2,1,WFLY ET16S,1.0
+mix2_test_1091,mix2,1,RadioMaster BOXER,1.0
+mix2_test_1092,mix2,1,RadioMaster BOXER,1.0
+mix2_test_1093,mix2,1,FLYSKY NV 14,1.0
+mix2_test_1094,mix2,1,FUTABA-T14SG,1.0
+mix2_test_1095,mix2,1,FLYSKY NV 14,0.9999958
+mix2_test_1096,mix2,1,FLYSKY NV 14,0.9999963
+mix2_test_1097,mix2,1,FUTABA-T14SG,1.0
+mix2_test_1098,mix2,1,YunZhuo-H30,0.9999268
+mix2_test_1099,mix2,1,RadioMaster BOXER,1.0
+mix2_test_1100,mix2,1,FLYSKY NV 14,0.9999887
+mix2_test_1101,mix2,1,YunZhuo-H30,0.9984615
+mix2_test_1102,mix2,1,RadioMaster BOXER,1.0
+mix2_test_1103,mix2,1,WFLY ET16S,0.9999999
+mix2_test_1104,mix2,1,WFLY ET16S,0.99973685
+mix2_test_1105,mix2,1,FUTABA-T14SG,1.0
+mix2_test_1106,mix2,1,YunZhuo-H30,0.9999851
+mix2_test_1107,mix2,1,WFLY ET16S,1.0
+mix2_test_1108,mix2,1,YunZhuo-H30,1.0
+mix2_test_1109,mix2,1,FUTABA-T14SG,1.0
+mix2_test_1110,mix2,1,FUTABA-T14SG,0.999998
+mix2_test_1111,mix2,1,YunZhuo-H30,1.0
+mix2_test_1112,mix2,1,YunZhuo-H30,0.9995752
+mix2_test_1113,mix2,1,WFLY ET16S,0.9997707
+mix2_test_1114,mix2,1,FUTABA-T14SG,1.0
+mix2_test_1115,mix2,1,FUTABA-T14SG,0.9999895
+mix2_test_1116,mix2,1,FUTABA-T14SG,1.0
+mix2_test_1117,mix2,1,RadioMaster BOXER,1.0
+mix2_test_1118,mix2,1,FLYSKY NV 14,1.0
+mix2_test_1119,mix2,1,YunZhuo-H30,1.0
+mix2_test_1120,mix2,1,YunZhuo-H30,0.9939476
+mix2_test_1121,mix2,1,FUTABA-T14SG,1.0
+mix2_test_1122,mix2,1,WFLY ET16S,1.0
+mix2_test_1123,mix2,1,FUTABA-T14SG,1.0
+mix2_test_1124,mix2,1,YunZhuo-H30,0.99999964
+mix2_test_1125,mix2,1,YunZhuo-H30,0.99769294
+mix2_test_1126,mix2,1,RadioMaster BOXER,1.0
+mix2_test_1127,mix2,1,YunZhuo-H30,0.99998474
+mix2_test_1128,mix2,1,WFLY ET16S,1.0
+mix2_test_1129,mix2,1,WFLY ET16S,0.9994499
+mix2_test_1130,mix2,1,FUTABA-T14SG,1.0
+mix2_test_1131,mix2,1,FUTABA-T14SG,1.0
+mix2_test_1132,mix2,1,WFLY ET16S,0.99999285
+mix2_test_1133,mix2,1,FUTABA-T14SG,0.9999999
+mix2_test_1134,mix2,1,FUTABA-T14SG,1.0
+mix2_test_1135,mix2,1,FLYSKY NV 14,1.0
+mix2_test_1136,mix2,1,YunZhuo-H30,0.99995434
+mix2_test_1137,mix2,1,YunZhuo-H30,1.0
+mix2_test_1138,mix2,1,FUTABA-T14SG,1.0
+mix2_test_1139,mix2,1,FLYSKY NV 14,1.0
+mix2_test_1140,mix2,1,WFLY ET16S,1.0
+mix2_test_1141,mix2,1,FUTABA-T14SG,0.6399063
+mix2_test_1142,mix2,1,FUTABA-T14SG,0.99999976
+mix2_test_1143,mix2,1,FLYSKY NV 14,1.0
+mix2_test_1144,mix2,1,WFLY ET16S,1.0
+mix2_test_1145,mix2,1,FUTABA-T14SG,1.0
+mix2_test_1146,mix2,1,WFLY ET16S,0.9869866
+mix2_test_1147,mix2,1,FUTABA-T14SG,1.0
+mix2_test_1148,mix2,1,WFLY ET16S,0.8252394
+mix2_test_1149,mix2,1,FLYSKY NV 14,0.983678
+mix2_test_1150,mix2,1,FUTABA-T14SG,1.0
+mix2_test_1151,mix2,1,FUTABA-T14SG,0.60036695
+mix2_test_1152,mix2,1,FUTABA-T14SG,1.0
+mix2_test_1153,mix2,1,FLYSKY NV 14,1.0
+mix2_test_1154,mix2,1,FUTABA-T14SG,1.0
+mix2_test_1155,mix2,1,FUTABA-T14SG,0.9998479
+mix2_test_1156,mix2,1,RadioMaster BOXER,1.0
+mix2_test_1157,mix2,1,FUTABA-T14SG,0.9999951
+mix2_test_1158,mix2,1,YunZhuo-H30,1.0
+mix2_test_1159,mix2,1,FUTABA-T14SG,0.9999989
+mix2_test_1160,mix2,1,YunZhuo-H30,0.99999964
+mix2_test_1161,mix2,1,RadioMaster BOXER,1.0
+mix2_test_1162,mix2,1,FLYSKY NV 14,0.99998605
+mix2_test_1163,mix2,1,RadioMaster BOXER,1.0
+mix2_test_1164,mix2,1,YunZhuo-H30,0.9999999
+mix2_test_1165,mix2,1,FLYSKY NV 14,0.9888715
+mix2_test_1166,mix2,1,WFLY ET16S,0.9999573
+mix2_test_1167,mix2,1,RadioMaster BOXER,1.0
+mix2_test_1168,mix2,1,FLYSKY NV 14,0.99963284
+mix2_test_1169,mix2,1,FUTABA-T14SG,0.9999999
+mix2_test_1170,mix2,1,FUTABA-T14SG,1.0
+mix2_test_1171,mix2,1,FLYSKY NV 14,1.0
+mix2_test_1172,mix2,1,FLYSKY NV 14,0.9999956
+mix2_test_1173,mix2,1,FLYSKY NV 14,1.0
+mix2_test_1174,mix2,1,FUTABA-T14SG,0.9999976
+mix2_test_1175,mix2,1,WFLY ET16S,1.0
+mix2_test_1176,mix2,1,FUTABA-T14SG,0.9999969
+mix2_test_1177,mix2,1,FUTABA-T14SG,0.9999993
+mix2_test_1178,mix2,1,WFLY ET16S,1.0
+mix2_test_1179,mix2,1,FUTABA-T14SG,1.0
+mix2_test_1180,mix2,1,FUTABA-T14SG,0.9999994
+mix2_test_1181,mix2,1,WFLY ET16S,1.0
+mix2_test_1182,mix2,1,YunZhuo-H30,0.9995945
+mix2_test_1183,mix2,1,YunZhuo-H30,0.9763249
+mix2_test_1184,mix2,1,YunZhuo-H30,0.9848631
+mix2_test_1185,mix2,1,FLYSKY NV 14,0.99999976
+mix2_test_1186,mix2,1,FUTABA-T14SG,0.99999034
+mix2_test_1187,mix2,1,YunZhuo-H30,1.0
+mix2_test_1188,mix2,1,WFLY ET16S,0.99982554
+mix2_test_1189,mix2,1,FUTABA-T14SG,1.0
+mix2_test_1190,mix2,1,FUTABA-T14SG,0.9999999
+mix2_test_1191,mix2,1,FUTABA-T14SG,0.99999774
+mix2_test_1192,mix2,1,FUTABA-T14SG,0.97968644
+mix2_test_1193,mix2,1,RadioMaster BOXER,1.0
+mix2_test_1194,mix2,1,YunZhuo-H30,0.970554
+mix2_test_1195,mix2,1,RadioMaster BOXER,1.0
+mix2_test_1196,mix2,1,YunZhuo-H30,0.9999981
+mix2_test_1197,mix2,1,YunZhuo-H30,0.9955895
+mix2_test_1198,mix2,1,YunZhuo-H30,1.0
+mix2_test_1199,mix2,1,WFLY ET16S,1.0
+mix2_test_1200,mix2,1,WFLY ET16S,1.0
+mix2_test_1201,mix2,1,FLYSKY NV 14,1.0
+mix2_test_1202,mix2,1,WFLY ET16S,0.99999607
+mix2_test_1203,mix2,1,WFLY ET16S,1.0
+mix2_test_1204,mix2,1,YunZhuo-H30,1.0
+mix2_test_1205,mix2,1,YunZhuo-H30,1.0
+mix2_test_1206,mix2,1,WFLY ET16S,1.0
+mix2_test_1207,mix2,1,YunZhuo-H30,1.0
+mix2_test_1208,mix2,1,YunZhuo-H30,0.8433601
+mix2_test_1209,mix2,1,WFLY ET16S,0.9995919
+mix2_test_1210,mix2,1,YunZhuo-H30,0.99999976
+mix2_test_1211,mix2,1,FLYSKY NV 14,0.9999404
+mix2_test_1212,mix2,1,WFLY ET16S,1.0
+mix2_test_1213,mix2,1,YunZhuo-H30,0.9998766
+mix2_test_1214,mix2,1,WFLY ET16S,0.99999547
+mix2_test_1215,mix2,1,YunZhuo-H30,0.99999976
+mix2_test_1216,mix2,1,FLYSKY NV 14,0.99439645
+mix2_test_1217,mix2,1,YunZhuo-H30,1.0
+mix2_test_1218,mix2,1,YunZhuo-H30,1.0
+mix2_test_1219,mix2,1,WFLY ET16S,0.9939115
+mix2_test_1220,mix2,1,YunZhuo-H30,1.0
+mix2_test_1221,mix2,1,YunZhuo-H30,0.9944912
+mix2_test_1222,mix2,1,WFLY ET16S,1.0
+mix2_test_1223,mix2,1,RadioMaster BOXER,1.0
+mix2_test_1224,mix2,1,FLYSKY NV 14,0.9999759
+mix2_test_1225,mix2,1,YunZhuo-H30,0.99993885
+mix2_test_1226,mix2,1,YunZhuo-H30,0.19130766
+mix2_test_1227,mix2,1,RadioMaster BOXER,1.0
+mix2_test_1228,mix2,1,YunZhuo-H30,0.99989855
+mix2_test_1229,mix2,1,RadioMaster BOXER,1.0
+mix2_test_1230,mix2,1,YunZhuo-H30,0.99973947
+mix2_test_1231,mix2,1,YunZhuo-H30,0.9970198
+mix2_test_1232,mix2,1,WFLY ET16S,0.99998903
+mix2_test_1233,mix2,1,YunZhuo-H30,0.99995136
+mix2_test_1234,mix2,1,FLYSKY NV 14,1.0
+mix2_test_1235,mix2,1,FLYSKY NV 14,1.0
+mix2_test_1236,mix2,1,FLYSKY NV 14,0.99999917
+mix2_test_1237,mix2,1,FLYSKY NV 14,1.0
+mix2_test_1238,mix2,1,RadioMaster BOXER,1.0
+mix2_test_1239,mix2,1,FLYSKY NV 14,1.0
+mix2_test_1240,mix2,1,WFLY ET16S,1.0
+mix2_test_1241,mix2,1,YunZhuo-H30,0.99999857
+mix2_test_1242,mix2,1,RadioMaster BOXER,1.0
+mix2_test_1243,mix2,1,WFLY ET16S,1.0
+mix2_test_1244,mix2,1,RadioMaster BOXER,0.97751087
+mix2_test_1245,mix2,1,WFLY ET16S,0.98799765
+mix2_test_1246,mix2,1,YunZhuo-H30,1.0
+mix2_test_1247,mix2,1,RadioMaster BOXER,0.9999883
+mix2_test_1248,mix2,1,FLYSKY NV 14,1.0
+mix2_test_1249,mix2,1,WFLY ET16S,0.99999845
+mix2_test_1250,mix2,1,FLYSKY NV 14,1.0
+mix2_test_1251,mix2,1,FLYSKY NV 14,0.9998442
+mix2_test_1252,mix2,1,RadioMaster BOXER,1.0
+mix2_test_1253,mix2,1,RadioMaster BOXER,1.0
+mix2_test_1254,mix2,1,YunZhuo-H30,0.9999901
+mix2_test_1255,mix2,1,WFLY ET16S,1.0
+mix2_test_1256,mix2,1,FLYSKY NV 14,1.0
+mix2_test_1257,mix2,1,WFLY ET16S,1.0
+mix2_test_1258,mix2,1,WFLY ET16S,1.0
+mix2_test_1259,mix2,1,RadioMaster BOXER,1.0
+mix2_test_1260,mix2,1,FLYSKY NV 14,1.0
+mix2_test_1261,mix2,1,YunZhuo-H30,0.99834526
+mix2_test_1262,mix2,1,RadioMaster BOXER,1.0
+mix2_test_1263,mix2,1,YunZhuo-H30,0.9999999
+mix2_test_1264,mix2,1,WFLY ET16S,1.0
+mix2_test_1265,mix2,1,YunZhuo-H30,0.99999964
+mix2_test_1266,mix2,1,YunZhuo-H30,1.0
+mix2_test_1267,mix2,1,YunZhuo-H30,1.0
+mix2_test_1268,mix2,1,RadioMaster BOXER,1.0
+mix2_test_1269,mix2,1,WFLY ET16S,1.0
+mix2_test_1270,mix2,1,WFLY ET16S,0.999987
+mix2_test_1271,mix2,1,YunZhuo-H30,1.0
+mix2_test_1272,mix2,1,FLYSKY NV 14,1.0
+mix2_test_1273,mix2,1,RadioMaster BOXER,1.0
+mix2_test_1274,mix2,1,RadioMaster BOXER,1.0
+mix2_test_1275,mix2,1,WFLY ET16S,1.0
+mix2_test_1276,mix2,1,WFLY ET16S,0.99996865
+mix2_test_1277,mix2,1,YunZhuo-H30,0.999894
+mix2_test_1278,mix2,1,FLYSKY NV 14,0.99967635
+mix2_test_1279,mix2,1,WFLY ET16S,1.0
+mix2_test_1280,mix2,1,RadioMaster BOXER,0.9999999
+mix2_test_1281,mix2,1,RadioMaster BOXER,1.0
+mix2_test_1282,mix2,1,FLYSKY NV 14,0.99992585
+mix2_test_1283,mix2,1,YunZhuo-H30,0.999701
+mix2_test_1284,mix2,1,RadioMaster BOXER,1.0
+mix2_test_1285,mix2,1,WFLY ET16S,0.9999982
+mix2_test_1286,mix2,1,WFLY ET16S,0.9999995
+mix2_test_1287,mix2,1,WFLY ET16S,0.9999244
+mix2_test_1288,mix2,1,FLYSKY NV 14,0.9999969
+mix2_test_1289,mix2,1,FLYSKY NV 14,0.9999794
+mix2_test_1290,mix2,1,WFLY ET16S,0.9999995
+mix2_test_1291,mix2,1,RadioMaster BOXER,0.999671
+mix2_test_1292,mix2,1,WFLY ET16S,0.9999968
+mix2_test_1293,mix2,1,YunZhuo-H30,0.99999964
+mix2_test_1294,mix2,1,YunZhuo-H30,0.99946874
+mix2_test_1295,mix2,1,YunZhuo-H30,1.0
+mix2_test_1296,mix2,1,YunZhuo-H30,0.99977535
+mix2_test_1297,mix2,1,WFLY ET16S,0.9999801
+mix2_test_1298,mix2,1,YunZhuo-H30,0.95623416
+mix2_test_1299,mix2,1,WFLY ET16S,0.99999833
+mix2_test_1300,mix2,1,YunZhuo-H30,1.0
+mix2_test_1301,mix2,1,WFLY ET16S,0.99691665
+mix2_test_1302,mix2,1,RadioMaster BOXER,1.0
+mix2_test_1303,mix2,1,WFLY ET16S,1.0
+mix2_test_1304,mix2,1,FLYSKY NV 14,0.99999964
+mix2_test_1305,mix2,1,YunZhuo-H30,1.0
+mix2_test_1306,mix2,1,WFLY ET16S,0.9999242
+mix2_test_1307,mix2,1,FLYSKY NV 14,0.9999933
+mix2_test_1308,mix2,1,YunZhuo-H30,0.9999927
+mix2_test_1309,mix2,1,FLYSKY NV 14,0.94489855
+mix2_test_1310,mix2,1,YunZhuo-H30,1.0
+mix2_test_1311,mix2,1,FLYSKY NV 14,1.0
+mix2_test_1312,mix2,1,YunZhuo-H30,1.0
+mix2_test_1313,mix2,1,RadioMaster BOXER,0.7584876
+mix2_test_1314,mix2,1,WFLY ET16S,1.0
+mix2_test_1315,mix2,1,YunZhuo-H30,0.99998426
+mix2_test_1316,mix2,1,WFLY ET16S,1.0
+mix2_test_1317,mix2,1,FLYSKY NV 14,0.9999435
+mix2_test_1318,mix2,1,RadioMaster BOXER,1.0
+mix2_test_1319,mix2,1,WFLY ET16S,0.99178314
+mix2_test_1320,mix2,1,YunZhuo-H30,0.6051966
+mix2_test_1321,mix2,1,YunZhuo-H30,0.9998505
+mix2_test_1322,mix2,1,FLYSKY NV 14,0.99999976
+mix2_test_1323,mix2,1,YunZhuo-H30,1.0
+mix2_test_1324,mix2,1,YunZhuo-H30,1.0
+mix2_test_1325,mix2,1,RadioMaster BOXER,0.9999678
+mix2_test_1326,mix2,1,WFLY ET16S,1.0
+mix2_test_1327,mix2,1,YunZhuo-H30,0.04205302
+mix2_test_1328,mix2,1,RadioMaster BOXER,1.0
+mix2_test_1329,mix2,1,WFLY ET16S,0.9990465
+mix2_test_1330,mix2,1,FLYSKY NV 14,1.0
+mix2_test_1331,mix2,1,YunZhuo-H30,1.0
+mix2_test_1332,mix2,1,FLYSKY NV 14,1.0
+mix2_test_1333,mix2,1,FLYSKY NV 14,0.999979
+mix2_test_1334,mix2,1,FLYSKY NV 14,0.9999931
+mix2_test_1335,mix2,1,WFLY ET16S,0.9992599
+mix2_test_1336,mix2,1,YunZhuo-H30,1.0
+mix2_test_1337,mix2,1,FLYSKY NV 14,0.99999964
+mix2_test_1338,mix2,1,WFLY ET16S,0.9999975
+mix2_test_1339,mix2,1,RadioMaster BOXER,1.0
+mix2_test_1340,mix2,1,FLYSKY NV 14,0.9990816
+mix2_test_1341,mix2,1,YunZhuo-H30,0.9999056
+mix2_test_1342,mix2,1,FLYSKY NV 14,0.9814162
+mix2_test_1343,mix2,1,YunZhuo-H30,0.99999905
+mix2_test_1344,mix2,1,WFLY ET16S,0.99990356
+mix2_test_1345,mix2,1,WFLY ET16S,0.9848867
+mix2_test_1346,mix2,1,WFLY ET16S,0.99900585
+mix2_test_1347,mix2,1,WFLY ET16S,0.99954104
+mix2_test_1348,mix2,1,YunZhuo-H30,0.99999607
+mix2_test_1349,mix2,1,RadioMaster BOXER,1.0
+mix2_test_1350,mix2,1,RadioMaster BOXER,0.14473213
+mix2_test_1351,mix2,1,RadioMaster BOXER,1.0
+mix2_test_1352,mix2,1,FLYSKY NV 14,1.0
+mix2_test_1353,mix2,1,FLYSKY NV 14,0.9999994
+mix2_test_1354,mix2,1,WFLY ET16S,0.9971585
+mix2_test_1355,mix2,1,YunZhuo-H30,0.99999666
+mix2_test_1356,mix2,1,YunZhuo-H30,1.0
+mix2_test_1357,mix2,1,RadioMaster BOXER,1.0
+mix2_test_1358,mix2,1,FLYSKY NV 14,0.9999893
+mix2_test_1359,mix2,1,WFLY ET16S,1.0
+mix2_test_1360,mix2,1,RadioMaster BOXER,1.0
+mix2_test_1361,mix2,1,YunZhuo-H30,0.99864215
+mix2_test_1362,mix2,1,RadioMaster BOXER,1.0
+mix2_test_1363,mix2,1,WFLY ET16S,1.0
+mix2_test_1364,mix2,1,YunZhuo-H30,1.0
+mix2_test_1365,mix2,1,FLYSKY NV 14,1.0
+mix2_test_1366,mix2,1,FLYSKY NV 14,1.0
+mix2_test_1367,mix2,1,YunZhuo-H30,1.0
+mix2_test_1368,mix2,1,WFLY ET16S,0.99999976
+mix2_test_1369,mix2,1,WFLY ET16S,0.99998844
+mix2_test_1370,mix2,1,RadioMaster BOXER,1.0
+mix2_test_1371,mix2,1,WFLY ET16S,1.0
+mix2_test_1372,mix2,1,YunZhuo-H30,1.0
+mix2_test_1373,mix2,1,YunZhuo-H30,1.0
+mix2_test_1374,mix2,1,WFLY ET16S,1.0
+mix2_test_1375,mix2,1,YunZhuo-H30,1.0
+mix2_test_1376,mix2,1,RadioMaster BOXER,1.0
+mix2_test_1377,mix2,1,WFLY ET16S,1.0
+mix2_test_1378,mix2,1,RadioMaster BOXER,1.0
+mix2_test_1379,mix2,1,FLYSKY NV 14,0.9999968
+mix2_test_1380,mix2,1,RadioMaster BOXER,1.0
+mix2_test_1381,mix2,1,FLYSKY NV 14,0.9999672
+mix2_test_1382,mix2,1,YunZhuo-H30,0.9789242
+mix2_test_1383,mix2,1,WFLY ET16S,0.99999964
+mix2_test_1384,mix2,1,YunZhuo-H30,1.0
+mix2_test_1385,mix2,1,WFLY ET16S,0.99999654
+mix2_test_1386,mix2,1,YunZhuo-H30,1.0
+mix2_test_1387,mix2,1,FLYSKY NV 14,0.99999523
+mix2_test_1388,mix2,1,YunZhuo-H30,0.9985643
+mix2_test_1389,mix2,1,FLYSKY NV 14,0.99999917
+mix2_test_1390,mix2,1,RadioMaster BOXER,1.0
+mix2_test_1391,mix2,1,RadioMaster BOXER,1.0
+mix2_test_1392,mix2,1,WFLY ET16S,0.99784017
+mix2_test_1393,mix2,1,WFLY ET16S,1.0
+mix2_test_1394,mix2,1,FLYSKY NV 14,1.0
+mix2_test_1395,mix2,1,WFLY ET16S,0.99996936
+mix2_test_1396,mix2,1,YunZhuo-H30,0.99999297
+mix2_test_1397,mix2,1,WFLY ET16S,1.0
+mix2_test_1398,mix2,1,YunZhuo-H30,0.99478537
+mix2_test_1399,mix2,1,YunZhuo-H30,0.5380035
+mix2_test_1400,mix2,1,RadioMaster BOXER,1.0
+mix2_test_1401,mix2,1,WFLY ET16S,0.9997098
+mix2_test_1402,mix2,1,RadioMaster BOXER,1.0
+mix2_test_1403,mix2,1,WFLY ET16S,1.0
+mix2_test_1404,mix2,1,WFLY ET16S,0.9996501
+mix2_test_1405,mix2,1,FLYSKY NV 14,0.99999964
+mix2_test_1406,mix2,1,WFLY ET16S,0.9999999
+mix2_test_1407,mix2,1,WFLY ET16S,0.9995592
+mix2_test_1408,mix2,1,WFLY ET16S,0.9999999
+mix2_test_1409,mix2,1,YunZhuo-H30,0.9999653
+mix2_test_1410,mix2,1,FLYSKY NV 14,1.0
+mix2_test_1411,mix2,1,WFLY ET16S,1.0
+mix2_test_1412,mix2,1,FLYSKY NV 14,0.9999714
+mix2_test_1413,mix2,1,FLYSKY NV 14,0.99999976
+mix2_test_1414,mix2,1,RadioMaster BOXER,1.0
+mix2_test_1415,mix2,1,FLYSKY NV 14,0.99999833
+mix2_test_1416,mix2,1,FLYSKY NV 14,0.9956085
+mix2_test_1417,mix2,1,WFLY ET16S,0.9999969
+mix2_test_1418,mix2,1,WFLY ET16S,0.9999982
+mix2_test_1419,mix2,1,RadioMaster BOXER,1.0
+mix2_test_1420,mix2,1,YunZhuo-H30,0.99999535
+mix2_test_1421,mix2,1,RadioMaster BOXER,1.0
+mix2_test_1422,mix2,1,FLYSKY NV 14,0.99953246
+mix2_test_1423,mix2,1,YunZhuo-H30,0.999915
+mix2_test_1424,mix2,1,WFLY ET16S,0.99998236
+mix2_test_1425,mix2,1,YunZhuo-H30,0.39126903
+mix2_test_1426,mix2,1,YunZhuo-H30,0.99986756
+mix2_test_1427,mix2,1,WFLY ET16S,1.0
+mix2_test_1428,mix2,1,RadioMaster BOXER,0.9999999
+mix2_test_1429,mix2,1,YunZhuo-H30,0.99181527
+mix2_test_1430,mix2,1,YunZhuo-H30,1.0
+mix2_test_1431,mix2,1,FLYSKY NV 14,0.9999889
+mix2_test_1432,mix2,1,WFLY ET16S,0.63925624
+mix2_test_1433,mix2,1,FLYSKY NV 14,0.99999976
+mix2_test_1434,mix2,1,FLYSKY NV 14,0.99999905
+mix2_test_1435,mix2,1,RadioMaster BOXER,1.0
+mix2_test_1436,mix2,1,RadioMaster BOXER,1.0
+mix2_test_1437,mix2,1,RadioMaster BOXER,1.0
+mix2_test_1438,mix2,1,RadioMaster BOXER,1.0
+mix2_test_1439,mix2,1,RadioMaster BOXER,0.9677758
+mix2_test_1440,mix2,1,FLYSKY NV 14,0.9999733
+mix2_test_1441,mix2,1,WFLY ET16S,1.0
+mix2_test_1442,mix2,1,YunZhuo-H30,0.9999999
+mix2_test_1443,mix2,1,FLYSKY NV 14,0.9116546
+mix2_test_1444,mix2,1,RadioMaster BOXER,1.0
+mix2_test_1445,mix2,1,YunZhuo-H30,0.99999464
+mix2_test_1446,mix2,1,RadioMaster BOXER,1.0
+mix2_test_1447,mix2,1,FLYSKY NV 14,0.9999964
+mix2_test_1448,mix2,1,YunZhuo-H30,1.0
+mix2_test_1449,mix2,1,WFLY ET16S,1.0
+mix2_test_1450,mix2,1,YunZhuo-H30,1.0
+mix2_test_1451,mix2,1,FLYSKY NV 14,1.0
+mix2_test_1452,mix2,1,YunZhuo-H30,0.9999993
+mix2_test_1453,mix2,1,FLYSKY NV 14,0.99989665
+mix2_test_1454,mix2,1,WFLY ET16S,1.0
+mix2_test_1455,mix2,1,YunZhuo-H30,0.9999999
+mix2_test_1456,mix2,1,FLYSKY NV 14,0.99999666
+mix2_test_1457,mix2,1,WFLY ET16S,0.9999981
+mix2_test_1458,mix2,1,FLYSKY NV 14,1.0
+mix2_test_1459,mix2,1,YunZhuo-H30,0.99996233
+mix2_test_1460,mix2,1,YunZhuo-H30,0.9069838
+mix2_test_1461,mix2,1,RadioMaster BOXER,1.0
+mix2_test_1462,mix2,1,YunZhuo-H30,0.29595375
+mix2_test_1463,mix2,1,WFLY ET16S,0.9999982
+mix2_test_1464,mix2,1,WFLY ET16S,1.0
+mix2_test_1465,mix2,1,YunZhuo-H30,0.99999785
+mix2_test_1466,mix2,1,FLYSKY NV 14,0.9999851
+mix2_test_1467,mix2,1,FLYSKY NV 14,1.0
+mix2_test_1468,mix2,1,YunZhuo-H30,1.0
+mix2_test_1469,mix2,1,YunZhuo-H30,1.0
+mix2_test_1470,mix2,1,FLYSKY NV 14,0.9992964
+mix2_test_1471,mix2,1,RadioMaster BOXER,0.9999933
+mix2_test_1472,mix2,1,FLYSKY NV 14,0.9999993
+mix2_test_1473,mix2,1,WFLY ET16S,0.9999988
+mix2_test_1474,mix2,1,RadioMaster BOXER,1.0
+mix2_test_1475,mix2,1,RadioMaster BOXER,1.0
+mix2_test_1476,mix2,1,YunZhuo-H30,1.0
+mix2_test_1477,mix2,1,FLYSKY NV 14,0.999979
+mix2_test_1478,mix2,1,YunZhuo-H30,1.0
+mix2_test_1479,mix2,1,YunZhuo-H30,0.9999989
+mix2_test_1480,mix2,1,FLYSKY NV 14,0.99265397
+mix2_test_1481,mix2,1,YunZhuo-H30,0.99999595
+mix2_test_1482,mix2,1,RadioMaster BOXER,0.91051507
+mix2_test_1483,mix2,1,WFLY ET16S,0.9999361
+mix2_test_1484,mix2,1,WFLY ET16S,1.0
+mix2_test_1485,mix2,1,RadioMaster BOXER,1.0
+mix2_test_1486,mix2,1,YunZhuo-H30,1.0
+mix2_test_1487,mix2,1,YunZhuo-H30,1.0
+mix2_test_1488,mix2,1,WFLY ET16S,1.0
+mix2_test_1489,mix2,1,YunZhuo-H30,0.99895144
+mix2_test_1490,mix2,1,YunZhuo-H30,1.0
+mix2_test_1491,mix2,1,YunZhuo-H30,0.9999461
+mix2_test_1492,mix2,1,FLYSKY NV 14,0.9999994
+mix2_test_1493,mix2,1,FLYSKY NV 14,0.6695937
+mix2_test_1494,mix2,1,YunZhuo-H30,1.0
+mix2_test_1495,mix2,1,YunZhuo-H30,0.9999993
+mix2_test_1496,mix2,1,YunZhuo-H30,1.0
+mix2_test_1497,mix2,1,WFLY ET16S,0.99998283
+mix2_test_1498,mix2,1,WFLY ET16S,0.99999344
+mix2_test_1499,mix2,1,FLYSKY NV 14,0.9998702
+mix2_test_1500,mix2,1,RadioMaster BOXER,1.0
+mix2_test_1501,mix2,1,YunZhuo-H30,1.0
+mix2_test_1502,mix2,1,RadioMaster BOXER,1.0
+mix2_test_1503,mix2,1,YunZhuo-H30,1.0
+mix2_test_1504,mix2,1,YunZhuo-H30,0.9999881
+mix2_test_1505,mix2,1,FLYSKY NV 14,0.9999999
+mix2_test_1506,mix2,1,YunZhuo-H30,1.0
+mix2_test_1507,mix2,1,RadioMaster BOXER,0.97897106
+mix2_test_1508,mix2,1,YunZhuo-H30,0.9999999
+mix2_test_1509,mix2,1,YunZhuo-H30,0.99999726
+mix2_test_1510,mix2,1,WFLY ET16S,0.9947404
+mix2_test_1511,mix2,1,WFLY ET16S,0.9999999
+mix2_test_1512,mix2,1,WFLY ET16S,1.0
+mix2_test_1513,mix2,1,RadioMaster BOXER,1.0
+mix2_test_1514,mix2,1,WFLY ET16S,0.99994814
+mix2_test_1515,mix2,1,WFLY ET16S,0.99999774
+mix2_test_1516,mix2,1,YunZhuo-H30,0.9999777
+mix2_test_1517,mix2,1,YunZhuo-H30,0.9923538
+mix2_test_1518,mix2,1,FLYSKY NV 14,0.9996321
+mix2_test_1519,mix2,1,YunZhuo-H30,0.9999975
+mix2_test_1520,mix2,1,FLYSKY NV 14,0.9999324
+mix2_test_1521,mix2,1,FLYSKY NV 14,1.0
+mix2_test_1522,mix2,1,FLYSKY NV 14,0.99997234
+mix2_test_1523,mix2,1,WFLY ET16S,0.999982
+mix2_test_1524,mix2,1,WFLY ET16S,1.0
+mix2_test_1525,mix2,1,YunZhuo-H30,1.0
+mix2_test_1526,mix2,1,FLYSKY NV 14,0.99977726
+mix2_test_1527,mix2,1,WFLY ET16S,0.9993285
+mix2_test_1528,mix2,1,WFLY ET16S,0.9999994
+mix2_test_1529,mix2,1,WFLY ET16S,1.0
+mix2_test_1530,mix2,1,RadioMaster BOXER,1.0
+mix2_test_1531,mix2,1,FLYSKY NV 14,1.0
+mix2_test_1532,mix2,1,WFLY ET16S,0.9999764
+mix2_test_1533,mix2,1,FLYSKY NV 14,0.9999994
+mix2_test_1534,mix2,1,YunZhuo-H30,1.0
+mix2_test_1535,mix2,1,WFLY ET16S,1.0
+mix2_test_1536,mix2,1,FLYSKY NV 14,0.9989951
+mix2_test_1537,mix2,1,WFLY ET16S,0.999941
+mix2_test_1538,mix2,1,YunZhuo-H30,0.99880946
+mix2_test_1539,mix2,1,WFLY ET16S,0.9997627
+mix2_test_1540,mix2,1,FLYSKY NV 14,0.99982435
+mix2_test_1541,mix2,1,YunZhuo-H30,1.0
+mix2_test_1542,mix2,1,YunZhuo-H30,0.99999976
+mix2_test_1543,mix2,1,YunZhuo-H30,0.99999917
+mix2_test_1544,mix2,1,WFLY ET16S,0.99999094
+mix2_test_1545,mix2,1,RadioMaster BOXER,1.0
+mix2_test_1546,mix2,1,FLYSKY NV 14,1.0
+mix2_test_1547,mix2,1,YunZhuo-H30,0.8606314
+mix2_test_1548,mix2,1,YunZhuo-H30,0.99999917
+mix2_test_1549,mix2,1,RadioMaster BOXER,1.0
+mix2_test_1550,mix2,1,WFLY ET16S,1.0
+mix2_test_1551,mix2,1,WFLY ET16S,1.0
+mix2_test_1552,mix2,1,RadioMaster BOXER,1.0
+mix2_test_1553,mix2,1,RadioMaster BOXER,1.0
+mix2_test_1554,mix2,1,YunZhuo-H30,0.9822365
+mix2_test_1555,mix2,1,FLYSKY NV 14,0.9909121
+mix2_test_1556,mix2,1,RadioMaster BOXER,1.0
+mix2_test_1557,mix2,1,YunZhuo-H30,0.99991596
+mix2_test_1558,mix2,1,WFLY ET16S,1.0
+mix2_test_1559,mix2,1,RadioMaster BOXER,1.0
+mix2_test_1560,mix2,1,FLYSKY NV 14,0.99995387
+mix2_test_1561,mix2,1,FLYSKY NV 14,0.99790895
+mix2_test_1562,mix2,1,WFLY ET16S,0.9848453
+mix2_test_1563,mix2,1,FLYSKY NV 14,1.0
+mix2_test_1564,mix2,1,FLYSKY NV 14,1.0
+mix2_test_1565,mix2,1,YunZhuo-H30,1.0
+mix2_test_1566,mix2,1,YunZhuo-H30,1.0
+mix2_test_1567,mix2,1,FLYSKY NV 14,0.9999801
+mix2_test_1568,mix2,1,WFLY ET16S,0.9999926
+mix2_test_1569,mix2,1,WFLY ET16S,0.9999999
+mix2_test_1570,mix2,1,RadioMaster BOXER,0.9414018
+mix2_test_1571,mix2,1,WFLY ET16S,0.9999995
+mix2_test_1572,mix2,1,FLYSKY NV 14,1.0
+mix2_test_1573,mix2,1,RadioMaster BOXER,1.0
+mix2_test_1574,mix2,1,WFLY ET16S,0.9999999
+mix2_test_1575,mix2,1,YunZhuo-H30,1.0
+mix2_test_1576,mix2,1,YunZhuo-H30,0.99999857
+mix2_test_1577,mix2,1,YunZhuo-H30,1.0
+mix2_test_1578,mix2,1,FLYSKY NV 14,0.99999523
+mix2_test_1579,mix2,1,WFLY ET16S,1.0
+mix2_test_1580,mix2,1,YunZhuo-H30,0.99999905
+mix2_test_1581,mix2,1,RadioMaster BOXER,1.0
+mix2_test_1582,mix2,1,WFLY ET16S,0.9577187
+mix2_test_1583,mix2,1,WFLY ET16S,0.9999999
+mix2_test_1584,mix2,1,WFLY ET16S,1.0
+mix2_test_1585,mix2,1,YunZhuo-H30,0.9999995
+mix2_test_1586,mix2,1,FLYSKY NV 14,0.99999917
+mix2_test_1587,mix2,1,FLYSKY NV 14,1.0
+mix2_test_1588,mix2,1,YunZhuo-H30,0.99999964
+mix2_test_1589,mix2,1,RadioMaster BOXER,1.0
+mix2_test_1590,mix2,1,WFLY ET16S,0.99936134
+mix2_test_1591,mix2,1,RadioMaster BOXER,1.0
+mix2_test_1592,mix2,1,FLYSKY NV 14,1.0
+mix2_test_1593,mix2,1,WFLY ET16S,0.9999683
+mix2_test_1594,mix2,1,FLYSKY NV 14,0.99941564
+mix2_test_1595,mix2,1,FLYSKY NV 14,0.9999813
+mix2_test_1596,mix2,1,WFLY ET16S,0.99999
+mix2_test_1597,mix2,1,FLYSKY NV 14,0.99655104
+mix2_test_1598,mix2,1,FLYSKY NV 14,0.99999535
+mix2_test_1599,mix2,1,FLYSKY NV 14,0.99999845
+mix2_test_1600,mix2,1,RadioMaster BOXER,1.0
+mix2_test_1601,mix2,1,WFLY ET16S,1.0
+mix2_test_1602,mix2,1,FLYSKY NV 14,0.9999999
+mix2_test_1603,mix2,1,FLYSKY NV 14,0.99999964
+mix2_test_1604,mix2,1,RadioMaster BOXER,1.0
+mix2_test_1605,mix2,1,FLYSKY NV 14,1.0
+mix2_test_1606,mix2,1,FLYSKY NV 14,0.99998665
+mix2_test_1607,mix2,1,FLYSKY NV 14,1.0
+mix2_test_1608,mix2,1,RadioMaster BOXER,1.0
+mix2_test_1609,mix2,1,FLYSKY NV 14,0.99997616
+mix2_test_1610,mix2,1,WFLY ET16S,0.97118896
+mix2_test_1611,mix2,1,FLYSKY NV 14,0.996064
+mix2_test_1612,mix2,1,RadioMaster BOXER,1.0
+mix2_test_1613,mix2,1,WFLY ET16S,1.0
+mix2_test_1614,mix2,1,RadioMaster BOXER,1.0
+mix2_test_1615,mix2,1,FLYSKY NV 14,1.0
+mix2_test_1616,mix2,1,FLYSKY NV 14,0.9999975
+mix2_test_1617,mix2,1,FLYSKY NV 14,0.9999974
+mix2_test_1618,mix2,1,FLYSKY NV 14,1.0
+mix2_test_1619,mix2,1,RadioMaster BOXER,1.0
+mix2_test_1620,mix2,1,RadioMaster BOXER,1.0
+mix2_test_1621,mix2,1,WFLY ET16S,0.9984938
+mix2_test_1622,mix2,1,RadioMaster BOXER,1.0
+mix2_test_1623,mix2,1,WFLY ET16S,0.998351
+mix2_test_1624,mix2,1,FLYSKY NV 14,0.9999995
+mix2_test_1625,mix2,1,FLYSKY NV 14,0.9999993
+mix2_test_1626,mix2,1,RadioMaster BOXER,0.9999999
+mix2_test_1627,mix2,1,FLYSKY NV 14,0.8427726
+mix2_test_1628,mix2,1,WFLY ET16S,0.99418867
+mix2_test_1629,mix2,1,FLYSKY NV 14,0.99998236
+mix2_test_1630,mix2,1,WFLY ET16S,1.0
+mix2_test_1631,mix2,1,FLYSKY NV 14,1.0
+mix2_test_1632,mix2,1,WFLY ET16S,0.9999994
+mix2_test_1633,mix2,1,WFLY ET16S,1.0
+mix2_test_1634,mix2,1,WFLY ET16S,1.0
+mix2_test_1635,mix2,1,WFLY ET16S,0.99999714
+mix2_test_1636,mix2,1,WFLY ET16S,0.9999857
+mix2_test_1637,mix2,1,RadioMaster BOXER,1.0
+mix2_test_1638,mix2,1,FLYSKY NV 14,0.9998217
+mix2_test_1639,mix2,1,RadioMaster BOXER,1.0
+mix2_test_1640,mix2,1,FLYSKY NV 14,1.0
+mix2_test_1641,mix2,1,FLYSKY NV 14,1.0
+mix2_test_1642,mix2,1,RadioMaster BOXER,1.0
+mix2_test_1643,mix2,1,WFLY ET16S,1.0
+mix2_test_1644,mix2,1,FLYSKY NV 14,1.0
+mix2_test_1645,mix2,1,FLYSKY NV 14,0.99918634
+mix2_test_1646,mix2,1,WFLY ET16S,1.0
+mix2_test_1647,mix2,1,FLYSKY NV 14,0.9999968
+mix2_test_1648,mix2,1,WFLY ET16S,1.0
+mix2_test_1649,mix2,1,FLYSKY NV 14,0.99999917
+mix2_test_1650,mix2,1,WFLY ET16S,0.99999976
+mix2_test_1651,mix2,1,FLYSKY NV 14,1.0
+mix2_test_1652,mix2,1,FLYSKY NV 14,1.0
+mix2_test_1653,mix2,1,FLYSKY NV 14,1.0
+mix2_test_1654,mix2,1,RadioMaster BOXER,1.0
+mix2_test_1655,mix2,1,FLYSKY NV 14,1.0
+mix2_test_1656,mix2,1,WFLY ET16S,0.99997854
+mix2_test_1657,mix2,1,FLYSKY NV 14,0.99999654
+mix2_test_1658,mix2,1,FLYSKY NV 14,0.9999914
+mix2_test_1659,mix2,1,FLYSKY NV 14,0.99999964
+mix2_test_1660,mix2,1,RadioMaster BOXER,0.99999964
+mix2_test_1661,mix2,1,FLYSKY NV 14,0.9987393
+mix2_test_1662,mix2,1,WFLY ET16S,0.9999875
+mix2_test_1663,mix2,1,WFLY ET16S,0.9990107
+mix2_test_1664,mix2,1,WFLY ET16S,0.9999924
+mix2_test_1665,mix2,1,FLYSKY NV 14,0.99985147
+mix2_test_1666,mix2,1,WFLY ET16S,0.9769239
+mix2_test_1667,mix2,1,WFLY ET16S,0.99998903
+mix2_test_1668,mix2,1,FLYSKY NV 14,1.0
+mix2_test_1669,mix2,1,FLYSKY NV 14,0.99994504
+mix2_test_1670,mix2,1,WFLY ET16S,0.99988055
+mix2_test_1671,mix2,1,FLYSKY NV 14,1.0
+mix2_test_1672,mix2,1,WFLY ET16S,1.0
+mix2_test_1673,mix2,1,WFLY ET16S,0.99999976
+mix2_test_1674,mix2,1,RadioMaster BOXER,1.0
+mix2_test_1675,mix2,1,WFLY ET16S,0.99999166
+mix2_test_1676,mix2,1,WFLY ET16S,0.99921274
+mix2_test_1677,mix2,1,RadioMaster BOXER,1.0
+mix2_test_1678,mix2,1,RadioMaster BOXER,1.0
+mix2_test_1679,mix2,1,WFLY ET16S,0.9999504
+mix2_test_1680,mix2,1,RadioMaster BOXER,1.0
+mix2_test_1681,mix2,1,WFLY ET16S,0.999902
+mix2_test_1682,mix2,1,FLYSKY NV 14,0.99999607
+mix2_test_1683,mix2,1,WFLY ET16S,1.0
+mix2_test_1684,mix2,1,FLYSKY NV 14,1.0
+mix2_test_1685,mix2,1,WFLY ET16S,1.0
+mix2_test_1686,mix2,1,RadioMaster BOXER,1.0
+mix2_test_1687,mix2,1,WFLY ET16S,1.0
+mix2_test_1688,mix2,1,RadioMaster BOXER,1.0
+mix2_test_1689,mix2,1,RadioMaster BOXER,1.0
+mix2_test_1690,mix2,1,FLYSKY NV 14,0.99997556
+mix2_test_1691,mix2,1,WFLY ET16S,1.0
+mix2_test_1692,mix2,1,WFLY ET16S,0.99999785
+mix2_test_1693,mix2,1,WFLY ET16S,1.0
+mix2_test_1694,mix2,1,FLYSKY NV 14,0.9978592
+mix2_test_1695,mix2,1,FLYSKY NV 14,0.99762875
+mix2_test_1696,mix2,1,FLYSKY NV 14,1.0
+mix2_test_1697,mix2,1,RadioMaster BOXER,1.0
+mix2_test_1698,mix2,1,FLYSKY NV 14,0.9999496
+mix2_test_1699,mix2,1,RadioMaster BOXER,1.0
+mix2_test_1700,mix2,1,FLYSKY NV 14,0.9999993
+mix2_test_1701,mix2,1,WFLY ET16S,0.9999914
+mix2_test_1702,mix2,1,FLYSKY NV 14,0.89602906
+mix2_test_1703,mix2,1,WFLY ET16S,0.99999905
+mix2_test_1704,mix2,1,WFLY ET16S,0.99999905
+mix2_test_1705,mix2,1,WFLY ET16S,0.99999976
+mix2_test_1706,mix2,1,RadioMaster BOXER,1.0
+mix2_test_1707,mix2,1,RadioMaster BOXER,0.9999906
+mix2_test_1708,mix2,1,WFLY ET16S,1.0
+mix2_test_1709,mix2,1,FLYSKY NV 14,0.99999547
+mix2_test_1710,mix2,1,WFLY ET16S,1.0
+mix2_test_1711,mix2,1,WFLY ET16S,0.99988186
+mix2_test_1712,mix2,1,FLYSKY NV 14,1.0
+mix2_test_1713,mix2,1,RadioMaster BOXER,1.0
+mix2_test_1714,mix2,1,FLYSKY NV 14,0.998906
+mix2_test_1715,mix2,1,WFLY ET16S,0.9998995
+mix2_test_1716,mix2,1,FLYSKY NV 14,0.9999999
+mix2_test_1717,mix2,1,WFLY ET16S,1.0
+mix2_test_1718,mix2,1,FLYSKY NV 14,0.99998724
+mix2_test_1719,mix2,1,WFLY ET16S,0.9999695
+mix2_test_1720,mix2,1,RadioMaster BOXER,1.0
+mix2_test_1721,mix2,1,FLYSKY NV 14,0.99999285
+mix2_test_1722,mix2,1,FLYSKY NV 14,0.99999213
+mix2_test_1723,mix2,1,FLYSKY NV 14,0.9999995
+mix2_test_1724,mix2,1,WFLY ET16S,0.9999994
+mix2_test_1725,mix2,1,FLYSKY NV 14,1.0
+mix2_test_1726,mix2,1,FLYSKY NV 14,0.9999894
+mix2_test_1727,mix2,1,RadioMaster BOXER,1.0
+mix2_test_1728,mix2,1,WFLY ET16S,1.0
+mix2_test_1729,mix2,1,RadioMaster BOXER,1.0
+mix2_test_1730,mix2,1,FLYSKY NV 14,1.0
+mix2_test_1731,mix2,1,RadioMaster BOXER,1.0
+mix2_test_1732,mix2,1,WFLY ET16S,0.9999982
+mix2_test_1733,mix2,1,RadioMaster BOXER,1.0
+mix2_test_1734,mix2,1,WFLY ET16S,0.99867165
+mix2_test_1735,mix2,1,FLYSKY NV 14,1.0
+mix2_test_1736,mix2,1,FLYSKY NV 14,0.9999999
+mix2_test_1737,mix2,1,FLYSKY NV 14,0.999992
+mix2_test_1738,mix2,1,WFLY ET16S,0.99999964
+mix2_test_1739,mix2,1,WFLY ET16S,0.9958346
+mix2_test_1740,mix2,1,WFLY ET16S,0.999923
+mix2_test_1741,mix2,1,WFLY ET16S,1.0
+mix2_test_1742,mix2,1,WFLY ET16S,0.99999964
+mix2_test_1743,mix2,1,RadioMaster BOXER,1.0
+mix2_test_1744,mix2,1,RadioMaster BOXER,1.0
+mix2_test_1745,mix2,1,FLYSKY NV 14,1.0
+mix2_test_1746,mix2,1,RadioMaster BOXER,1.0
+mix2_test_1747,mix2,1,FLYSKY NV 14,1.0
+mix2_test_1748,mix2,1,FLYSKY NV 14,0.9996315
+mix2_test_1749,mix2,1,WFLY ET16S,0.92467815
+mix2_test_1750,mix2,1,RadioMaster BOXER,1.0
+mix2_test_1751,mix2,1,FLYSKY NV 14,0.99919194
+mix2_test_1752,mix2,1,RadioMaster BOXER,1.0
+mix2_test_1753,mix2,1,WFLY ET16S,1.0
+mix2_test_1754,mix2,1,FLYSKY NV 14,0.9999999
+mix2_test_1755,mix2,1,FLYSKY NV 14,0.99848455
+mix2_test_1756,mix2,1,WFLY ET16S,1.0
+mix2_test_1757,mix2,1,WFLY ET16S,0.9998524
+mix2_test_1758,mix2,1,WFLY ET16S,0.99998987
+mix2_test_1759,mix2,1,FLYSKY NV 14,1.0
+mix2_test_1760,mix2,1,WFLY ET16S,1.0
+mix2_test_1761,mix2,1,WFLY ET16S,0.99999654
+mix2_test_1762,mix2,1,RadioMaster BOXER,1.0
+mix2_test_1763,mix2,1,FLYSKY NV 14,0.99994314
+mix2_test_1764,mix2,1,WFLY ET16S,0.99997485
+mix2_test_1765,mix2,1,WFLY ET16S,0.99999964
+mix2_test_1766,mix2,1,RadioMaster BOXER,1.0
+mix2_test_1767,mix2,1,WFLY ET16S,0.99979347
+mix2_test_1768,mix2,1,FLYSKY NV 14,1.0
+mix2_test_1769,mix2,1,FLYSKY NV 14,0.99999964
+mix2_test_1770,mix2,1,WFLY ET16S,1.0
+mix2_test_1771,mix2,1,RadioMaster BOXER,1.0
+mix2_test_1772,mix2,1,FLYSKY NV 14,0.9999995
+mix2_test_1773,mix2,1,RadioMaster BOXER,1.0
+mix2_test_1774,mix2,1,WFLY ET16S,1.0
+mix2_test_1775,mix2,1,WFLY ET16S,0.9999976
+mix2_test_1776,mix2,1,RadioMaster BOXER,1.0
+mix2_test_1777,mix2,1,FLYSKY NV 14,0.9964843
+mix2_test_1778,mix2,1,RadioMaster BOXER,1.0
+mix2_test_1779,mix2,1,FLYSKY NV 14,0.9972274
+mix2_test_1780,mix2,1,WFLY ET16S,1.0
+mix2_test_1781,mix2,1,RadioMaster BOXER,1.0
+mix2_test_1782,mix2,1,RadioMaster BOXER,1.0
+mix2_test_1783,mix2,1,RadioMaster BOXER,1.0
+mix2_test_1784,mix2,1,RadioMaster BOXER,0.99669015
+mix2_test_1785,mix2,1,WFLY ET16S,0.99978167
+mix2_test_1786,mix2,1,WFLY ET16S,0.9770433
+mix2_test_1787,mix2,1,RadioMaster BOXER,1.0
+mix2_test_1788,mix2,1,WFLY ET16S,0.82988715
+mix2_test_1789,mix2,1,RadioMaster BOXER,1.0
+mix2_test_1790,mix2,1,WFLY ET16S,0.91935927
+mix2_test_1791,mix2,1,FLYSKY NV 14,0.99989355
+mix2_test_1792,mix2,1,FLYSKY NV 14,0.9999974
+mix2_test_1793,mix2,1,RadioMaster BOXER,1.0
+mix2_test_1794,mix2,1,WFLY ET16S,1.0
+mix2_test_1795,mix2,1,FLYSKY NV 14,0.9999987
+mix2_test_1796,mix2,1,WFLY ET16S,0.9999697
+mix2_test_1797,mix2,1,RadioMaster BOXER,1.0
+mix2_test_1798,mix2,1,FLYSKY NV 14,0.9999416
+mix2_test_1799,mix2,1,FLYSKY NV 14,0.9999989
+mix2_test_1800,mix2,1,WFLY ET16S,0.99920565
+mix2_test_1801,mix2,1,WFLY ET16S,0.99999774
+mix2_test_1802,mix2,1,FLYSKY NV 14,0.99999976
+mix2_test_1803,mix2,1,RadioMaster BOXER,1.0
+mix2_test_1804,mix2,1,FLYSKY NV 14,0.9999956
+mix2_test_1805,mix2,1,RadioMaster BOXER,1.0
+mix2_test_1806,mix2,1,FLYSKY NV 14,0.99999845
+mix2_test_1807,mix2,1,FLYSKY NV 14,1.0
+mix2_test_1808,mix2,1,RadioMaster BOXER,1.0
+mix2_test_1809,mix2,1,WFLY ET16S,0.99847907
+mix2_test_1810,mix2,1,FLYSKY NV 14,0.9999906
+mix2_test_1811,mix2,1,RadioMaster BOXER,1.0
+mix2_test_1812,mix2,1,RadioMaster BOXER,1.0
+mix2_test_1813,mix2,1,WFLY ET16S,0.9998022
+mix2_test_1814,mix2,1,FLYSKY NV 14,1.0
+mix2_test_1815,mix2,1,FLYSKY NV 14,0.99667454
+mix2_test_1816,mix2,1,WFLY ET16S,1.0
+mix2_test_1817,mix2,1,WFLY ET16S,0.99574274
+mix2_test_1818,mix2,1,FLYSKY NV 14,0.9893171
+mix2_test_1819,mix2,1,WFLY ET16S,0.9994357
+mix2_test_1820,mix2,1,FLYSKY NV 14,1.0
+mix2_test_1821,mix2,1,RadioMaster BOXER,1.0
+mix2_test_1822,mix2,1,RadioMaster BOXER,1.0
+mix2_test_1823,mix2,1,WFLY ET16S,1.0
+mix2_test_1824,mix2,1,FLYSKY NV 14,1.0
+mix2_test_1825,mix2,1,RadioMaster BOXER,1.0
+mix2_test_1826,mix2,1,WFLY ET16S,1.0
+mix2_test_1827,mix2,1,FLYSKY NV 14,0.99999976
+mix2_test_1828,mix2,1,FLYSKY NV 14,0.9999982
+mix2_test_1829,mix2,1,FLYSKY NV 14,0.99999166
+mix2_test_1830,mix2,1,FLYSKY NV 14,1.0
+mix2_test_1831,mix2,1,FLYSKY NV 14,1.0
+mix2_test_1832,mix2,1,WFLY ET16S,0.9999361
+mix2_test_1833,mix2,1,RadioMaster BOXER,1.0
+mix2_test_1834,mix2,1,RadioMaster BOXER,1.0
+mix2_test_1835,mix2,1,RadioMaster BOXER,1.0
+mix2_test_1836,mix2,1,WFLY ET16S,1.0
+mix2_test_1837,mix2,1,WFLY ET16S,0.99993837
+mix2_test_1838,mix2,1,FLYSKY NV 14,1.0
+mix2_test_1839,mix2,1,WFLY ET16S,1.0
+mix2_test_1840,mix2,1,FLYSKY NV 14,0.9999995
+mix2_test_1841,mix2,1,WFLY ET16S,0.99527633
+mix2_test_1842,mix2,1,FLYSKY NV 14,0.9993782
+mix2_test_1843,mix2,1,FLYSKY NV 14,1.0
+mix2_test_1844,mix2,1,WFLY ET16S,0.9964713
+mix2_test_1845,mix2,1,WFLY ET16S,0.99980146
+mix2_test_1846,mix2,1,RadioMaster BOXER,1.0
+mix2_test_1847,mix2,1,RadioMaster BOXER,1.0
+mix2_test_1848,mix2,1,WFLY ET16S,0.9999989
+mix2_test_1849,mix2,1,FLYSKY NV 14,0.98931295
+mix2_test_1850,mix2,1,FLYSKY NV 14,1.0
+mix2_test_1851,mix2,1,WFLY ET16S,0.9999999
+mix2_test_1852,mix2,1,FLYSKY NV 14,0.9999993
+mix2_test_1853,mix2,1,RadioMaster BOXER,1.0
+mix2_test_1854,mix2,1,WFLY ET16S,0.99995995
+mix2_test_1855,mix2,1,WFLY ET16S,0.99968636
+mix2_test_1856,mix2,1,WFLY ET16S,1.0
+mix2_test_1857,mix2,1,RadioMaster BOXER,0.9999989
+mix2_test_1858,mix2,1,FLYSKY NV 14,0.9995796
+mix2_test_1859,mix2,1,FLYSKY NV 14,0.9726539
+mix2_test_1860,mix2,1,WFLY ET16S,0.999969
+mix2_test_1861,mix2,1,FLYSKY NV 14,0.9999136
+mix2_test_1862,mix2,1,RadioMaster BOXER,1.0
+mix2_test_1863,mix2,1,RadioMaster BOXER,1.0
+mix2_test_1864,mix2,1,FLYSKY NV 14,0.99997926
+mix2_test_1865,mix2,1,RadioMaster BOXER,1.0
+mix2_test_1866,mix2,1,FLYSKY NV 14,1.0
+mix2_test_1867,mix2,1,FLYSKY NV 14,0.99999285
+mix2_test_1868,mix2,1,FLYSKY NV 14,0.99999964
+mix2_test_1869,mix2,1,RadioMaster BOXER,1.0
+mix2_test_1870,mix2,1,FLYSKY NV 14,0.698754
+mix2_test_1871,mix2,1,RadioMaster BOXER,1.0
+mix2_test_1872,mix2,1,RadioMaster BOXER,1.0
+mix2_test_1873,mix2,1,RadioMaster BOXER,1.0
+mix2_test_1874,mix2,1,RadioMaster BOXER,1.0
+mix2_test_1875,mix2,1,FLYSKY NV 14,0.99999774
+mix2_test_1876,mix2,1,RadioMaster BOXER,0.016214652
+mix2_test_1877,mix2,1,FLYSKY NV 14,0.99999833
+mix2_test_1878,mix2,1,FLYSKY NV 14,0.99999964
+mix2_test_1879,mix2,1,FLYSKY NV 14,0.9999924
+mix2_test_1880,mix2,1,FLYSKY NV 14,1.0
+mix2_test_1881,mix2,1,RadioMaster BOXER,1.0
+mix2_test_1882,mix2,1,FLYSKY NV 14,1.0
+mix2_test_1883,mix2,1,FLYSKY NV 14,1.0
+mix2_test_1884,mix2,1,FLYSKY NV 14,0.9999944
+mix2_test_1885,mix2,1,RadioMaster BOXER,1.0
+mix2_test_1886,mix2,1,RadioMaster BOXER,1.0
+mix2_test_1887,mix2,1,RadioMaster BOXER,1.0
+mix2_test_1888,mix2,1,RadioMaster BOXER,1.0
+mix2_test_1889,mix2,1,RadioMaster BOXER,1.0
+mix2_test_1890,mix2,1,RadioMaster BOXER,1.0
+mix2_test_1891,mix2,1,RadioMaster BOXER,0.99999917
+mix2_test_1892,mix2,1,RadioMaster BOXER,1.0
+mix2_test_1893,mix2,1,RadioMaster BOXER,1.0
+mix2_test_1894,mix2,1,RadioMaster BOXER,1.0
+mix2_test_1895,mix2,1,RadioMaster BOXER,1.0
+mix2_test_1896,mix2,1,RadioMaster BOXER,1.0
+mix2_test_1897,mix2,1,RadioMaster BOXER,1.0
+mix2_test_1898,mix2,1,RadioMaster BOXER,1.0
+mix2_test_1899,mix2,1,RadioMaster BOXER,0.9999999
+mix2_test_1900,mix2,1,RadioMaster BOXER,0.99999
+mix2_test_1901,mix2,1,RadioMaster BOXER,1.0
+mix2_test_1902,mix2,1,RadioMaster BOXER,1.0
+mix2_test_1903,mix2,1,RadioMaster BOXER,0.99997354
+mix2_test_1904,mix2,1,RadioMaster BOXER,1.0
+mix2_test_1905,mix2,1,RadioMaster BOXER,0.9990126
+mix2_test_1906,mix2,1,RadioMaster BOXER,1.0
+mix2_test_1907,mix2,1,RadioMaster BOXER,1.0
+mix2_test_1908,mix2,1,RadioMaster BOXER,1.0
+mix2_test_1909,mix2,1,RadioMaster BOXER,1.0
+mix2_test_1910,mix2,1,RadioMaster BOXER,1.0
+mix2_test_1911,mix2,1,RadioMaster BOXER,1.0
+mix2_test_1912,mix2,1,RadioMaster BOXER,1.0
+mix2_test_1913,mix2,1,RadioMaster BOXER,0.99999166
+mix2_test_1914,mix2,1,RadioMaster BOXER,1.0
+mix2_test_1915,mix2,1,RadioMaster BOXER,1.0
+mix2_test_1916,mix2,1,RadioMaster BOXER,1.0
+mix2_test_1917,mix2,1,RadioMaster BOXER,0.31865868
+mix2_test_1918,mix2,1,RadioMaster BOXER,1.0
+mix2_test_1919,mix2,1,RadioMaster BOXER,1.0
+mix2_test_1920,mix2,1,RadioMaster BOXER,1.0
+mix2_test_1921,mix2,1,RadioMaster BOXER,0.0022506465
+mix2_test_1922,mix2,1,RadioMaster BOXER,1.0
+mix2_test_1923,mix2,1,RadioMaster BOXER,1.0
+mix2_test_1924,mix2,1,RadioMaster BOXER,1.0
+mix2_test_1925,mix2,1,RadioMaster BOXER,1.0
+mix2_test_1926,mix2,1,RadioMaster BOXER,1.0
+mix2_test_1927,mix2,1,RadioMaster BOXER,1.0
+mix2_test_1928,mix2,1,RadioMaster BOXER,1.0
+mix2_test_1929,mix2,1,RadioMaster BOXER,1.0
+mix2_test_1930,mix2,1,RadioMaster BOXER,1.0
+mix2_test_1931,mix2,1,RadioMaster BOXER,1.0
+mix2_test_1932,mix2,1,RadioMaster BOXER,1.0
+mix2_test_1933,mix2,1,RadioMaster BOXER,1.0
+mix2_test_1934,mix2,1,RadioMaster BOXER,1.0
+mix2_test_1935,mix2,1,RadioMaster BOXER,0.99999976
+mix2_test_1936,mix2,1,RadioMaster BOXER,1.0
+mix2_test_1937,mix2,1,RadioMaster BOXER,1.0
+mix2_test_1938,mix2,1,RadioMaster BOXER,1.0
+mix2_test_1939,mix2,1,RadioMaster BOXER,1.0
+mix2_test_1940,mix2,1,RadioMaster BOXER,1.0
+mix2_test_1941,mix2,1,RadioMaster BOXER,1.0
+mix2_test_1942,mix2,1,RadioMaster BOXER,1.0
+mix2_test_1943,mix2,1,RadioMaster BOXER,1.0
+mix2_test_1944,mix2,1,RadioMaster BOXER,1.0
+mix2_test_1945,mix2,1,RadioMaster BOXER,1.0
+mix2_test_1946,mix2,1,RadioMaster BOXER,1.0
+mix2_test_1947,mix2,1,RadioMaster BOXER,1.0
+mix2_test_1948,mix2,1,RadioMaster BOXER,1.0
+mix2_test_1949,mix2,1,RadioMaster BOXER,1.0
+mix2_test_1950,mix2,1,RadioMaster BOXER,0.99983037
+mix2_test_1951,mix2,1,RadioMaster BOXER,1.0
+mix2_test_1952,mix2,1,RadioMaster BOXER,1.0
+mix2_test_1953,mix2,1,RadioMaster BOXER,0.99999857
+mix2_test_1954,mix2,1,RadioMaster BOXER,1.0
+mix2_test_1955,mix2,1,RadioMaster BOXER,1.0
+mix2_test_1956,mix2,1,RadioMaster BOXER,1.0
+mix2_test_1957,mix2,1,RadioMaster BOXER,1.0
+mix2_test_1958,mix2,1,RadioMaster BOXER,1.0
+mix2_test_1959,mix2,1,RadioMaster BOXER,1.0
+mix2_test_1960,mix2,1,RadioMaster BOXER,1.0
+mix2_test_1961,mix2,1,RadioMaster BOXER,1.0
+mix2_test_1962,mix2,1,RadioMaster BOXER,1.0
+mix2_test_1963,mix2,1,RadioMaster BOXER,1.0
+mix2_test_1964,mix2,1,RadioMaster BOXER,1.0
+mix2_test_1965,mix2,1,RadioMaster BOXER,1.0
+mix2_test_1966,mix2,1,RadioMaster BOXER,1.0
+mix2_test_1967,mix2,1,RadioMaster BOXER,1.0
+mix2_test_1968,mix2,1,RadioMaster BOXER,1.0
+mix2_test_1969,mix2,1,RadioMaster BOXER,1.0
+mix2_test_1970,mix2,1,RadioMaster BOXER,1.0
+mix2_test_1971,mix2,1,RadioMaster BOXER,1.0
+mix2_test_1972,mix2,1,RadioMaster BOXER,0.99999964
+mix2_test_1973,mix2,1,RadioMaster BOXER,0.99999976
+mix2_test_1974,mix2,1,RadioMaster BOXER,1.0
+mix2_test_1975,mix2,1,RadioMaster BOXER,1.0
+mix2_test_1976,mix2,1,RadioMaster BOXER,1.0
+mix2_test_1977,mix2,1,RadioMaster BOXER,1.0
+mix2_test_1978,mix2,1,RadioMaster BOXER,1.0
+mix2_test_1979,mix2,1,RadioMaster BOXER,1.0
+mix2_test_1980,mix2,1,RadioMaster BOXER,1.0
+mix2_test_1981,mix2,1,RadioMaster BOXER,0.99995244
+mix2_test_1982,mix2,1,RadioMaster BOXER,1.0
+mix2_test_1983,mix2,1,RadioMaster BOXER,1.0
+mix2_test_1984,mix2,1,RadioMaster BOXER,1.0
+mix2_test_1985,mix2,1,RadioMaster BOXER,1.0
+mix2_test_1986,mix2,1,RadioMaster BOXER,1.0
+mix2_test_1987,mix2,1,RadioMaster BOXER,1.0
+mix2_test_1988,mix2,1,RadioMaster BOXER,0.9998578
+mix2_test_1989,mix2,1,RadioMaster BOXER,1.0
+mix2_test_1990,mix2,1,RadioMaster BOXER,1.0
+mix2_test_1991,mix2,1,RadioMaster BOXER,0.9999999
+mix2_test_1992,mix2,1,RadioMaster BOXER,1.0
+mix2_test_1993,mix2,1,RadioMaster BOXER,1.0
+mix2_test_1994,mix2,1,RadioMaster BOXER,1.0
+mix2_test_1995,mix2,1,RadioMaster BOXER,1.0
+mix2_test_1996,mix2,1,RadioMaster BOXER,0.9999999
+mix2_test_1997,mix2,1,RadioMaster BOXER,1.0
+mix2_test_1998,mix2,1,RadioMaster BOXER,1.0
+mix2_test_1999,mix2,1,RadioMaster BOXER,1.0
+paste2_test_0,paste2,0,d1_1424,0.0003685898
+paste2_test_1,paste2,0,d1_1476,0.0002527717
+paste2_test_2,paste2,0,d1_1580,5.487059e-05
+paste2_test_3,paste2,0,d1_1449,4.747856e-05
+paste2_test_4,paste2,0,d1_1548,0.00023476889
+paste2_test_5,paste2,0,d1_1343,4.265779e-06
+paste2_test_6,paste2,0,d1_1363,0.020994827
+paste2_test_7,paste2,0,d1_1521,2.1477547e-06
+paste2_test_8,paste2,0,d1_1261,0.00028217444
+paste2_test_9,paste2,0,d1_1380,0.001117403
+paste2_test_10,paste2,0,d1_1557,1.6210147e-06
+paste2_test_11,paste2,0,d1_1266,0.0040859017
+paste2_test_12,paste2,0,d1_1239,0.05337595
+paste2_test_13,paste2,0,d1_1404,4.629795e-06
+paste2_test_14,paste2,0,d1_1532,0.00010296171
+paste2_test_15,paste2,0,d1_1557,0.00087809225
+paste2_test_16,paste2,0,d1_1419,0.13792248
+paste2_test_17,paste2,0,d1_1275,0.00084179133
+paste2_test_18,paste2,0,d1_1498,0.000116245
+paste2_test_19,paste2,0,d1_1489,0.00043530305
+paste2_test_20,paste2,0,d1_1294,0.0007596915
+paste2_test_21,paste2,0,d1_1575,0.002711008
+paste2_test_22,paste2,0,d1_1563,0.0012191371
+paste2_test_23,paste2,0,d1_1289,0.0016278559
+paste2_test_24,paste2,0,d1_1353,0.00013330048
+paste2_test_25,paste2,0,d1_1388,0.00019046872
+paste2_test_26,paste2,0,d1_1530,2.0636867e-07
+paste2_test_27,paste2,0,d1_1292,0.00014629507
+paste2_test_28,paste2,0,d1_1586,1.9763602e-05
+paste2_test_29,paste2,0,d1_1320,6.689373e-06
+paste2_test_30,paste2,0,d1_1422,5.4040866e-05
+paste2_test_31,paste2,0,d1_1236,0.0012891613
+paste2_test_32,paste2,0,d1_1444,0.00034486322
+paste2_test_33,paste2,0,d1_1393,0.0013531684
+paste2_test_34,paste2,0,d1_1384,0.0016057251
+paste2_test_35,paste2,0,d1_1514,0.3819839
+paste2_test_36,paste2,0,d1_1324,0.020638071
+paste2_test_37,paste2,0,d1_1384,1.124556e-05
+paste2_test_38,paste2,0,d1_1438,4.4724325e-06
+paste2_test_39,paste2,0,d1_1312,0.003946655
+paste2_test_40,paste2,0,d1_1251,0.025862668
+paste2_test_41,paste2,0,d1_1496,0.0012869738
+paste2_test_42,paste2,0,d1_1384,0.008198838
+paste2_test_43,paste2,0,d1_1483,5.9539718e-05
+paste2_test_44,paste2,0,d1_1577,6.3001886e-07
+paste2_test_45,paste2,0,d1_1335,0.0002600339
+paste2_test_46,paste2,0,d1_1233,0.0061041517
+paste2_test_47,paste2,0,d1_1562,0.0038768454
+paste2_test_48,paste2,0,d1_1299,0.0016885832
+paste2_test_49,paste2,0,d1_1329,0.00080650736
+paste2_test_50,paste2,0,d1_1484,0.0014729284
+paste2_test_51,paste2,0,d1_1523,6.3941648e-06
+paste2_test_52,paste2,0,d1_1515,0.001432396
+paste2_test_53,paste2,0,d1_1497,1.638875e-06
+paste2_test_54,paste2,0,d1_1582,0.00025624476
+paste2_test_55,paste2,0,d1_1554,0.0025367613
+paste2_test_56,paste2,0,d1_1503,3.5092526e-05
+paste2_test_57,paste2,0,d1_1258,0.0007135311
+paste2_test_58,paste2,0,d1_1284,0.00029559137
+paste2_test_59,paste2,0,d1_1551,0.00037164893
+paste2_test_60,paste2,0,d1_1429,0.001454556
+paste2_test_61,paste2,0,d1_1237,0.036945254
+paste2_test_62,paste2,0,d1_1328,0.037838954
+paste2_test_63,paste2,0,d1_1544,0.020044988
+paste2_test_64,paste2,0,d1_1457,0.00057110016
+paste2_test_65,paste2,0,d1_1254,0.0005198814
+paste2_test_66,paste2,0,d1_1345,0.0007432147
+paste2_test_67,paste2,0,d1_1463,0.0006362015
+paste2_test_68,paste2,0,d1_1418,0.0040266733
+paste2_test_69,paste2,0,d1_1384,0.005392275
+paste2_test_70,paste2,0,d1_1453,1.688434e-05
+paste2_test_71,paste2,0,d1_1518,0.0014467423
+paste2_test_72,paste2,0,d1_1339,0.020793488
+paste2_test_73,paste2,0,d1_1331,0.0027208067
+paste2_test_74,paste2,0,d1_1280,2.3828718e-06
+paste2_test_75,paste2,0,d1_1530,0.00027288107
+paste2_test_76,paste2,0,d1_1241,0.0011367741
+paste2_test_77,paste2,0,d1_1325,0.0006389201
+paste2_test_78,paste2,0,d1_1475,0.002867813
+paste2_test_79,paste2,0,d1_1543,0.0001144216
+paste2_test_80,paste2,0,d1_1266,0.00047037358
+paste2_test_81,paste2,0,d1_1242,0.0013911189
+paste2_test_82,paste2,0,d1_1271,0.0017394288
+paste2_test_83,paste2,0,d1_1553,0.0017099124
+paste2_test_84,paste2,0,d1_1363,0.00020710872
+paste2_test_85,paste2,0,d1_1509,0.00034109532
+paste2_test_86,paste2,0,d1_1322,0.001110889
+paste2_test_87,paste2,0,d1_1355,0.0011404293
+paste2_test_88,paste2,0,d1_1522,0.0014920001
+paste2_test_89,paste2,0,d1_1369,1.4382709e-05
+paste2_test_90,paste2,0,d1_1428,0.0024316853
+paste2_test_91,paste2,0,d1_1322,7.466673e-05
+paste2_test_92,paste2,0,d1_1589,4.040097e-07
+paste2_test_93,paste2,0,d1_1368,4.0825573e-05
+paste2_test_94,paste2,0,d1_1385,0.00093861093
+paste2_test_95,paste2,0,d1_1484,0.0033912852
+paste2_test_96,paste2,0,d1_1410,0.0007985356
+paste2_test_97,paste2,0,d1_1257,2.034385e-05
+paste2_test_98,paste2,0,d1_1418,0.0002886871
+paste2_test_99,paste2,0,d1_1564,0.00046612814
+paste2_test_100,paste2,0,d1_1327,9.984297e-05
+paste2_test_101,paste2,0,d1_1274,4.921204e-05
+paste2_test_102,paste2,0,d1_1324,0.0005503493
+paste2_test_103,paste2,0,d1_1345,0.0028943107
+paste2_test_104,paste2,0,d1_1301,0.002504442
+paste2_test_105,paste2,0,d1_1365,0.00058504124
+paste2_test_106,paste2,0,d1_1563,0.0012580538
+paste2_test_107,paste2,0,d1_1398,0.0016825284
+paste2_test_108,paste2,0,d1_1348,0.008088434
+paste2_test_109,paste2,0,d1_1318,4.726492e-05
+paste2_test_110,paste2,0,d1_1266,3.0785784e-05
+paste2_test_111,paste2,0,d1_1278,0.84037465
+paste2_test_112,paste2,0,d1_1296,0.0369836
+paste2_test_113,paste2,0,d1_1518,0.0069126906
+paste2_test_114,paste2,0,d1_1438,0.003439455
+paste2_test_115,paste2,0,d1_1354,0.00031706865
+paste2_test_116,paste2,0,d1_1573,1.055763e-06
+paste2_test_117,paste2,0,d1_1242,0.005692154
+paste2_test_118,paste2,0,d1_1277,0.00035821387
+paste2_test_119,paste2,0,d1_1314,0.00072502403
+paste2_test_120,paste2,0,d1_1568,0.0068171
+paste2_test_121,paste2,0,d1_1438,5.374639e-06
+paste2_test_122,paste2,0,d1_1325,5.7850133e-07
+paste2_test_123,paste2,0,d1_1354,0.002215794
+paste2_test_124,paste2,0,d1_1517,0.00019410299
+paste2_test_125,paste2,0,d1_1308,0.002077394
+paste2_test_126,paste2,0,d1_1344,0.0007572681
+paste2_test_127,paste2,0,d1_1303,0.004476924
+paste2_test_128,paste2,0,d1_1279,0.0009244499
+paste2_test_129,paste2,0,d1_1517,0.0021071355
+paste2_test_130,paste2,0,d1_1589,2.903331e-05
+paste2_test_131,paste2,0,d1_1563,0.004508688
+paste2_test_132,paste2,0,d1_1397,0.0005557619
+paste2_test_133,paste2,0,d1_1558,0.0010121472
+paste2_test_134,paste2,0,d1_1349,0.0035396279
+paste2_test_135,paste2,0,d1_1384,7.803992e-05
+paste2_test_136,paste2,0,d1_1411,0.0011441824
+paste2_test_137,paste2,0,d1_1274,0.011376384
+paste2_test_138,paste2,0,d1_1401,6.244672e-07
+paste2_test_139,paste2,0,d1_1530,5.5616162e-08
+paste2_test_140,paste2,0,d1_1547,0.008648257
+paste2_test_141,paste2,0,d1_1249,0.0003606079
+paste2_test_142,paste2,0,d1_1263,0.0036893706
+paste2_test_143,paste2,0,d1_1271,0.0007884864
+paste2_test_144,paste2,0,d1_1247,0.00046730577
+paste2_test_145,paste2,0,d1_1457,0.002082277
+paste2_test_146,paste2,0,d1_1290,0.00030276144
+paste2_test_147,paste2,0,d1_1241,8.288757e-07
+paste2_test_148,paste2,0,d1_1261,0.0040336885
+paste2_test_149,paste2,0,d1_1409,3.851655e-06
+paste2_test_150,paste2,0,d1_1427,0.00011442673
+paste2_test_151,paste2,0,d1_1294,0.003240556
+paste2_test_152,paste2,0,d1_1369,5.1707506e-05
+paste2_test_153,paste2,0,d1_1528,0.0010474299
+paste2_test_154,paste2,0,d1_1521,7.757824e-08
+paste2_test_155,paste2,0,d1_1343,1.3068237e-06
+paste2_test_156,paste2,0,d1_1567,0.00038396855
+paste2_test_157,paste2,0,d1_1248,0.0022724248
+paste2_test_158,paste2,0,d1_1259,6.6622495e-05
+paste2_test_159,paste2,0,d1_1341,1.3268281e-07
+paste2_test_160,paste2,0,d1_1338,0.0021086782
+paste2_test_161,paste2,0,d1_1375,0.0031224878
+paste2_test_162,paste2,0,d1_1402,0.00081995083
+paste2_test_163,paste2,0,d1_1492,3.4792354e-08
+paste2_test_164,paste2,0,d1_1307,0.00015197576
+paste2_test_165,paste2,0,d1_1427,0.0024237565
+paste2_test_166,paste2,0,d1_1429,6.040528e-05
+paste2_test_167,paste2,0,d1_1233,0.0009789192
+paste2_test_168,paste2,0,d1_1303,0.00017433858
+paste2_test_169,paste2,0,d1_1270,0.0008573646
+paste2_test_170,paste2,0,d1_1298,0.00095468806
+paste2_test_171,paste2,0,d1_1380,0.0004127037
+paste2_test_172,paste2,0,d1_1575,0.2833511
+paste2_test_173,paste2,0,d1_1253,0.00030830837
+paste2_test_174,paste2,0,d1_1459,0.0021140361
+paste2_test_175,paste2,0,d1_1329,3.7276238e-06
+paste2_test_176,paste2,0,d1_1493,0.0050468165
+paste2_test_177,paste2,0,d1_1261,0.0010270077
+paste2_test_178,paste2,0,d1_1280,0.0066044778
+paste2_test_179,paste2,0,d1_1298,0.00031104643
+paste2_test_180,paste2,0,d1_1535,3.186509e-05
+paste2_test_181,paste2,0,d1_1371,0.0064936355
+paste2_test_182,paste2,0,d1_1524,0.00043569037
+paste2_test_183,paste2,0,d1_1321,0.001107566
+paste2_test_184,paste2,0,d1_1472,0.037185743
+paste2_test_185,paste2,0,d1_1488,0.00047219387
+paste2_test_186,paste2,0,d1_1580,0.0008071121
+paste2_test_187,paste2,0,d1_1376,0.025388615
+paste2_test_188,paste2,0,d1_1350,1.51821205e-05
+paste2_test_189,paste2,0,d1_1336,0.025645848
+paste2_test_190,paste2,0,d1_1253,0.013191135
+paste2_test_191,paste2,0,d1_1332,0.0012245552
+paste2_test_192,paste2,0,d1_1359,0.00041257194
+paste2_test_193,paste2,0,d1_1580,0.0025999758
+paste2_test_194,paste2,0,d1_1239,0.0051110126
+paste2_test_195,paste2,0,d1_1400,5.363111e-08
+paste2_test_196,paste2,0,d1_1472,0.0008079693
+paste2_test_197,paste2,0,d1_1296,3.0017607e-06
+paste2_test_198,paste2,0,d1_1270,0.0008846051
+paste2_test_199,paste2,0,d1_1399,0.000657428
+paste2_test_200,paste2,0,d1_1366,0.027032344
+paste2_test_201,paste2,0,d1_1232,0.0009864508
+paste2_test_202,paste2,0,d1_1544,0.0012756936
+paste2_test_203,paste2,0,d1_1385,0.0040929397
+paste2_test_204,paste2,0,d1_1392,1.9832007e-06
+paste2_test_205,paste2,0,d1_1321,8.614173e-06
+paste2_test_206,paste2,0,d1_1511,2.6294833e-06
+paste2_test_207,paste2,0,d1_1337,0.000112839865
+paste2_test_208,paste2,0,d1_1482,0.00043481615
+paste2_test_209,paste2,0,d1_1444,0.0004772923
+paste2_test_210,paste2,0,d1_1507,2.6180583e-06
+paste2_test_211,paste2,0,d1_1506,0.0034399785
+paste2_test_212,paste2,0,d1_1267,0.00410981
+paste2_test_213,paste2,0,d1_1493,0.012628159
+paste2_test_214,paste2,0,d1_1424,0.0013451723
+paste2_test_215,paste2,0,d1_1307,0.0015736619
+paste2_test_216,paste2,0,d1_1448,0.0011810941
+paste2_test_217,paste2,0,d1_1482,0.0007111459
+paste2_test_218,paste2,0,d1_1463,0.0008832579
+paste2_test_219,paste2,0,d1_1512,8.801386e-06
+paste2_test_220,paste2,0,d1_1367,0.0030667945
+paste2_test_221,paste2,0,d1_1569,0.0004389014
+paste2_test_222,paste2,0,d1_1350,2.2331014e-05
+paste2_test_223,paste2,0,d1_1406,0.006872244
+paste2_test_224,paste2,0,d1_1461,5.427509e-07
+paste2_test_225,paste2,0,d1_1375,0.0035004332
+paste2_test_226,paste2,0,d1_1293,0.0028702288
+paste2_test_227,paste2,0,d1_1326,1.4362521e-05
+paste2_test_228,paste2,0,d1_1323,9.912928e-07
+paste2_test_229,paste2,0,d1_1580,0.006431273
+paste2_test_230,paste2,0,d1_1540,9.182876e-05
+paste2_test_231,paste2,0,d1_1337,8.06922e-06
+paste2_test_232,paste2,0,d1_1377,0.0025936286
+paste2_test_233,paste2,0,d1_1559,0.0014835013
+paste2_test_234,paste2,0,d1_1427,7.534665e-05
+paste2_test_235,paste2,0,d1_1525,0.00011956015
+paste2_test_236,paste2,0,d1_1413,0.00026910738
+paste2_test_237,paste2,0,d1_1246,0.0008622187
+paste2_test_238,paste2,0,d1_1261,0.0012728749
+paste2_test_239,paste2,0,d1_1308,0.0021183207
+paste2_test_240,paste2,0,d1_1245,0.0023206673
+paste2_test_241,paste2,0,d1_1340,1.0140333e-05
+paste2_test_242,paste2,0,d1_1437,0.0006368603
+paste2_test_243,paste2,0,d1_1364,0.0020660963
+paste2_test_244,paste2,0,d1_1457,0.00017173143
+paste2_test_245,paste2,0,d1_1434,0.0010743886
+paste2_test_246,paste2,0,d1_1355,0.0006056706
+paste2_test_247,paste2,0,d1_1369,2.7222688e-05
+paste2_test_248,paste2,0,d1_1506,0.0017334651
+paste2_test_249,paste2,0,d1_1437,0.00037452378
+paste2_test_250,paste2,0,d1_1498,0.002907369
+paste2_test_251,paste2,0,d1_1551,4.2267922e-05
+paste2_test_252,paste2,0,d1_1357,0.001734814
+paste2_test_253,paste2,0,d1_1314,0.027567975
+paste2_test_254,paste2,0,d1_1250,7.512977e-08
+paste2_test_255,paste2,0,d1_1416,0.0012067804
+paste2_test_256,paste2,0,d1_1523,1.215521e-06
+paste2_test_257,paste2,0,d1_1351,0.0038589237
+paste2_test_258,paste2,0,d1_1359,3.0896663e-07
+paste2_test_259,paste2,0,d1_1269,0.0015385668
+paste2_test_260,paste2,0,d1_1536,5.0662893e-06
+paste2_test_261,paste2,0,d1_1583,0.0016053917
+paste2_test_262,paste2,0,d1_1427,0.0012393693
+paste2_test_263,paste2,0,d1_1542,0.006234062
+paste2_test_264,paste2,0,d1_1427,0.0036586623
+paste2_test_265,paste2,0,d1_1336,0.73547095
+paste2_test_266,paste2,0,d1_1331,0.0015588306
+paste2_test_267,paste2,0,d1_1576,1.8015517e-05
+paste2_test_268,paste2,0,d1_1327,0.0052797734
+paste2_test_269,paste2,0,d1_1340,0.0013015876
+paste2_test_270,paste2,0,d1_1426,8.7082786e-05
+paste2_test_271,paste2,0,d1_1497,0.027913561
+paste2_test_272,paste2,0,d1_1382,0.041670702
+paste2_test_273,paste2,0,d1_1265,0.004557831
+paste2_test_274,paste2,0,d1_1427,0.00013399911
+paste2_test_275,paste2,0,d1_1326,0.0028216038
+paste2_test_276,paste2,0,d1_1365,0.062175617
+paste2_test_277,paste2,0,d1_1568,0.001501943
+paste2_test_278,paste2,0,d1_1307,9.57138e-06
+paste2_test_279,paste2,0,d1_1579,0.00051042746
+paste2_test_280,paste2,0,d1_1355,0.0013378691
+paste2_test_281,paste2,0,d1_1263,0.0060634995
+paste2_test_282,paste2,0,d1_1587,2.0769141e-06
+paste2_test_283,paste2,0,d1_1446,0.0004026952
+paste2_test_284,paste2,0,d1_1445,0.00012627033
+paste2_test_285,paste2,0,d1_1579,0.0018964813
+paste2_test_286,paste2,0,d1_1450,0.00048606636
+paste2_test_287,paste2,0,d1_1495,0.0002762253
+paste2_test_288,paste2,0,d1_1550,0.0010607515
+paste2_test_289,paste2,0,d1_1324,0.00584871
+paste2_test_290,paste2,0,d1_1363,0.00083558384
+paste2_test_291,paste2,0,d1_1432,1.3584527e-06
+paste2_test_292,paste2,0,d1_1329,0.00020693286
+paste2_test_293,paste2,0,d1_1302,0.0018232726
+paste2_test_294,paste2,0,d1_1422,3.5995213e-06
+paste2_test_295,paste2,0,d1_1431,0.53210324
+paste2_test_296,paste2,0,d1_1512,4.5349665e-07
+paste2_test_297,paste2,0,d1_1562,7.5019154e-05
+paste2_test_298,paste2,0,d1_1266,0.2406273
+paste2_test_299,paste2,0,d1_1419,0.0019023275
+paste2_test_300,paste2,0,d1_1525,0.002373727
+paste2_test_301,paste2,0,d1_1358,0.004215444
+paste2_test_302,paste2,0,d1_1275,0.0020780705
+paste2_test_303,paste2,0,d1_1268,0.0017114558
+paste2_test_304,paste2,0,d1_1459,0.00017267263
+paste2_test_305,paste2,0,d1_1584,0.0003408691
+paste2_test_306,paste2,0,d1_1363,4.9221242e-05
+paste2_test_307,paste2,0,d1_1383,0.0047300253
+paste2_test_308,paste2,0,d1_1562,6.2414906e-06
+paste2_test_309,paste2,0,d1_1274,0.011561119
+paste2_test_310,paste2,0,d1_1575,0.01022825
+paste2_test_311,paste2,0,d1_1245,0.0026653088
+paste2_test_312,paste2,0,d1_1472,0.00085242605
+paste2_test_313,paste2,0,d1_1474,0.27336675
+paste2_test_314,paste2,0,d1_1392,0.0018672701
+paste2_test_315,paste2,0,d1_1326,0.00010280876
+paste2_test_316,paste2,0,d1_1288,0.030236214
+paste2_test_317,paste2,0,d1_1564,0.002828261
+paste2_test_318,paste2,0,d1_1370,0.0022349195
+paste2_test_319,paste2,0,d1_1286,4.1771487e-05
+paste2_test_320,paste2,0,d1_1234,0.0003550219
+paste2_test_321,paste2,0,d1_1510,2.2654198e-05
+paste2_test_322,paste2,0,d1_1308,0.004261902
+paste2_test_323,paste2,0,d1_1431,0.0008726831
+paste2_test_324,paste2,0,d1_1518,0.00035262934
+paste2_test_325,paste2,0,d1_1277,0.1550647
+paste2_test_326,paste2,0,d1_1360,0.0019600256
+paste2_test_327,paste2,0,d1_1298,4.861137e-05
+paste2_test_328,paste2,0,d1_1256,3.821386e-06
+paste2_test_329,paste2,0,d1_1385,0.0001950345
+paste2_test_330,paste2,0,d1_1310,0.00014925546
+paste2_test_331,paste2,0,d1_1345,0.0015502496
+paste2_test_332,paste2,0,d1_1590,0.00011719561
+paste2_test_333,paste2,0,d1_1453,1.1308645e-05
+paste2_test_334,paste2,0,d1_1548,0.0017386616
+paste2_test_335,paste2,0,d1_1237,1.5529171e-05
+paste2_test_336,paste2,0,d1_1288,1.921276e-05
+paste2_test_337,paste2,0,d1_1306,0.0031798782
+paste2_test_338,paste2,0,d1_1410,0.00071129604
+paste2_test_339,paste2,0,d1_1250,1.3854608e-07
+paste2_test_340,paste2,0,d1_1359,0.0009483565
+paste2_test_341,paste2,0,d1_1241,3.8041942e-06
+paste2_test_342,paste2,0,d1_1404,0.0006414723
+paste2_test_343,paste2,0,d1_1441,0.00041285853
+paste2_test_344,paste2,0,d1_1391,8.927522e-06
+paste2_test_345,paste2,0,d1_1238,0.078055464
+paste2_test_346,paste2,0,d1_1383,0.0017606834
+paste2_test_347,paste2,0,d1_1440,0.000411229
+paste2_test_348,paste2,0,d1_1257,0.000129649
+paste2_test_349,paste2,0,d1_1527,0.0021191805
+paste2_test_350,paste2,0,d1_1336,0.003915973
+paste2_test_351,paste2,0,d1_1480,2.5101353e-05
+paste2_test_352,paste2,0,d1_1249,0.00017000204
+paste2_test_353,paste2,0,d1_1381,0.0038236135
+paste2_test_354,paste2,0,d1_1291,0.00033727757
+paste2_test_355,paste2,0,d1_1302,0.001473129
+paste2_test_356,paste2,0,d1_1307,8.35922e-05
+paste2_test_357,paste2,0,d1_1435,0.0002498254
+paste2_test_358,paste2,0,d1_1392,0.0002806896
+paste2_test_359,paste2,0,d1_1586,0.8918345
+paste2_test_360,paste2,0,d1_1285,0.00037756556
+paste2_test_361,paste2,0,d1_1540,0.0003766366
+paste2_test_362,paste2,0,d1_1527,1.6937478e-05
+paste2_test_363,paste2,0,d1_1313,0.0017431829
+paste2_test_364,paste2,0,d1_1464,0.0012258628
+paste2_test_365,paste2,0,d1_1327,0.00075008656
+paste2_test_366,paste2,0,d1_1402,0.0015123254
+paste2_test_367,paste2,0,d1_1443,3.9200597e-07
+paste2_test_368,paste2,0,d1_1485,6.1169067e-06
+paste2_test_369,paste2,0,d1_1259,0.00042448402
+paste2_test_370,paste2,0,d1_1435,0.0027924294
+paste2_test_371,paste2,0,d1_1527,4.728652e-07
+paste2_test_372,paste2,0,d1_1253,0.0005478992
+paste2_test_373,paste2,0,d1_1523,0.0063222977
+paste2_test_374,paste2,0,d1_1236,0.044497456
+paste2_test_375,paste2,0,d1_1350,8.23287e-07
+paste2_test_376,paste2,0,d1_1282,2.3081006e-05
+paste2_test_377,paste2,0,d1_1370,0.0041938554
+paste2_test_378,paste2,0,d1_1242,0.0010087504
+paste2_test_379,paste2,0,d1_1338,0.0010331488
+paste2_test_380,paste2,0,d1_1554,0.0034461482
+paste2_test_381,paste2,0,d1_1351,0.048411086
+paste2_test_382,paste2,0,d1_1273,6.973752e-06
+paste2_test_383,paste2,0,d1_1482,0.00019308685
+paste2_test_384,paste2,0,d1_1367,0.0039829584
+paste2_test_385,paste2,0,d1_1477,7.372009e-06
+paste2_test_386,paste2,0,d1_1280,0.0011630888
+paste2_test_387,paste2,0,d1_1344,0.0009533464
+paste2_test_388,paste2,0,d1_1384,3.426404e-06
+paste2_test_389,paste2,0,d1_1289,0.0035292513
+paste2_test_390,paste2,0,d1_1582,0.00039656408
+paste2_test_391,paste2,0,d1_1350,0.0008203651
+paste2_test_392,paste2,0,d1_1532,1.8322382e-06
+paste2_test_393,paste2,0,d1_1419,0.04692655
+paste2_test_394,paste2,0,d1_1555,3.133357e-07
+paste2_test_395,paste2,0,d1_1353,0.0007522606
+paste2_test_396,paste2,0,d1_1480,2.2214934e-05
+paste2_test_397,paste2,0,d1_1466,0.0001131257
+paste2_test_398,paste2,0,d1_1576,5.383645e-05
+paste2_test_399,paste2,0,d1_1252,0.00010736082
+paste2_test_400,paste2,0,d1_1264,0.0034079314
+paste2_test_401,paste2,0,d1_1320,5.592065e-06
+paste2_test_402,paste2,0,d1_1374,0.001481546
+paste2_test_403,paste2,0,d1_1556,0.002263834
+paste2_test_404,paste2,0,d1_1521,4.8637965e-08
+paste2_test_405,paste2,0,d1_1407,0.0011095977
+paste2_test_406,paste2,0,d1_1579,0.00041254025
+paste2_test_407,paste2,0,d1_1588,0.019603178
+paste2_test_408,paste2,0,d1_1541,0.010519409
+paste2_test_409,paste2,0,d1_1461,5.4261295e-06
+paste2_test_410,paste2,0,d1_1410,0.0022636629
+paste2_test_411,paste2,0,d1_1278,0.0066765198
+paste2_test_412,paste2,0,d1_1312,5.173585e-08
+paste2_test_413,paste2,0,d1_1498,0.0013117178
+paste2_test_414,paste2,0,d1_1269,0.0075047472
+paste2_test_415,paste2,0,d1_1238,0.5421638
+paste2_test_416,paste2,0,d1_1475,0.0014182945
+paste2_test_417,paste2,0,d1_1458,0.0012189095
+paste2_test_418,paste2,0,d1_1296,0.0051842653
+paste2_test_419,paste2,0,d1_1337,1.082564e-05
+paste2_test_420,paste2,0,d1_1350,0.00012467394
+paste2_test_421,paste2,0,d1_1249,0.00013788136
+paste2_test_422,paste2,0,d1_1323,1.6079246e-06
+paste2_test_423,paste2,0,d1_1290,4.4663384e-06
+paste2_test_424,paste2,0,d1_1499,0.00032701454
+paste2_test_425,paste2,0,d1_1380,7.862267e-07
+paste2_test_426,paste2,0,d1_1391,0.00047780602
+paste2_test_427,paste2,0,d1_1486,0.003812965
+paste2_test_428,paste2,0,d1_1282,6.720845e-07
+paste2_test_429,paste2,0,d1_1462,0.0015363978
+paste2_test_430,paste2,0,d1_1460,0.0025454464
+paste2_test_431,paste2,0,d1_1309,0.14181788
+paste2_test_432,paste2,0,d1_1509,0.028629614
+paste2_test_433,paste2,0,d1_1518,0.0023111117
+paste2_test_434,paste2,0,d1_1549,0.001757381
+paste2_test_435,paste2,0,d1_1516,0.00038974892
+paste2_test_436,paste2,0,d1_1505,0.0007634887
+paste2_test_437,paste2,0,d1_1501,0.0030271525
+paste2_test_438,paste2,0,d1_1588,0.0003003339
+paste2_test_439,paste2,0,d1_1318,0.96882474
+paste2_test_440,paste2,0,d1_1378,0.0023545285
+paste2_test_441,paste2,0,d1_1465,0.0005964686
+paste2_test_442,paste2,0,d1_1499,3.3285585e-07
+paste2_test_443,paste2,0,d1_1559,0.001212287
+paste2_test_444,paste2,0,d1_1541,0.001171803
+paste2_test_445,paste2,0,d1_1551,0.0010396736
+paste2_test_446,paste2,0,d1_1491,7.294569e-05
+paste2_test_447,paste2,0,d1_1492,1.6136328e-06
+paste2_test_448,paste2,0,d1_1506,0.00020806135
+paste2_test_449,paste2,0,d1_1504,5.941287e-06
+paste2_test_450,paste2,0,d1_1343,0.9873892
+paste2_test_451,paste2,0,d1_1495,0.0025737002
+paste2_test_452,paste2,0,d1_1505,0.07551832
+paste2_test_453,paste2,0,d1_1557,2.4044325e-06
+paste2_test_454,paste2,0,d1_1232,0.042833265
+paste2_test_455,paste2,0,d1_1528,0.00094218185
+paste2_test_456,paste2,0,d1_1423,0.00031050597
+paste2_test_457,paste2,0,d1_1343,9.309162e-06
+paste2_test_458,paste2,0,d1_1431,0.00022024549
+paste2_test_459,paste2,0,d1_1282,4.1843782e-07
+paste2_test_460,paste2,0,d1_1491,1.576367e-05
+paste2_test_461,paste2,0,d1_1425,0.0155327665
+paste2_test_462,paste2,0,d1_1424,0.0018831509
+paste2_test_463,paste2,0,d1_1536,5.0995786e-05
+paste2_test_464,paste2,0,d1_1517,0.00039524573
+paste2_test_465,paste2,0,d1_1474,0.046101905
+paste2_test_466,paste2,0,d1_1573,0.00013379432
+paste2_test_467,paste2,0,d1_1236,0.002476683
+paste2_test_468,paste2,0,d1_1535,0.0019157187
+paste2_test_469,paste2,0,d1_1538,0.0022234695
+paste2_test_470,paste2,0,d1_1292,0.0041112136
+paste2_test_471,paste2,0,d1_1303,0.0065771975
+paste2_test_472,paste2,0,d1_1337,3.9506763e-06
+paste2_test_473,paste2,0,d1_1513,0.0064154943
+paste2_test_474,paste2,0,d1_1528,0.0014312704
+paste2_test_475,paste2,0,d1_1391,0.002391128
+paste2_test_476,paste2,0,d1_1407,0.001733584
+paste2_test_477,paste2,0,d1_1253,0.0008112001
+paste2_test_478,paste2,0,d1_1455,0.005878376
+paste2_test_479,paste2,0,d1_1270,0.00040070486
+paste2_test_480,paste2,0,d1_1490,0.0005379025
+paste2_test_481,paste2,0,d1_1350,2.7058516e-07
+paste2_test_482,paste2,0,d1_1372,0.00017525244
+paste2_test_483,paste2,0,d1_1322,7.2145867e-06
+paste2_test_484,paste2,0,d1_1525,0.00013851047
+paste2_test_485,paste2,0,d1_1561,0.0025314074
+paste2_test_486,paste2,0,d1_1277,0.0027548636
+paste2_test_487,paste2,0,d1_1426,0.00088102504
+paste2_test_488,paste2,0,d1_1328,0.0007113699
+paste2_test_489,paste2,0,d1_1472,0.49924156
+paste2_test_490,paste2,0,d1_1571,0.00102106
+paste2_test_491,paste2,0,d1_1254,0.0002112441
+paste2_test_492,paste2,0,d1_1354,4.0364735e-05
+paste2_test_493,paste2,0,d1_1256,1.0042967e-05
+paste2_test_494,paste2,0,d1_1474,0.005761582
+paste2_test_495,paste2,0,d1_1522,0.0017981027
+paste2_test_496,paste2,0,d1_1474,0.00041644502
+paste2_test_497,paste2,0,d1_1446,0.00036899708
+paste2_test_498,paste2,0,d1_1587,3.6715898e-07
+paste2_test_499,paste2,0,d1_1551,0.0044331364
+paste2_test_500,paste2,0,d1_1406,0.0041122255
+paste2_test_501,paste2,0,d1_1371,7.1955576e-05
+paste2_test_502,paste2,0,d1_1241,2.6974496e-05
+paste2_test_503,paste2,0,d1_1443,0.0010130734
+paste2_test_504,paste2,0,d1_1527,5.7892405e-05
+paste2_test_505,paste2,0,d1_1485,0.002173616
+paste2_test_506,paste2,0,d1_1387,5.297193e-05
+paste2_test_507,paste2,0,d1_1402,0.002155928
+paste2_test_508,paste2,0,d1_1425,0.0004996053
+paste2_test_509,paste2,0,d1_1470,0.0018792921
+paste2_test_510,paste2,0,d1_1529,0.0006969107
+paste2_test_511,paste2,0,d1_1477,9.751039e-06
+paste2_test_512,paste2,0,d1_1334,0.00037677362
+paste2_test_513,paste2,0,d1_1553,0.8302895
+paste2_test_514,paste2,0,d1_1573,0.00019272302
+paste2_test_515,paste2,0,d1_1370,0.00022903235
+paste2_test_516,paste2,0,d1_1504,1.540465e-05
+paste2_test_517,paste2,0,d1_1413,0.015513163
+paste2_test_518,paste2,0,d1_1590,0.0016029809
+paste2_test_519,paste2,0,d1_1543,6.458505e-05
+paste2_test_520,paste2,0,d1_1557,4.844123e-07
+paste2_test_521,paste2,0,d1_1231,2.4106817e-05
+paste2_test_522,paste2,0,d1_1397,0.0030447026
+paste2_test_523,paste2,0,d1_1447,0.00010967935
+paste2_test_524,paste2,0,d1_1365,0.008382687
+paste2_test_525,paste2,0,d1_1475,0.010962254
+paste2_test_526,paste2,0,d1_1445,3.2601994e-07
+paste2_test_527,paste2,0,d1_1503,1.4532692e-05
+paste2_test_528,paste2,0,d1_1320,0.005179659
+paste2_test_529,paste2,0,d1_1469,4.7127694e-05
+paste2_test_530,paste2,0,d1_1359,0.0004853258
+paste2_test_531,paste2,0,d1_1307,2.9904693e-05
+paste2_test_532,paste2,0,d1_1559,0.00035733663
+paste2_test_533,paste2,0,d1_1309,0.00054894947
+paste2_test_534,paste2,0,d1_1237,4.8837223e-06
+paste2_test_535,paste2,0,d1_1262,0.0027434493
+paste2_test_536,paste2,0,d1_1526,1.753721e-06
+paste2_test_537,paste2,0,d1_1460,0.0010474195
+paste2_test_538,paste2,0,d1_1296,0.006928745
+paste2_test_539,paste2,0,d1_1371,0.000884276
+paste2_test_540,paste2,0,d1_1446,0.0018506198
+paste2_test_541,paste2,0,d1_1526,0.0012749151
+paste2_test_542,paste2,0,d1_1491,0.00010279995
+paste2_test_543,paste2,0,d1_1288,6.121464e-06
+paste2_test_544,paste2,0,d1_1309,0.000759088
+paste2_test_545,paste2,0,d1_1469,0.0025184087
+paste2_test_546,paste2,0,d1_1484,0.008724493
+paste2_test_547,paste2,0,d1_1566,0.01992597
+paste2_test_548,paste2,0,d1_1402,0.0011262858
+paste2_test_549,paste2,0,d1_1389,2.039669e-05
+paste2_test_550,paste2,0,d1_1475,0.004408064
+paste2_test_551,paste2,0,d1_1481,0.00041163422
+paste2_test_552,paste2,0,d1_1476,0.00030959203
+paste2_test_553,paste2,0,d1_1261,0.00089074596
+paste2_test_554,paste2,0,d1_1564,0.0008135938
+paste2_test_555,paste2,0,d1_1393,0.0011086029
+paste2_test_556,paste2,0,d1_1461,0.0071392865
+paste2_test_557,paste2,0,d1_1325,3.3204296e-07
+paste2_test_558,paste2,0,d1_1587,0.020975994
+paste2_test_559,paste2,0,d1_1487,1.6056752e-06
+paste2_test_560,paste2,0,d1_1366,0.00035521452
+paste2_test_561,paste2,0,d1_1451,0.00033677876
+paste2_test_562,paste2,0,d1_1281,5.012e-06
+paste2_test_563,paste2,0,d1_1427,0.00034541416
+paste2_test_564,paste2,0,d1_1324,0.0016266488
+paste2_test_565,paste2,0,d1_1562,0.00019857122
+paste2_test_566,paste2,0,d1_1568,0.0011161407
+paste2_test_567,paste2,0,d1_1451,8.002762e-05
+paste2_test_568,paste2,0,d1_1412,8.511063e-06
+paste2_test_569,paste2,0,d1_1342,0.0010488039
+paste2_test_570,paste2,0,d1_1286,0.00044865892
+paste2_test_571,paste2,0,d1_1532,1.6022263e-05
+paste2_test_572,paste2,0,d1_1534,0.2650026
+paste2_test_573,paste2,0,d1_1329,0.0018972362
+paste2_test_574,paste2,0,d1_1327,0.028872684
+paste2_test_575,paste2,0,d1_1506,0.0007073551
+paste2_test_576,paste2,0,d1_1417,0.0009221916
+paste2_test_577,paste2,0,d1_1266,0.0006726659
+paste2_test_578,paste2,0,d1_1401,0.0015474956
+paste2_test_579,paste2,0,d1_1333,0.014293849
+paste2_test_580,paste2,0,d1_1244,0.00018905706
+paste2_test_581,paste2,0,d1_1439,0.003185989
+paste2_test_582,paste2,0,d1_1371,0.0028611775
+paste2_test_583,paste2,0,d1_1503,0.0065067788
+paste2_test_584,paste2,0,d1_1252,2.2807631e-05
+paste2_test_585,paste2,0,d1_1450,0.00022491055
+paste2_test_586,paste2,0,d1_1364,0.0001230448
+paste2_test_587,paste2,0,d1_1590,0.02215679
+paste2_test_588,paste2,0,d1_1282,2.2198203e-05
+paste2_test_589,paste2,0,d1_1269,6.395465e-05
+paste2_test_590,paste2,0,d1_1535,5.9604816e-05
+paste2_test_591,paste2,0,d1_1390,3.760749e-06
+paste2_test_592,paste2,0,d1_1253,0.0006873898
+paste2_test_593,paste2,0,d1_1529,0.0005962623
+paste2_test_594,paste2,0,d1_1238,9.83964e-05
+paste2_test_595,paste2,0,d1_1287,0.028004145
+paste2_test_596,paste2,0,d1_1246,0.0008757685
+paste2_test_597,paste2,0,d1_1384,0.0014573719
+paste2_test_598,paste2,0,d1_1520,0.012173553
+paste2_test_599,paste2,0,d1_1259,0.002393462
+paste2_test_600,paste2,0,d1_1324,0.0010513529
+paste2_test_601,paste2,0,d1_1466,0.0006972712
+paste2_test_602,paste2,0,d1_1256,1.2373125e-06
+paste2_test_603,paste2,0,d1_1589,0.0018290675
+paste2_test_604,paste2,0,d1_1387,0.0012676211
+paste2_test_605,paste2,0,d1_1531,1.2487194e-05
+paste2_test_606,paste2,0,d1_1234,0.011420977
+paste2_test_607,paste2,0,d1_1253,0.002198007
+paste2_test_608,paste2,0,d1_1385,0.0006517146
+paste2_test_609,paste2,0,d1_1568,0.00058332796
+paste2_test_610,paste2,0,d1_1577,0.00013225568
+paste2_test_611,paste2,0,d1_1442,0.00040480014
+paste2_test_612,paste2,0,d1_1285,0.0009640965
+paste2_test_613,paste2,0,d1_1413,8.3645304e-05
+paste2_test_614,paste2,0,d1_1402,0.0028278397
+paste2_test_615,paste2,0,d1_1542,1.8970684e-05
+paste2_test_616,paste2,0,d1_1387,0.00014348407
+paste2_test_617,paste2,0,d1_1486,0.0047407947
+paste2_test_618,paste2,0,d1_1257,0.08045531
+paste2_test_619,paste2,0,d1_1452,0.0013998157
+paste2_test_620,paste2,0,d1_1391,0.00029558744
+paste2_test_621,paste2,0,d1_1495,0.0033470083
+paste2_test_622,paste2,0,d1_1363,0.0025861384
+paste2_test_623,paste2,0,d1_1300,0.0005318652
+paste2_test_624,paste2,0,d1_1447,4.8776246e-06
+paste2_test_625,paste2,0,d1_1452,0.006180565
+paste2_test_626,paste2,0,d1_1267,0.0058569117
+paste2_test_627,paste2,0,d1_1409,2.2403574e-06
+paste2_test_628,paste2,0,d1_1407,0.7089676
+paste2_test_629,paste2,0,d1_1468,0.017427012
+paste2_test_630,paste2,0,d1_1456,0.010690268
+paste2_test_631,paste2,0,d1_1529,0.0020944115
+paste2_test_632,paste2,0,d1_1435,0.0009987297
+paste2_test_633,paste2,0,d1_1477,0.0003686773
+paste2_test_634,paste2,0,d1_1580,0.0014741198
+paste2_test_635,paste2,0,d1_1414,0.0040778243
+paste2_test_636,paste2,0,d1_1542,1.0138949e-06
+paste2_test_637,paste2,0,d1_1556,0.019631542
+paste2_test_638,paste2,0,d1_1578,0.0016378398
+paste2_test_639,paste2,0,d1_1551,0.0008927818
+paste2_test_640,paste2,0,d1_1511,1.2942226e-06
+paste2_test_641,paste2,0,d1_1337,1.7241533e-05
+paste2_test_642,paste2,0,d1_1557,0.007706393
+paste2_test_643,paste2,0,d1_1450,0.0030952883
+paste2_test_644,paste2,0,d1_1256,0.0015957209
+paste2_test_645,paste2,0,d1_1461,7.831139e-06
+paste2_test_646,paste2,0,d1_1245,0.0002668717
+paste2_test_647,paste2,0,d1_1497,7.5089936e-08
+paste2_test_648,paste2,0,d1_1256,0.00026454308
+paste2_test_649,paste2,0,d1_1311,0.0012636303
+paste2_test_650,paste2,0,d1_1366,5.072819e-05
+paste2_test_651,paste2,0,d1_1432,1.8469696e-05
+paste2_test_652,paste2,0,d1_1545,0.0010614626
+paste2_test_653,paste2,0,d1_1432,9.325227e-06
+paste2_test_654,paste2,0,d1_1349,0.0012525193
+paste2_test_655,paste2,0,d1_1239,0.0012258815
+paste2_test_656,paste2,0,d1_1413,0.0010542395
+paste2_test_657,paste2,0,d1_1415,0.00030542287
+paste2_test_658,paste2,0,d1_1309,0.008743562
+paste2_test_659,paste2,0,d1_1263,0.0017809668
+paste2_test_660,paste2,0,d1_1538,0.0035972137
+paste2_test_661,paste2,0,d1_1501,0.080126435
+paste2_test_662,paste2,0,d1_1577,7.054335e-06
+paste2_test_663,paste2,0,d1_1556,0.00011105082
+paste2_test_664,paste2,0,d1_1239,0.00062736205
+paste2_test_665,paste2,0,d1_1585,0.0040058885
+paste2_test_666,paste2,0,d1_1370,0.008471534
+paste2_test_667,paste2,0,d1_1460,0.0001221993
+paste2_test_668,paste2,0,d1_1302,0.0035011168
+paste2_test_669,paste2,0,d1_1327,8.147401e-05
+paste2_test_670,paste2,0,d1_1389,2.206492e-05
+paste2_test_671,paste2,0,d1_1246,0.0003443916
+paste2_test_672,paste2,0,d1_1238,0.0014346336
+paste2_test_673,paste2,0,d1_1388,0.0014338864
+paste2_test_674,paste2,0,d1_1383,0.008201308
+paste2_test_675,paste2,0,d1_1300,0.00086878403
+paste2_test_676,paste2,0,d1_1403,5.0562363e-07
+paste2_test_677,paste2,0,d1_1260,7.3059295e-05
+paste2_test_678,paste2,0,d1_1238,0.0045884307
+paste2_test_679,paste2,0,d1_1324,0.0012354496
+paste2_test_680,paste2,0,d1_1334,0.00075156055
+paste2_test_681,paste2,0,d1_1554,0.11585038
+paste2_test_682,paste2,0,d1_1321,0.0004276414
+paste2_test_683,paste2,0,d1_1582,0.0011965033
+paste2_test_684,paste2,0,d1_1259,0.0024086724
+paste2_test_685,paste2,0,d1_1396,3.3277556e-07
+paste2_test_686,paste2,0,d1_1547,1.5716985e-05
+paste2_test_687,paste2,0,d1_1525,0.0008848234
+paste2_test_688,paste2,0,d1_1499,3.3364766e-05
+paste2_test_689,paste2,0,d1_1555,0.0019525999
+paste2_test_690,paste2,0,d1_1506,0.00076390576
+paste2_test_691,paste2,0,d1_1281,1.3580511e-06
+paste2_test_692,paste2,0,d1_1307,0.0039274995
+paste2_test_693,paste2,0,d1_1544,0.00022860932
+paste2_test_694,paste2,0,d1_1377,0.92106724
+paste2_test_695,paste2,0,d1_1433,0.0009376764
+paste2_test_696,paste2,0,d1_1333,0.0009777093
+paste2_test_697,paste2,0,d1_1515,0.00012629463
+paste2_test_698,paste2,0,d1_1426,0.004245615
+paste2_test_699,paste2,0,d1_1446,9.1979586e-05
+paste2_test_700,paste2,0,d1_1468,1.133937e-05
+paste2_test_701,paste2,0,d1_1512,0.000745406
+paste2_test_702,paste2,0,d1_1429,0.00073743204
+paste2_test_703,paste2,0,d1_1236,0.00060660247
+paste2_test_704,paste2,0,d1_1520,9.521814e-08
+paste2_test_705,paste2,0,d1_1361,0.00089926185
+paste2_test_706,paste2,0,d1_1315,0.00529181
+paste2_test_707,paste2,0,d1_1426,0.0010429178
+paste2_test_708,paste2,0,d1_1472,0.00045523318
+paste2_test_709,paste2,0,d1_1406,0.0018717689
+paste2_test_710,paste2,0,d1_1296,1.1050698e-05
+paste2_test_711,paste2,0,d1_1243,0.00023252827
+paste2_test_712,paste2,0,d1_1471,0.0017070734
+paste2_test_713,paste2,0,d1_1478,0.02786503
+paste2_test_714,paste2,0,d1_1375,0.0037334242
+paste2_test_715,paste2,0,d1_1313,0.0008459105
+paste2_test_716,paste2,0,d1_1585,0.00010731067
+paste2_test_717,paste2,0,d1_1291,0.001906387
+paste2_test_718,paste2,0,d1_1574,0.00032679233
+paste2_test_719,paste2,0,d1_1353,0.001760204
+paste2_test_720,paste2,0,d1_1508,0.0016942258
+paste2_test_721,paste2,0,d1_1314,0.000613676
+paste2_test_722,paste2,0,d1_1440,0.0018443571
+paste2_test_723,paste2,0,d1_1454,0.00060579705
+paste2_test_724,paste2,0,d1_1292,0.0010823545
+paste2_test_725,paste2,0,d1_1293,0.001574134
+paste2_test_726,paste2,0,d1_1312,0.0024549179
+paste2_test_727,paste2,0,d1_1344,0.00043791824
+paste2_test_728,paste2,0,d1_1518,0.4526234
+paste2_test_729,paste2,0,d1_1496,0.00020632743
+paste2_test_730,paste2,0,d1_1386,0.0007223075
+paste2_test_731,paste2,0,d1_1382,0.0010592984
+paste2_test_732,paste2,0,d1_1276,2.5125812e-06
+paste2_test_733,paste2,0,d1_1235,2.8417711e-05
+paste2_test_734,paste2,0,d1_1588,0.0010723603
+paste2_test_735,paste2,0,d1_1564,0.00040617544
+paste2_test_736,paste2,0,d1_1355,0.002500306
+paste2_test_737,paste2,0,d1_1576,0.0018135805
+paste2_test_738,paste2,0,d1_1406,0.040535547
+paste2_test_739,paste2,0,d1_1299,0.0020508957
+paste2_test_740,paste2,0,d1_1484,0.001851566
+paste2_test_741,paste2,0,d1_1588,1.1668095e-05
+paste2_test_742,paste2,0,d1_1497,0.0023769294
+paste2_test_743,paste2,0,d1_1458,0.0009973618
+paste2_test_744,paste2,0,d1_1533,5.3873855e-06
+paste2_test_745,paste2,0,d1_1556,0.00032604637
+paste2_test_746,paste2,0,d1_1396,0.001309965
+paste2_test_747,paste2,0,d1_1322,0.00019027614
+paste2_test_748,paste2,0,d1_1569,4.628113e-05
+paste2_test_749,paste2,0,d1_1573,5.509721e-07
+paste2_test_750,paste2,0,d1_1463,0.0015920398
+paste2_test_751,paste2,0,d1_1431,9.355095e-05
+paste2_test_752,paste2,0,d1_1363,0.006195773
+paste2_test_753,paste2,0,d1_1450,6.6767505e-05
+paste2_test_754,paste2,0,d1_1521,1.4699738e-07
+paste2_test_755,paste2,0,d1_1538,0.0018636067
+paste2_test_756,paste2,0,d1_1272,0.011630658
+paste2_test_757,paste2,0,d1_1512,6.8575986e-07
+paste2_test_758,paste2,0,d1_1319,0.000498191
+paste2_test_759,paste2,0,d1_1385,0.00029181485
+paste2_test_760,paste2,0,d1_1288,5.824012e-08
+paste2_test_761,paste2,0,d1_1590,0.011814346
+paste2_test_762,paste2,0,d1_1323,0.0019770158
+paste2_test_763,paste2,0,d1_1521,0.00018065788
+paste2_test_764,paste2,0,d1_1232,0.0006759311
+paste2_test_765,paste2,0,d1_1404,2.7373346e-06
+paste2_test_766,paste2,0,d1_1312,1.4105173e-05
+paste2_test_767,paste2,0,d1_1573,0.000757577
+paste2_test_768,paste2,0,d1_1301,0.0028654318
+paste2_test_769,paste2,0,d1_1456,0.0034380562
+paste2_test_770,paste2,0,d1_1402,0.004603597
+paste2_test_771,paste2,0,d1_1330,5.939616e-07
+paste2_test_772,paste2,0,d1_1575,0.0007067648
+paste2_test_773,paste2,0,d1_1285,0.0004145055
+paste2_test_774,paste2,0,d1_1463,4.189516e-05
+paste2_test_775,paste2,0,d1_1499,2.5199913e-07
+paste2_test_776,paste2,0,d1_1394,0.0019948543
+paste2_test_777,paste2,0,d1_1568,0.00085534377
+paste2_test_778,paste2,0,d1_1581,0.0042265994
+paste2_test_779,paste2,0,d1_1572,0.0023584205
+paste2_test_780,paste2,0,d1_1585,0.002947366
+paste2_test_781,paste2,0,d1_1495,6.838099e-05
+paste2_test_782,paste2,0,d1_1341,6.444026e-06
+paste2_test_783,paste2,0,d1_1283,0.00075166835
+paste2_test_784,paste2,0,d1_1255,0.90024173
+paste2_test_785,paste2,0,d1_1480,0.00012549752
+paste2_test_786,paste2,0,d1_1329,0.0014467866
+paste2_test_787,paste2,0,d1_1475,0.004279011
+paste2_test_788,paste2,0,d1_1234,0.0012889617
+paste2_test_789,paste2,0,d1_1548,8.952639e-05
+paste2_test_790,paste2,0,d1_1394,0.00081574486
+paste2_test_791,paste2,0,d1_1262,6.33994e-05
+paste2_test_792,paste2,0,d1_1559,0.0003294852
+paste2_test_793,paste2,0,d1_1286,0.002141606
+paste2_test_794,paste2,0,d1_1255,0.8800866
+paste2_test_795,paste2,0,d1_1291,0.9259138
+paste2_test_796,paste2,0,d1_1386,7.185423e-05
+paste2_test_797,paste2,0,d1_1264,0.0049370136
+paste2_test_798,paste2,0,d1_1504,2.3744176e-05
+paste2_test_799,paste2,0,d1_1538,0.0008751121
+paste2_test_800,paste2,0,d1_1372,1.2488814e-05
+paste2_test_801,paste2,0,d1_1412,1.6066416e-06
+paste2_test_802,paste2,0,d1_1244,0.003473797
+paste2_test_803,paste2,0,d1_1439,0.014438784
+paste2_test_804,paste2,0,d1_1251,0.0012624904
+paste2_test_805,paste2,0,d1_1556,0.0004222866
+paste2_test_806,paste2,0,d1_1309,0.0006992935
+paste2_test_807,paste2,0,d1_1336,0.40207812
+paste2_test_808,paste2,0,d1_1536,3.4947134e-06
+paste2_test_809,paste2,0,d1_1361,0.0015801499
+paste2_test_810,paste2,0,d1_1486,0.00023646183
+paste2_test_811,paste2,0,d1_1558,0.00038380423
+paste2_test_812,paste2,0,d1_1474,0.0039373445
+paste2_test_813,paste2,0,d1_1316,0.00032720913
+paste2_test_814,paste2,0,d1_1337,6.4750526e-07
+paste2_test_815,paste2,0,d1_1380,0.09753133
+paste2_test_816,paste2,0,d1_1538,0.00011811952
+paste2_test_817,paste2,0,d1_1247,0.0047681206
+paste2_test_818,paste2,0,d1_1285,0.0038237898
+paste2_test_819,paste2,0,d1_1459,0.0009546926
+paste2_test_820,paste2,0,d1_1268,0.0006818973
+paste2_test_821,paste2,0,d1_1367,0.06135756
+paste2_test_822,paste2,0,d1_1580,0.001601221
+paste2_test_823,paste2,0,d1_1313,0.00076176634
+paste2_test_824,paste2,0,d1_1510,0.020493258
+paste2_test_825,paste2,0,d1_1579,0.00058061397
+paste2_test_826,paste2,0,d1_1511,0.000101413854
+paste2_test_827,paste2,0,d1_1491,0.0009210281
+paste2_test_828,paste2,0,d1_1292,8.9871975e-07
+paste2_test_829,paste2,0,d1_1379,0.0021132664
+paste2_test_830,paste2,0,d1_1310,0.0012411913
+paste2_test_831,paste2,0,d1_1446,3.6062352e-06
+paste2_test_832,paste2,0,d1_1506,0.0002983914
+paste2_test_833,paste2,0,d1_1435,1.09500725e-05
+paste2_test_834,paste2,0,d1_1449,0.0019064995
+paste2_test_835,paste2,0,d1_1570,2.3606655e-05
+paste2_test_836,paste2,0,d1_1543,0.0039769607
+paste2_test_837,paste2,0,d1_1378,0.00053014053
+paste2_test_838,paste2,0,d1_1486,0.00019266679
+paste2_test_839,paste2,0,d1_1255,0.028788846
+paste2_test_840,paste2,0,d1_1296,0.94350535
+paste2_test_841,paste2,0,d1_1548,0.0024142496
+paste2_test_842,paste2,0,d1_1453,0.00069107907
+paste2_test_843,paste2,0,d1_1349,0.0002630326
+paste2_test_844,paste2,0,d1_1478,0.002736882
+paste2_test_845,paste2,0,d1_1459,0.0021738438
+paste2_test_846,paste2,0,d1_1331,0.002243976
+paste2_test_847,paste2,0,d1_1335,0.00049523776
+paste2_test_848,paste2,0,d1_1506,0.00044658835
+paste2_test_849,paste2,0,d1_1334,0.004420974
+paste2_test_850,paste2,0,d1_1495,0.00036896387
+paste2_test_851,paste2,0,d1_1398,0.0003197439
+paste2_test_852,paste2,0,d1_1285,9.3120885e-05
+paste2_test_853,paste2,0,d1_1391,1.2188247e-05
+paste2_test_854,paste2,0,d1_1296,0.016840652
+paste2_test_855,paste2,0,d1_1499,2.4315847e-07
+paste2_test_856,paste2,0,d1_1333,0.011839201
+paste2_test_857,paste2,0,d1_1272,0.0022776774
+paste2_test_858,paste2,0,d1_1570,3.839601e-05
+paste2_test_859,paste2,0,d1_1343,0.6532003
+paste2_test_860,paste2,0,d1_1263,0.00046940675
+paste2_test_861,paste2,0,d1_1467,5.970596e-06
+paste2_test_862,paste2,0,d1_1473,0.0034369587
+paste2_test_863,paste2,0,d1_1557,5.7395678e-06
+paste2_test_864,paste2,0,d1_1577,1.0013627e-05
+paste2_test_865,paste2,0,d1_1351,0.0004686655
+paste2_test_866,paste2,0,d1_1454,0.0008099469
+paste2_test_867,paste2,0,d1_1359,0.0018699258
+paste2_test_868,paste2,0,d1_1510,3.8562825e-06
+paste2_test_869,paste2,0,d1_1292,0.0009163993
+paste2_test_870,paste2,0,d1_1504,0.001929449
+paste2_test_871,paste2,0,d1_1562,0.0008324383
+paste2_test_872,paste2,0,d1_1557,0.0046781152
+paste2_test_873,paste2,0,d1_1411,0.00018350614
+paste2_test_874,paste2,0,d1_1523,2.3680482e-08
+paste2_test_875,paste2,0,d1_1526,1.0957551e-06
+paste2_test_876,paste2,0,d1_1319,0.00018829749
+paste2_test_877,paste2,0,d1_1356,3.6361376e-07
+paste2_test_878,paste2,0,d1_1562,0.00016013546
+paste2_test_879,paste2,0,d1_1241,2.349854e-06
+paste2_test_880,paste2,0,d1_1317,9.202767e-05
+paste2_test_881,paste2,0,d1_1313,0.0010096693
+paste2_test_882,paste2,0,d1_1338,0.0016465677
+paste2_test_883,paste2,0,d1_1266,0.0017309774
+paste2_test_884,paste2,0,d1_1511,2.0284591e-05
+paste2_test_885,paste2,0,d1_1420,5.477683e-07
+paste2_test_886,paste2,0,d1_1276,0.00013347842
+paste2_test_887,paste2,0,d1_1245,1.6180369e-06
+paste2_test_888,paste2,0,d1_1350,0.0017045358
+paste2_test_889,paste2,0,d1_1437,0.00026328702
+paste2_test_890,paste2,0,d1_1432,0.0005583083
+paste2_test_891,paste2,0,d1_1331,0.00013796632
+paste2_test_892,paste2,0,d1_1384,0.0014835523
+paste2_test_893,paste2,0,d1_1305,0.004965528
+paste2_test_894,paste2,0,d1_1485,9.039882e-07
+paste2_test_895,paste2,0,d1_1410,0.0035595985
+paste2_test_896,paste2,0,d1_1264,0.015696317
+paste2_test_897,paste2,0,d1_1510,7.581817e-05
+paste2_test_898,paste2,0,d1_1487,4.8871602e-06
+paste2_test_899,paste2,0,d1_1403,0.0044085523
+paste2_test_900,paste2,0,d1_1559,0.00022327199
+paste2_test_901,paste2,0,d1_1576,0.0018238705
+paste2_test_902,paste2,0,d1_1483,0.1407561
+paste2_test_903,paste2,0,d1_1475,0.0028859314
+paste2_test_904,paste2,0,d1_1419,0.0032502816
+paste2_test_905,paste2,0,d1_1523,6.3892736e-07
+paste2_test_906,paste2,0,d1_1341,1.7024813e-05
+paste2_test_907,paste2,0,d1_1538,0.0011803235
+paste2_test_908,paste2,0,d1_1238,0.017300533
+paste2_test_909,paste2,0,d1_1353,5.077496e-06
+paste2_test_910,paste2,0,d1_1259,0.00089577434
+paste2_test_911,paste2,0,d1_1438,0.37592408
+paste2_test_912,paste2,0,d1_1357,0.003259962
+paste2_test_913,paste2,0,d1_1378,0.015850017
+paste2_test_914,paste2,0,d1_1521,8.258657e-05
+paste2_test_915,paste2,0,d1_1479,0.050717507
+paste2_test_916,paste2,0,d1_1483,0.0010953957
+paste2_test_917,paste2,0,d1_1559,0.0051924535
+paste2_test_918,paste2,0,d1_1583,4.8512735e-05
+paste2_test_919,paste2,0,d1_1579,0.00015200968
+paste2_test_920,paste2,0,d1_1312,2.0398404e-07
+paste2_test_921,paste2,0,d1_1506,0.009911626
+paste2_test_922,paste2,0,d1_1395,0.010970136
+paste2_test_923,paste2,0,d1_1504,0.00049582985
+paste2_test_924,paste2,0,d1_1342,0.0014582672
+paste2_test_925,paste2,0,d1_1278,0.0005448218
+paste2_test_926,paste2,0,d1_1392,0.0040745935
+paste2_test_927,paste2,0,d1_1367,0.021088704
+paste2_test_928,paste2,0,d1_1338,0.000542187
+paste2_test_929,paste2,0,d1_1435,0.00041645736
+paste2_test_930,paste2,0,d1_1362,0.00016850646
+paste2_test_931,paste2,0,d1_1504,0.0005983707
+paste2_test_932,paste2,0,d1_1414,0.0031684255
+paste2_test_933,paste2,0,d1_1303,0.019038912
+paste2_test_934,paste2,0,d1_1328,0.00022675043
+paste2_test_935,paste2,0,d1_1589,0.00024500457
+paste2_test_936,paste2,0,d1_1555,0.00057605613
+paste2_test_937,paste2,0,d1_1527,3.7416676e-06
+paste2_test_938,paste2,0,d1_1458,0.0017417894
+paste2_test_939,paste2,0,d1_1343,0.00027846202
+paste2_test_940,paste2,0,d1_1317,1.9035815e-05
+paste2_test_941,paste2,0,d1_1527,0.00052824867
+paste2_test_942,paste2,0,d1_1337,5.6551355e-05
+paste2_test_943,paste2,0,d1_1355,2.2818465e-06
+paste2_test_944,paste2,0,d1_1412,5.0865788e-06
+paste2_test_945,paste2,0,d1_1281,0.00080517697
+paste2_test_946,paste2,0,d1_1582,4.3033702e-05
+paste2_test_947,paste2,0,d1_1457,0.002264863
+paste2_test_948,paste2,0,d1_1417,0.0038101242
+paste2_test_949,paste2,0,d1_1233,0.018410746
+paste2_test_950,paste2,0,d1_1257,0.8465032
+paste2_test_951,paste2,0,d1_1554,0.12884113
+paste2_test_952,paste2,0,d1_1468,0.0009015396
+paste2_test_953,paste2,0,d1_1475,0.11414057
+paste2_test_954,paste2,0,d1_1300,0.0008694117
+paste2_test_955,paste2,0,d1_1363,0.00070830993
+paste2_test_956,paste2,0,d1_1549,0.0014250908
+paste2_test_957,paste2,0,d1_1563,0.001122992
+paste2_test_958,paste2,0,d1_1280,8.185839e-06
+paste2_test_959,paste2,0,d1_1384,0.00044155796
+paste2_test_960,paste2,0,d1_1489,0.00042855553
+paste2_test_961,paste2,0,d1_1556,0.00025433383
+paste2_test_962,paste2,0,d1_1487,6.0608713e-06
+paste2_test_963,paste2,0,d1_1432,2.1422176e-05
+paste2_test_964,paste2,0,d1_1280,0.001521681
+paste2_test_965,paste2,0,d1_1321,0.0003777897
+paste2_test_966,paste2,0,d1_1431,7.2920666e-06
+paste2_test_967,paste2,0,d1_1432,8.393832e-07
+paste2_test_968,paste2,0,d1_1459,0.014620052
+paste2_test_969,paste2,0,d1_1293,0.0010618152
+paste2_test_970,paste2,0,d1_1329,4.9089095e-07
+paste2_test_971,paste2,0,d1_1580,0.0019536556
+paste2_test_972,paste2,0,d1_1562,7.0558686e-05
+paste2_test_973,paste2,0,d1_1234,0.00036857504
+paste2_test_974,paste2,0,d1_1491,1.9556785e-05
+paste2_test_975,paste2,0,d1_1537,0.0015195671
+paste2_test_976,paste2,0,d1_1519,0.0012561323
+paste2_test_977,paste2,0,d1_1452,0.0038688176
+paste2_test_978,paste2,0,d1_1384,1.3816359e-06
+paste2_test_979,paste2,0,d1_1401,1.1501175e-07
+paste2_test_980,paste2,0,d1_1587,4.768124e-05
+paste2_test_981,paste2,0,d1_1384,0.0025302437
+paste2_test_982,paste2,0,d1_1381,7.66501e-05
+paste2_test_983,paste2,0,d1_1398,0.00149801
+paste2_test_984,paste2,0,d1_1531,0.0015437948
+paste2_test_985,paste2,0,d1_1331,5.408159e-05
+paste2_test_986,paste2,0,d1_1381,0.09622291
+paste2_test_987,paste2,0,d1_1590,0.0024290634
+paste2_test_988,paste2,0,d1_1536,0.0009768653
+paste2_test_989,paste2,0,d1_1254,0.00011465687
+paste2_test_990,paste2,0,d1_1280,4.0141633e-05
+paste2_test_991,paste2,0,d1_1467,3.5991504e-06
+paste2_test_992,paste2,0,d1_1386,4.0328473e-06
+paste2_test_993,paste2,0,d1_1559,0.004452288
+paste2_test_994,paste2,0,d1_1309,0.002220243
+paste2_test_995,paste2,0,d1_1532,1.5414673e-05
+paste2_test_996,paste2,0,d1_1370,0.019644119
+paste2_test_997,paste2,0,d1_1282,2.1191556e-05
+paste2_test_998,paste2,0,d1_1289,0.06607828
+paste2_test_999,paste2,0,d1_1294,0.00093402946

@@ -1,0 +1,16 @@
+{
+ "exp": "r18_mix2_s1",
+ "arch": "resnet18",
+ "target": "label",
+ "train_sources": [
+  "d1",
+  "mix2",
+  "paste2",
+  "rfneg"
+ ],
+ "seed": 1,
+ "best_val_f1": 0.995301487862177,
+ "span": "wb",
+ "repr": "harm",
+ "input": "zscore"
+}
