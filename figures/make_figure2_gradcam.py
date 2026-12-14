@@ -1,4 +1,4 @@
-"""Figure 2 ของ RSUCON: Grad-CAM ของ ResNet18 แบบ signal mixing (r18_mix_s1, โมเดลเดียวกับตัวเลขในหัวข้อ 4.1)
+"""Figure 2 ของ RSUCON: Grad-CAM ของ ResNet18 แบบ mixing v2 (r18_mix2_s1, รุ่นที่บทความเสนอ · ตัวเลขในหัวข้อ 4.1)
 บนภาพโดรนของ D1 2 ภาพ (กรอบ = กล่อง YOLO ของโดรน) และภาพผสมของรุ่นที่กันไว้ทดสอบ 2 ภาพ (กรอบ = mask ของสัญญาณ)
 ภาพมาจากชุดเดียวกับที่ใช้คำนวณ enrichment ใน gradcam.py (สุ่มด้วย random_state=0) เลือก 2 ภาพแรกของแต่ละชนิด
 
@@ -21,7 +21,7 @@ from common import load_config  # noqa: E402
 from gradcam import evaluate, items  # noqa: E402
 from train import build_model  # noqa: E402
 
-EXP = "r18_mix_s1"
+EXP = "r18_mix2_s1"
 
 
 def main():

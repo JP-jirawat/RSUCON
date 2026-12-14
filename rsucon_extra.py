@@ -107,6 +107,21 @@ def main():
           "- ตรวจด้วยตา: ภาพกลุ่มแรกมีเส้นกว้างทั้งแถบเรียงห่างเท่ากันแบบเดียวกับภาพที่มีโดรนใน D1 แต่ไม่มีก้อนวิดีโอของโดรน",
           "", "| เฟรม | ชนิด | สัดส่วนโมเดลที่เตือน |", "|---:|---|---:|"]
     L += [f"| {r.frame} | {r.subtype} | {r.flagged:.2f} |" for r in pf.itertuples()]
+    # รีวิวรอบ 2 (14 ธ.ค. 2026): FPR บน 21 ภาพที่เหลือ (ไม่รวม 11 ภาพที่น่าจะมีโดรนที่ไม่ได้ติดป้าย) ต่อการตั้งค่า
+    rest = set(pf[pf.flagged < 0.7].frame)
+    rr = []
+    for cfg in CFGS:
+        for seed in (1, 2, 3):
+            ev, _ = load(cfg, seed)
+            pr = ev[ev.split == "probe"]
+            pr = pr[pr.num.astype(int).isin(rest)]
+            rr.append(dict(cfg=cfg, seed=seed, n=len(pr), fpr=pr.pos.mean()))
+    rr = pd.DataFrame(rr)
+    L += ["", f"## Session probe: FPR บน {len(rest)} ภาพที่เหลือ (mean ± SD ข้าม 3 seed)", "",
+          f"- ทุก 24 โมเดล: {rr.fpr.mean():.3f} (ช่วงต่อการตั้งค่า "
+          f"{rr.groupby('cfg').fpr.mean().min():.3f}–{rr.groupby('cfg').fpr.mean().max():.3f})", "",
+          "| การตั้งค่า | n | FPR |", "|---|---:|---:|"]
+    L += [f"| {cfg} | {int(rr[rr.cfg == cfg].n.iloc[0])} | {ms(rr[rr.cfg == cfg].fpr)} |" for cfg in CFGS]
     (ROOT / "runs" / "rsucon_extra.md").write_text("\n".join(L) + "\n", encoding="utf-8")
     print("\n".join(L))
 
