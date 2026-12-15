@@ -1,8 +1,8 @@
-# Shortcut-Aware Signal Mixing for Binary RF Drone Detection
+# Mitigating Dataset Shortcut Learning in RF-Based Drone Detection through Signal Mixing
 
 Code, data splits and results for the paper
 
-> J. Nopchaiaumnouychock and K. Yongsiriwit, "Shortcut-Aware Signal Mixing for Binary RF Drone Detection from Heterogeneous Public Spectrogram Datasets," 12th RSU International Research Conference (RSUCON 2027), Pathum Thani, Thailand, 2027.
+> J. Nopchaiaumnouychock and K. Yongsiriwit, "Mitigating Dataset Shortcut Learning in RF-Based Drone Detection through Signal Mixing of Heterogeneous Public Spectrogram Datasets," 12th RSU International Research Conference (RSUCON 2027), Pathum Thani, Thailand, 2027.
 
 Only public data are used: the Mendeley coexistence dataset (D1; Aloui et al., 2026, doi:10.17632/y4w96kzsb5.1) and RFUAV (D2; Shi et al., 2025, arXiv:2503.09033). The images of both datasets are not redistributed here. Download them and set `paths.raw` in `config.yaml`.
 
